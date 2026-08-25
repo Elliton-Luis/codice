@@ -1,6 +1,6 @@
 # Códice
 
-**[Clique aqui para jogar a versão ao vivo!](https://codice-mu.vercel.app/)**
+**[Clique aqui para jogar a versão ao vivo!](https://codice-quiz.vercel.app/)**
 
 Um quiz bíblico e teológico interativo, com perguntas de diferentes níveis de dificuldade e modos de jogo que desafiam a precisão e a velocidade do jogador.
 
