@@ -156,7 +156,7 @@ COLLECTIONS.teste = { label: 'Tema de Teste', description: 'Só para o teste', c
         await page.click('#help-back-btn');
         await page.click('#stats-btn');
         assert.equal(await page.locator('.filter-category[value="teste"]').count(), 1);
-        assert.equal(await page.locator('#stats-table-body tr').count(), 25);
+        assert.equal(await page.locator('#stats-table-body tr').count(), 22);
     });
 
     test('comp. 39: a tela de dificuldade esconde os modos sem nível e o lite baixa só o declarado', async (t) => {

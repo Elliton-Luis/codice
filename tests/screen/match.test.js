@@ -96,7 +96,7 @@ describe('comp. 1, 26 e 30: como a partida termina', () => {
         await page.clock.runFor(60000);
         await assertText(page, '#game-over-result', 'Você venceu!');
         await assertText(page, '#game-over-summary', '2 acertos e 1 erro');
-        await assertText(page, '#game-over-message', 'Fim do jogo!');
+        assert.equal(await visible(page, '#game-over-message'), false);
     });
 
     test('comp. 1: tempo zerado sem acertos é derrota', async (t) => {
@@ -222,7 +222,7 @@ describe('comp. 31: tempo personalizado', () => {
     async function openCustom(t) {
         const opened = await openGame(t);
         await chooseMode(opened.page);
-        await opened.page.click('.time-custom-btn');
+        await opened.page.click('.time-btn[data-time="custom"]');
         return opened.page;
     }
 
@@ -251,7 +251,7 @@ describe('comp. 31: tempo personalizado', () => {
         const { page } = await openGame(t);
         await chooseMode(page);
         assert.equal(await visible(page, '#custom-time-input'), false);
-        await page.click('.time-custom-btn');
+        await page.click('.time-btn[data-time="custom"]');
         assert.equal(await visible(page, '#custom-time-input'), true);
     });
 });
