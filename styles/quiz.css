@@ -1,0 +1,107 @@
+.hud { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 59rem; margin-inline: auto; font-weight: 700; }
+.hud:not(:has(> :not(.hidden))) { display: none; }
+.timer { display: flex; align-items: center; gap: 0.6rem; font: 700 max(18px, 2.2rem)/1 var(--title-font); color: var(--gold-light); }
+.timer.warning { color: #FF9D8A; }
+.candle { width: 1.2rem; height: 2.4rem; }
+.time-bonus { color: #7FD3A3; animation: rise 1s ease-out both; }
+.score { display: flex; gap: 1rem; margin-left: auto; color: var(--cream-soft); }
+.score b { color: var(--gold-light); }
+
+@keyframes rise {
+    from { opacity: 1; transform: translateY(0.4rem); }
+    to { opacity: 0; transform: translateY(-0.5rem); }
+}
+
+.quiz-card { max-width: 59rem; align-items: stretch; padding: 6px; }
+
+.page {
+    position: relative;
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.4rem;
+    padding: 2.6rem 1.9rem;
+    border-radius: 3px;
+    background: var(--parchment);
+    color: var(--ink);
+    box-shadow: 0 0 0 1px var(--gold-dark), 0 0 0 5px var(--background), 0 0 0 6px var(--gold);
+}
+
+.page::before { content: ''; position: absolute; inset: 0.75rem; border: 1px solid #B98A2F; pointer-events: none; }
+.page > :not(.corner) { position: relative; }
+.corner { position: absolute; width: 2.9rem; height: 2.9rem; pointer-events: none; }
+.corner-top-left { left: 0.6rem; top: 0.6rem; }
+.corner-top-right { right: 0.6rem; top: 0.6rem; transform: rotate(90deg); }
+.corner-bottom-right { right: 0.6rem; bottom: 0.6rem; transform: rotate(180deg); }
+.corner-bottom-left { left: 0.6rem; bottom: 0.6rem; transform: rotate(270deg); }
+
+.tag, .difficulty-tag { align-self: center; padding: 0.15rem 0.9rem; border-radius: 2px; background: var(--wine); color: #FFF6E3; font-weight: 700; }
+.record-tag { background: #EBD49B; color: var(--ink); }
+.record-beaten { background: var(--green); color: #FFF; }
+.difficulty-tag-easy { background: var(--green); }
+.difficulty-tag-medium { background: #805A12; }
+
+.question-text {
+    display: flow-root;
+    margin-block: auto;
+    text-align: left;
+    font: 600 max(var(--smallest-text), 1.72rem)/1.18 var(--title-font);
+    overflow-wrap: break-word;
+    outline: none;
+}
+
+.question-text::first-letter {
+    float: left;
+    margin: 0.06em 0.16em 0 0;
+    padding: 0.08em 0.16em 0.12em;
+    background: var(--wine);
+    color: var(--gold-light);
+    font-size: 2.1em;
+    line-height: 0.8;
+    font-weight: 700;
+}
+
+.alternatives-container { display: grid; gap: 0.7rem; }
+
+.alternative-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    min-width: 0;
+    min-height: max(var(--smallest-button), 3.4rem);
+    padding: 0.4rem 1rem;
+    border: 1px solid #A97F35;
+    border-radius: 3px;
+    background: #FBF3E0;
+    color: var(--ink);
+    font: 500 max(var(--smallest-text), 1.12rem)/1.22 var(--text-font);
+    text-align: left;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.alternative-btn::before { content: ''; flex: none; width: 0.55rem; height: 0.55rem; background: var(--wine); transform: rotate(45deg); }
+
+@media (hover: hover) {
+    .alternative-btn:hover { background: #FFF; border-color: var(--wine); }
+}
+
+.feedback-container { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin-block: auto; text-align: center; }
+.feedback-container .divider { color: var(--wine); }
+.feedback-message { font: 700 2.6rem/1 var(--title-font); }
+.feedback-message.correct { color: var(--green); }
+.feedback-message.incorrect { color: var(--wine); }
+.correct-answer { font: 700 max(var(--smallest-text), 1.7rem)/1.08 var(--title-font); color: var(--wine); }
+.explanation { font-size: max(var(--smallest-text), 1.15rem); max-width: 44rem; }
+.reference { font: italic 600 max(var(--smallest-text), 1.25rem)/1.15 var(--title-font); color: var(--wine); }
+.feedback-container .button { width: 100%; max-width: 24rem; margin-top: 0.8rem; }
+.give-up-btn { align-self: center; width: 100%; max-width: 24rem; }
+
+@media (orientation: landscape) {
+    .page { padding: 2.4rem 3.6rem; }
+    .question-text { font-size: max(var(--smallest-text), 2.1rem); }
+    .alternatives-container { grid-template-columns: 1fr 1fr; }
+    .give-up-btn { width: auto; }
+}

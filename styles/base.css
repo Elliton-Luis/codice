@@ -1,0 +1,116 @@
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 600 700; font-display: swap; src: url('../fonts/cormorant-garamond-600.woff2') format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-weight: 600; font-style: italic; font-display: swap; src: url('../fonts/cormorant-garamond-600-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 400; font-display: swap; src: url('../fonts/alegreya-sans-400.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 500; font-display: swap; src: url('../fonts/alegreya-sans-500.woff2') format('woff2'); }
+@font-face { font-family: 'Alegreya Sans'; font-weight: 700; font-display: swap; src: url('../fonts/alegreya-sans-700.woff2') format('woff2'); }
+
+:root {
+    --background: #260D16;
+    --gold: #D2AC5B;
+    --gold-dark: #8E6B2E;
+    --gold-light: #F0D28C;
+    --cream: #F8EED9;
+    --cream-soft: #E3CDA4;
+    --parchment: #F3E6CB;
+    --ink: #2B1613;
+    --wine: #7A1D2B;
+    --green: #1F6B45;
+    --title-font: 'Cormorant Garamond', Georgia, serif;
+    --text-font: 'Alegreya Sans', Calibri, sans-serif;
+    /* O rem muda com a tela (fit-to-screen.js); estes mínimos mantêm a leitura. */
+    --smallest-text: 12px;
+    --smallest-button: 32px;
+}
+
+@media (min-width: 360px) and (min-height: 640px) {
+    :root { --smallest-text: 14px; --smallest-button: 40px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+/* O atalho `font` das classes apagaria este valor. */
+* { font-variant-numeric: lining-nums !important; }
+h1, h2, h3, p { margin: 0; }
+svg { display: block; flex: none; }
+.hidden, .off-page { display: none !important; }
+
+html { background: var(--background); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+    margin: 0;
+    color: var(--cream);
+    font: 400 max(var(--smallest-text), 1.06rem)/1.35 var(--text-font);
+    background: url('../img/arch.svg') center 12vh / 20vw auto repeat-x;
+}
+
+@media (orientation: portrait) {
+    body { background-size: 50vw auto; background-position: left 12vh; }
+}
+
+.frame {
+    height: 100vh;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: max(1rem, env(safe-area-inset-top)) max(1.1rem, env(safe-area-inset-right)) max(1rem, env(safe-area-inset-bottom)) max(1.1rem, env(safe-area-inset-left));
+}
+
+main { flex: 1; min-height: 0; display: flex; justify-content: center; }
+
+.screen {
+    flex: 1;
+    min-width: 0;
+    max-width: 76rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: safe center;
+    gap: 0.9rem;
+    text-align: center;
+}
+
+/* Só vale quando nem o menor tamanho cabe: aí a página volta a rolar. */
+.scrolls .frame { height: auto; min-height: 100dvh; }
+
+.title, h1, .big-title { font: 700 2.6rem/1 var(--title-font); color: var(--gold-light); }
+.prompt { font: 600 max(var(--smallest-text), 1.55rem)/1.15 var(--title-font); }
+.subtitle { font: italic 600 max(var(--smallest-text), 1.4rem)/1 var(--title-font); color: var(--cream-soft); }
+.rosette { width: 7rem; height: 7rem; }
+.divider { width: 14rem; height: 0.85rem; color: var(--gold); }
+
+.button {
+    min-height: max(var(--smallest-button), 3rem);
+    padding: 0.3rem 1.3rem;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    background: var(--background);
+    color: var(--cream);
+    font: 700 max(var(--smallest-text), 1.06rem)/1.15 var(--text-font);
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.button-gold { background: var(--gold); color: var(--ink); }
+.button-wine { background: var(--wine); border-color: var(--wine); color: #FFF6E3; }
+.button-ink { background: transparent; border-color: var(--wine); color: var(--wine); }
+.button:disabled { opacity: 0.35; cursor: default; }
+
+@media (hover: hover) {
+    .button:not(:disabled):hover { filter: brightness(1.18); }
+    .button-ink:hover { background: #E9D7B2; }
+    .window-btn:hover .stained-window { filter: brightness(1.18); }
+}
+
+:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.page :focus-visible, .modal-box :focus-visible { outline-color: var(--wine); }
+
+.actions { display: flex; justify-content: center; gap: 0.75rem; width: 100%; max-width: 32rem; }
+.actions .button { flex: 1; }
+.actions-stacked { flex-direction: column; max-width: 23rem; }
+
+.pager { display: flex; align-items: center; gap: 1rem; }
+.pager .button { min-width: max(var(--smallest-button), 3rem); padding: 0; font-size: max(18px, 1.5rem); }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}

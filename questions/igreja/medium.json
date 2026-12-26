@@ -1,0 +1,275 @@
+[
+  {
+    "id": 102,
+    "question": "Qual é a primeira Estação da Via-Sacra?",
+    "options": [
+      "Jesus é condenado à morte",
+      "Jesus recebe a cruz",
+      "Jesus cai pela primeira vez",
+      "Simão de Cirene ajuda Jesus"
+    ],
+    "answer": 0,
+    "explanation": "Na primeira estação, Pilatos condena Jesus à morte.",
+    "reference": "Via-Sacra"
+  },
+  {
+    "id": 120,
+    "question": "Qual mulher é saudada por Paulo como diaconisa da igreja de Cencréia?",
+    "options": [
+      "Febe",
+      "Priscila",
+      "Lídia",
+      "Júnia"
+    ],
+    "answer": 0,
+    "explanation": "Paulo saúda Febe, diaconisa da igreja de Cencréia, em Romanos.",
+    "reference": "Romanos 16:1-2"
+  },
+  {
+    "id": 126,
+    "question": "Qual palavra grega significa \"assembleia\" e deu origem ao nome Igreja?",
+    "options": [
+      "Ekklesia",
+      "Synagoga",
+      "Koinonia",
+      "Baptisma"
+    ],
+    "answer": 0,
+    "explanation": "Ekklesia, do grego, significa assembleia, origem do nome Igreja.",
+    "reference": "Grego do Novo Testamento"
+  },
+  {
+    "id": 182,
+    "question": "Qual é o sacramento que confere o sacerdócio ministerial?",
+    "options": [
+      "A Ordem",
+      "O Matrimônio",
+      "A Confirmação",
+      "A Penitência"
+    ],
+    "answer": 0,
+    "explanation": "O Sacramento da Ordem institui os diáconos, padres e bispos.",
+    "reference": "Catecismo 1536"
+  },
+  {
+    "id": 183,
+    "question": "Qual parte da Missa precede a Liturgia da Palavra?",
+    "options": [
+      "Os Ritos Iniciais",
+      "Os Ritos Finais",
+      "A Liturgia Eucarística",
+      "A Oração Eucarística"
+    ],
+    "answer": 0,
+    "explanation": "Os Ritos Iniciais incluem o canto de entrada, a saudação, o ato penitencial, o Glória e a coleta.",
+    "reference": "Sacrosanctum Concilium"
+  },
+  {
+    "id": 184,
+    "question": "Qual é o coração da Liturgia Eucarística, iniciada pelo prefácio?",
+    "options": [
+      "A Oração Eucarística",
+      "A apresentação das oferendas",
+      "A comunhão",
+      "O Pai-Nosso"
+    ],
+    "answer": 0,
+    "explanation": "A Oração Eucarística, que culmina na consagração, é o coração da Missa.",
+    "reference": "Catecismo 1352"
+  },
+  {
+    "id": 185,
+    "question": "Qual óleo perfumado é usado no sacramento da Crisma?",
+    "options": [
+      "O Santo Crisma",
+      "O óleo dos catecúmenos",
+      "O óleo dos enfermos",
+      "O bálsamo"
+    ],
+    "answer": 0,
+    "explanation": "A unção com o Santo Crisma sela o dom do Espírito Santo no Crisma.",
+    "reference": "Catecismo 1293"
+  },
+  {
+    "id": 186,
+    "question": "Quem pode celebrar a Santa Missa validamente?",
+    "options": [
+      "O bispo ou o presbítero",
+      "Qualquer batizado",
+      "O diácono",
+      "Um leigo designado"
+    ],
+    "answer": 0,
+    "explanation": "A celebração eucarística é confiada ao ministro ordenado, bispo ou presbítero.",
+    "reference": "Catecismo 1411"
+  },
+  {
+    "id": 187,
+    "question": "Qual dia os cristãos celebram a Ressurreição de Cristo?",
+    "options": [
+      "Domingo",
+      "Sábado",
+      "Sexta-feira",
+      "Segunda-feira"
+    ],
+    "answer": 0,
+    "explanation": "O Domingo é o dia do Senhor, memorial da Ressurreição.",
+    "reference": "Dies Domini"
+  },
+  {
+    "id": 188,
+    "question": "Qual é o momento em que os fiéis recebem o Corpo e o Sangue de Cristo?",
+    "options": [
+      "A Comunhão",
+      "A Consagração",
+      "A Bênção",
+      "A Adoração"
+    ],
+    "answer": 0,
+    "explanation": "Na Comunhão, os fiéis recebem o Corpo e o Sangue de Cristo.",
+    "reference": "Catecismo 1382"
+  },
+  {
+    "id": 189,
+    "question": "Qual vestimenta o sacerdote usa sobre a alva durante a Missa?",
+    "options": [
+      "A casula",
+      "O solidéu",
+      "O báculo",
+      "A mitra"
+    ],
+    "answer": 0,
+    "explanation": "A casula é o paramento próprio do sacerdote na celebração eucarística.",
+    "reference": "Paramentos litúrgicos"
+  },
+  {
+    "id": 282,
+    "question": "Qual é o significado da imposição das mãos no sacramento da Crisma?",
+    "options": [
+      "Sinal da vinda do Espírito Santo",
+      "Sinal de amizade",
+      "Bênção final da Missa",
+      "Saudação aos fiéis"
+    ],
+    "answer": 0,
+    "explanation": "A imposição das mãos invoca o Espírito Santo no sacramento.",
+    "reference": "Catecismo 1299"
+  },
+  {
+    "id": 283,
+    "question": "Qual parte da Missa apresenta o pão e o vinho ao altar antes da Oração Eucarística?",
+    "options": [
+      "Apresentação das Oferendas",
+      "A Consagração",
+      "A Comunhão",
+      "Os Ritos Finais"
+    ],
+    "answer": 0,
+    "explanation": "Na apresentação das oferendas se levam ao altar o pão e o vinho.",
+    "reference": "Ordinário da Missa"
+  },
+  {
+    "id": 284,
+    "question": "O que significa a expressão ex opere operato, sobre os sacramentos?",
+    "options": [
+      "Os sacramentos agem pela força do próprio sacramento de Cristo",
+      "Os sacramentos dependem da santidade do ministro",
+      "Os sacramentos dependem da fé do sacerdote",
+      "Os sacramentos são apenas símbolos"
+    ],
+    "answer": 0,
+    "explanation": "Os sacramentos conferem a graça por si mesmos, pela ação de Cristo.",
+    "reference": "Catecismo 1128"
+  },
+  {
+    "id": 285,
+    "question": "Qual sacramento confirma e fortalece a graça recebida no Batismo?",
+    "options": [
+      "A Crisma",
+      "A Eucaristia",
+      "A Penitência",
+      "A Ordem"
+    ],
+    "answer": 0,
+    "explanation": "A Crisma aumenta e confirma a graça batismal com o selo do Espírito.",
+    "reference": "Catecismo 1303"
+  },
+  {
+    "id": 286,
+    "question": "O que o Papa abre no início de um Ano Jubilar?",
+    "options": [
+      "A Porta Santa",
+      "A porta do Palácio",
+      "A cripta de São Pedro",
+      "O cofre do tesouro"
+    ],
+    "answer": 0,
+    "explanation": "No Ano Jubilar o Papa abre a Porta Santa, símbolo do perdão de Deus.",
+    "reference": "Bula de indição do jubileu"
+  },
+  {
+    "id": 287,
+    "question": "O que governa um bispo na Igreja Católica?",
+    "options": [
+      "Uma diocese",
+      "Uma paróquia",
+      "Uma ordem religiosa",
+      "Um seminário"
+    ],
+    "answer": 0,
+    "explanation": "O bispo é o pastor de uma diocese.",
+    "reference": "Catecismo 886"
+  },
+  {
+    "id": 288,
+    "question": "O que significa a palavra liturgia?",
+    "options": [
+      "Serviço público e culto de adoração a Deus",
+      "Estudo da Bíblia",
+      "Reunião dos fiéis em casa",
+      "Um canto gregoriano"
+    ],
+    "answer": 0,
+    "explanation": "Liturgia vem do grego leitourgia, o serviço público do povo de Deus.",
+    "reference": "Sacrosanctum Concilium 7"
+  },
+  {
+    "id": 289,
+    "question": "Qual é o caminho para receber o perdão de Deus no sacramento da Penitência?",
+    "options": [
+      "Confessar os pecados e receber a absolvição do sacerdote",
+      "Ler a Bíblia em casa",
+      "Rezar o terço em voz alta",
+      "Fazer jejum por um dia"
+    ],
+    "answer": 0,
+    "explanation": "A confissão dos pecados e a absolvição são essenciais na Reconciliação.",
+    "reference": "Catecismo 1424"
+  },
+  {
+    "id": 290,
+    "question": "O que a Igreja celebra na Solenidade de Corpus Christi?",
+    "options": [
+      "O Santíssimo Sacramento da Eucaristia",
+      "O nascimento de Jesus",
+      "A ressurreição do Senhor",
+      "A descida do Espírito Santo"
+    ],
+    "answer": 0,
+    "explanation": "Corpus Christi celebra solenemente o Corpo e o Sangue de Cristo.",
+    "reference": "Liturgia de Corpus Christi"
+  },
+  {
+    "id": 107,
+    "question": "Qual é o significado da palavra grega \"Eucaristia\"?",
+    "options": [
+      "Ação de graças",
+      "Comunhão",
+      "Refeição sagrada",
+      "Benção"
+    ],
+    "answer": 0,
+    "explanation": "Eucaristia vem do grego \"eukharistia\", que significa ação de graças.",
+    "reference": "Lucas 22:19"
+  }
+]

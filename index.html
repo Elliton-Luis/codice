@@ -2,228 +2,263 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Códice - Quiz Teológico</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="img/cruz.jpg" type="image/x-icon">
+    <meta name="description" content="Quiz católico para aprender a fé jogando: Bíblia, santos, concílios e Igreja.">
+    <meta name="theme-color" content="#260D16">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="img/icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+    <link rel="preload" href="fonts/alegreya-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/screens.css">
+    <link rel="stylesheet" href="styles/quiz.css">
+    <link rel="stylesheet" href="styles/print.css">
 </head>
 <body>
-    <div class="container">
-<header>
-            <p class="header-ornament">✝</p>
-            <h1>Códice</h1>
-            <p class="header-subtitle">Quiz Teológico</p>
-            <div class="header-divider">
-                <span class="header-divider-line"></span>
-                <span class="header-divider-diamond">◆</span>
-                <span class="header-divider-line"></span>
-            </div>
+    <div class="frame">
+        <header class="hud">
             <div class="timer hidden">
-                <span class="timer-wrapper">Tempo: <span id="cronometer-display">30s</span> <span id="time-bonus" class="time-bonus hidden"></span></span>
+                <span data-ornament="candle"></span>
+                <span id="cronometer-display">30s</span>
+                <span id="time-bonus" class="time-bonus hidden"></span>
             </div>
             <div class="score hidden">
-                Acertos: <span id="correct-score">0</span> | Erros: <span id="incorrect-score">0</span>
+                <span>Acertos <b id="correct-score">0</b></span>
+                <span>Erros <b id="incorrect-score">0</b></span>
             </div>
         </header>
         <main>
-            <div id="category-selection" class="category-selection">
-                <p class="selection-prompt">Escolha uma categoria:</p>
-                <button class="button category-btn biblia-btn" data-category="biblia">
-                    <span class="category-name">Bíblia</span>
-                    <span class="category-desc">Livros, personagens e passagens</span>
-                </button>
-                <button class="button category-btn santos-btn" data-category="santos">
-                    <span class="category-name">Santos</span>
-                    <span class="category-desc">Vidas, virtudes e martírios</span>
-                </button>
-                <button class="button category-btn concilios-btn" data-category="concilios">
-                    <span class="category-name">Concílios</span>
-                    <span class="category-desc">Definições e decisões da Igreja</span>
-                </button>
-                <button class="button category-btn igreja-btn" data-category="igreja">
-                    <span class="category-name">Igreja</span>
-                    <span class="category-desc">Missa, sacramentos e estrutura</span>
-                </button>
-                <div class="secondary-buttons">
-                    <button id="help-btn" class="button help-btn">Ajuda</button>
-                    <button id="stats-btn" class="button stats-btn">Estatísticas</button>
+            <div id="category-selection" class="screen home-screen" data-fit-floor="0.7">
+                <div class="hero">
+                    <span data-ornament="rosette"></span>
+                    <h1>Códice</h1>
+                    <p class="subtitle">Quiz Teológico</p>
+                    <span data-ornament="divider"></span>
+                </div>
+                <div class="home-choice">
+                    <h2 class="prompt">Escolha um tema</h2>
+                    <div id="collection-windows" class="windows"></div>
+                    <div class="pager hidden">
+                        <button type="button" class="button pager-previous" aria-label="Página anterior">‹</button>
+                        <span class="pager-status" aria-live="polite"></span>
+                        <button type="button" class="button pager-next" aria-label="Próxima página">›</button>
+                    </div>
+                </div>
+                <div class="actions home-actions">
+                    <button type="button" id="help-btn" class="button">Ajuda</button>
+                    <button type="button" id="stats-btn" class="button">Estatísticas</button>
                 </div>
             </div>
 
-            <div id="difficulty-selection" class="difficulty-selection hidden">
-                <p class="selection-prompt" id="difficulty-prompt">Escolha o nível de dificuldade:</p>
-                <button class="button difficulty-btn easy-btn" data-difficulty="EASY">Fácil</button>
-                <button class="button difficulty-btn medium-btn" data-difficulty="MEDIUM">Médio</button>
-                <button class="button difficulty-btn hard-btn" data-difficulty="HARD">Difícil</button>
-                <button class="button difficulty-btn hardcore-btn" data-difficulty="HARD" data-hardcore="true">Hardcore</button>
-                <button class="button difficulty-btn fun-btn" data-difficulty="LITE" data-fun="true">Sem Pressão</button>
-                <div class="secondary-buttons">
-                    <button id="change-category-btn" class="button">Trocar Categoria</button>
+            <div id="topic-selection" class="screen hidden" data-fit-floor="0.7">
+                <h2 id="topic-title" class="title"></h2>
+                <span data-ornament="divider"></span>
+                <p class="prompt">Escolha o que jogar</p>
+                <div id="topic-windows" class="windows"></div>
+                <div class="pager hidden">
+                    <button type="button" class="button pager-previous" aria-label="Página anterior">‹</button>
+                    <span class="pager-status" aria-live="polite"></span>
+                    <button type="button" class="button pager-next" aria-label="Próxima página">›</button>
+                </div>
+                <div class="actions">
+                    <button type="button" id="topic-back-btn" class="button">Voltar ao início</button>
                 </div>
             </div>
 
-            <div id="time-selection" class="time-selection hidden">
-                <p class="selection-prompt" id="time-prompt">Escolha o tempo inicial da partida:</p>
-                <div class="time-options">
-                    <button class="button time-btn" data-time="30">30 segundos</button>
-                    <button class="button time-btn" data-time="45">45 segundos</button>
-                    <button class="button time-btn" data-time="60">60 segundos</button>
-                    <button class="button time-btn time-custom-btn" data-time="custom">Personalizado</button>
+            <div id="difficulty-selection" class="screen hidden">
+                <span data-ornament="rosette"></span>
+                <h2 class="title" id="difficulty-prompt"></h2>
+                <span data-ornament="divider"></span>
+                <p class="prompt">Escolha a dificuldade</p>
+                <div class="choices">
+                    <button type="button" class="button difficulty-btn easy-btn" data-difficulty="EASY">Fácil</button>
+                    <button type="button" class="button difficulty-btn medium-btn" data-difficulty="MEDIUM">Médio</button>
+                    <button type="button" class="button difficulty-btn hard-btn" data-difficulty="HARD">Difícil</button>
+                    <button type="button" class="button difficulty-btn hardcore-btn" data-difficulty="HARD" data-hardcore="true">Hardcore</button>
+                    <button type="button" class="button difficulty-btn fun-btn" data-difficulty="LITE" data-fun="true">Sem Pressão</button>
+                </div>
+                <div class="actions">
+                    <button type="button" id="change-category-btn" class="button">Trocar tema</button>
+                </div>
+            </div>
+
+            <div id="time-selection" class="screen hidden">
+                <span data-ornament="rosette"></span>
+                <h2 class="title" id="time-prompt"></h2>
+                <span data-ornament="divider"></span>
+                <p class="prompt">Escolha o tempo inicial</p>
+                <div class="choices">
+                    <button type="button" class="button time-btn" data-time="30">30 segundos</button>
+                    <button type="button" class="button time-btn" data-time="45">45 segundos</button>
+                    <button type="button" class="button time-btn" data-time="60">60 segundos</button>
+                    <button type="button" class="button time-btn" data-time="custom">Personalizado</button>
                 </div>
                 <div id="custom-time-input" class="custom-time-input hidden">
-                    <input type="number" id="custom-time-value" class="custom-time-field" min="10" max="600" placeholder="Segundos (10-600)">
-                    <button id="confirm-custom-time" class="button">Confirmar</button>
+                    <input type="number" inputmode="numeric" id="custom-time-value" class="custom-time-field" min="10" max="600" placeholder="10 a 600" aria-label="Tempo em segundos, de 10 a 600">
+                    <button type="button" id="confirm-custom-time" class="button button-gold">Confirmar</button>
                 </div>
-                <div class="secondary-buttons">
-                    <button id="change-difficulty-btn" class="button">Trocar Dificuldade</button>
+                <div class="actions">
+                    <button type="button" id="change-difficulty-btn" class="button">Trocar dificuldade</button>
                 </div>
             </div>
 
-            <div id="help-screen" class="help-screen hidden">
-                <h2 class="help-title">Como Jogar</h2>
+            <div id="help-screen" class="screen hidden" data-fit-floor="0.85">
+                <h2 class="title">Como jogar</h2>
+                <span data-ornament="divider"></span>
                 <div class="help-list">
-                    <div class="help-item">
-                        <span class="badge badge-category">Categorias</span>
-                        <p class="help-text">Antes de escolher a dificuldade, você escolhe uma categoria: <b>Bíblia</b>, <b>Santos</b>, <b>Concílios</b> ou <b>Igreja</b>. As perguntas do jogo vêm apenas da categoria escolhida.</p>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Temas</h3>
+                        <p class="help-text">Antes da dificuldade, você escolhe um tema: <span id="help-category-names"></span>. As perguntas vêm só do tema escolhido.</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-timer">Tempo</span>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Tempo</h3>
                         <p class="help-text">O tempo de jogo é escolhido antes de começar (30s, 45s, 60s ou personalizado).</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-pause">Pausa</span>
-                        <p class="help-text">O tempo pausa enquanto a explicação da pergunta estiver na tela, exceto no modo <span class="badge badge-hardcore badge-inline">Hardcore</span>, onde ele nunca para.</p>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Pausa</h3>
+                        <p class="help-text">O tempo pausa enquanto a explicação da pergunta estiver na tela, exceto no modo <b>Hardcore</b>, onde ele nunca para.</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-bonus">Bônus</span>
-                        <p class="help-text">Ao acertar uma pergunta, você ganha tempo: <span class="badge badge-easy badge-inline">Fácil +3s</span> <span class="badge badge-medium badge-inline">Médio +2s</span> <span class="badge badge-hard badge-inline">Difícil +1s</span></p>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Bônus</h3>
+                        <p class="help-text">Ao acertar uma pergunta, você ganha tempo: <b>Fácil +3s</b> <b>Médio +2s</b> <b>Difícil +1s</b></p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-hardcore">Hardcore</span>
-                        <p class="help-text">Um único erro encerra o jogo. Você ganha <span class="badge badge-bonus badge-inline">+3s a cada 5 acertos</span> e não vê explicações.</p>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Hardcore</h3>
+                        <p class="help-text">Um único erro encerra o jogo. Você ganha <b>+3s a cada 5 acertos</b> e não vê explicações.</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-victory">Vitória</span>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Vitória</h3>
                         <p class="help-text">Para vencer, o número de respostas certas deve ser no mínimo o dobro do número de erros.</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-lite">Sem Pressão</span>
-                        <p class="help-text">Modo sem cronômetro: as perguntas aparecem em ordem (Fáceis, Médias e Difíceis), cada uma com uma <span class="badge badge-medium badge-inline">etiqueta</span> indicando a categoria. O jogo termina no botão <b>Finalizar</b> ou ao responder todas as perguntas.</p>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Sem Pressão</h3>
+                        <p class="help-text">Modo sem cronômetro: as perguntas aparecem em ordem (Fáceis, Médias e Difíceis), cada uma com uma <b>etiqueta</b> indicando a dificuldade. O jogo termina no botão <b>Finalizar</b> ou ao responder todas as perguntas.</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-record">Recorde</span>
-                        <p class="help-text">Cada nível guarda a sua melhor partida (winstreak). A 3 acertos do recorde, uma tag acima da pergunta mostra quanto falta; ao superá-lo, o app avisa com um novo recorde.</p>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Recorde</h3>
+                        <p class="help-text">Cada tempo inicial de cada nível tem o seu recorde, que é o total de acertos da partida. A 3 acertos do recorde, uma etiqueta acima da pergunta mostra quanto falta; ao superá-lo, o jogo avisa.</p>
                     </div>
-                    <div class="help-item">
-                        <span class="badge badge-stats">Estatísticas</span>
-                        <p class="help-text">A tela <b>Estatísticas</b> reúne as respostas por categoria e nível, o aproveitamento geral e o maior winstreak. Você pode <b>filtrar</b> por categorias e dificuldades, <b>Exportar</b> uma imagem bonita dos resultados filtrados ou <b>Zerar Tudo</b> (com confirmação).</p>
-                    </div>
-                </div>
-                <button id="help-back-btn" class="button">Voltar ao Início</button>
-            </div>
-
-            <div id="stats-screen" class="stats-screen hidden">
-                <h2 class="stats-title">Estatísticas Gerais</h2>
-                <div class="stats-filters">
-                    <div class="filter-group">
-                        <p class="filter-title">Categorias</p>
-                        <label class="filter-option"><input type="checkbox" class="filter-category" value="biblia" checked> Bíblia</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-category" value="santos" checked> Santos</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-category" value="concilios" checked> Concílios</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-category" value="igreja" checked> Igreja</label>
-                    </div>
-                    <div class="filter-group">
-                        <p class="filter-title">Dificuldades</p>
-                        <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="facil" checked> Fácil</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="medio" checked> Médio</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="dificil" checked> Difícil</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="hardcore" checked> Hardcore</label>
-                        <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="lite" checked> Sem Pressão</label>
+                    <div class="help-item" data-page-item>
+                        <h3 class="help-name">Estatísticas</h3>
+                        <p class="help-text">A tela <b>Estatísticas</b> reúne as respostas por tema e nível, o aproveitamento geral e o maior recorde. Você pode <b>filtrar</b> por temas e dificuldades, <b>Exportar</b> uma imagem dos resultados filtrados ou <b>Zerar Tudo</b> (com confirmação).</p>
                     </div>
                 </div>
-                <div class="stats-card">
-                    <p class="stats-total">Questões respondidas: <span id="stats-total-answered">0</span></p>
-                    <p class="stats-total">Acertos: <span id="stats-total-correct">0</span></p>
-                    <p class="stats-max-streak">Maior Winstreak: <span id="stats-max-streak">0</span></p>
-                    <p class="stats-hit-rate" id="stats-hit-rate">Aproveitamento: 0%</p>
+                <div class="pager hidden">
+                    <button type="button" class="button pager-previous" aria-label="Página anterior">‹</button>
+                    <span class="pager-status" aria-live="polite"></span>
+                    <button type="button" class="button pager-next" aria-label="Próxima página">›</button>
                 </div>
-                <div class="stats-table">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Categoria</th>
-                                <th>Nível</th>
-                                <th>Respondidas</th>
-                                <th>Acertos</th>
-                                <th>Aproveitamento</th>
-                            </tr>
-                        </thead>
-                        <tbody id="stats-table-body"></tbody>
-                    </table>
-                </div>
-                <div class="stats-actions">
-                    <button id="export-btn" class="button export-btn">Exportar Resultados</button>
-                    <button id="reset-stats-btn" class="button reset-stats-btn">Zerar Tudo</button>
-                </div>
-                <button id="stats-back-btn" class="button">Voltar ao Início</button>
-            </div>
-
-            <div id="game-over-screen" class="game-over-screen hidden">
-                <div class="game-over-container">
-                    <p id="game-over-message" class="game-over-message"></p>
-                    <p id="game-over-summary" class="game-over-summary"></p>
-                    <p id="game-over-new-record" class="game-over-new-record hidden"></p>
-                    <p id="game-over-record" class="game-over-record hidden"></p>
-                    <p id="game-over-result" class="game-over-result"></p>
-                    <div class="game-over-actions">
-                        <button id="restart-btn" class="button">Jogar de Novo</button>
-                        <button id="exit-btn" class="button button-secondary">Sair para Início</button>
-                    </div>
+                <div class="actions">
+                    <button type="button" id="help-back-btn" class="button">Voltar ao início</button>
                 </div>
             </div>
 
-            <div id="quiz-card" class="quiz-card hidden">
-                <div id="record-tag" class="record-tag hidden"></div>
-                <div id="difficulty-tag" class="difficulty-tag hidden"></div>
-                <p id="question-text" class="question-text"></p>
-                <div id="alternatives-container" class="alternatives-container">
-                    <!-- Alternatives will be loaded here by JavaScript -->
+            <div id="stats-screen" class="screen hidden" data-fit-floor="0.85">
+                <h2 class="title">Estatísticas</h2>
+                <span data-ornament="divider"></span>
+                <div class="filter-group" id="category-filters" data-page-item>
+                    <p class="filter-title">Temas</p>
                 </div>
-                <div id="feedback-container" class="feedback-container hidden">
-                    <p id="feedback-message" class="feedback-message"></p>
-                    <p id="correct-answer" class="correct-answer"></p>
-                    <p id="explanation" class="explanation"></p>
-                    <p id="reference" class="reference"></p>
-                    <button id="next-question-btn" class="button">Próxima Pergunta</button>
+                <div class="filter-group" data-page-item>
+                    <p class="filter-title">Dificuldades</p>
+                    <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="facil" checked> Fácil</label>
+                    <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="medio" checked> Médio</label>
+                    <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="dificil" checked> Difícil</label>
+                    <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="hardcore" checked> Hardcore</label>
+                    <label class="filter-option"><input type="checkbox" class="filter-difficulty" value="lite" checked> Sem Pressão</label>
                 </div>
-                <button id="give-up-btn" class="button give-up-btn">Desistir</button>
+                <div class="stats-card" data-page-item>
+                    <p>Respondidas: <span id="stats-total-answered">0</span></p>
+                    <p>Acertos: <span id="stats-total-correct">0</span></p>
+                    <p class="stats-max-streak">Maior Recorde: <span id="stats-max-streak">0</span></p>
+                    <p id="stats-hit-rate">Aproveitamento: 0%</p>
+                </div>
+                <table class="stats-table" data-page-group>
+                    <thead>
+                        <tr><th>Tema</th><th>Nível</th><th>Respostas</th><th>Acertos</th><th>Taxa</th></tr>
+                    </thead>
+                    <tbody id="stats-table-body"></tbody>
+                </table>
+                <div class="pager hidden">
+                    <button type="button" class="button pager-previous" aria-label="Página anterior">‹</button>
+                    <span class="pager-status" aria-live="polite"></span>
+                    <button type="button" class="button pager-next" aria-label="Próxima página">›</button>
+                </div>
+                <div class="actions">
+                    <button type="button" id="export-btn" class="button button-gold">Exportar</button>
+                    <button type="button" id="reset-stats-btn" class="button">Zerar tudo</button>
+                    <button type="button" id="stats-back-btn" class="button">Voltar ao início</button>
+                </div>
             </div>
-            <div id="loading-message" class="loading-message">
-                Carregando perguntas...
+
+            <div id="game-over-screen" class="screen game-over-screen hidden">
+                <span data-ornament="rosette"></span>
+                <p id="game-over-message" class="big-title"></p>
+                <p id="game-over-result" class="big-title"></p>
+                <span data-ornament="divider"></span>
+                <p id="game-over-summary" class="game-over-summary"></p>
+                <p id="game-over-new-record" class="game-over-new-record hidden"></p>
+                <p id="game-over-record" class="game-over-record hidden"></p>
+                <div class="actions actions-stacked">
+                    <button type="button" id="restart-btn" class="button button-gold">Jogar de novo</button>
+                    <button type="button" id="exit-btn" class="button">Sair para o início</button>
+                </div>
+            </div>
+
+            <div id="quiz-card" class="screen quiz-card hidden">
+                <div class="page">
+                    <div id="record-tag" class="tag record-tag hidden"></div>
+                    <div id="difficulty-tag" class="difficulty-tag hidden"></div>
+                    <p id="question-text" class="question-text" tabindex="-1"></p>
+                    <div id="alternatives-container" class="alternatives-container"></div>
+                    <div id="feedback-container" class="feedback-container hidden">
+                        <p id="feedback-message" class="feedback-message" aria-live="polite"></p>
+                        <span data-ornament="divider"></span>
+                        <p class="answer-label">A resposta certa é</p>
+                        <p id="correct-answer" class="correct-answer"></p>
+                        <p id="explanation" class="explanation"></p>
+                        <p id="reference" class="reference"></p>
+                        <button type="button" id="next-question-btn" class="button button-wine">Próxima pergunta</button>
+                    </div>
+                </div>
+                <button type="button" id="give-up-btn" class="button give-up-btn">Desistir</button>
+            </div>
+
+            <div id="loading-message" class="screen hidden">
+                <span data-ornament="rosette"></span>
+                <p class="prompt">Carregando perguntas...</p>
+            </div>
+
+            <div id="error-screen" class="screen hidden">
+                <span data-ornament="rosette"></span>
+                <p class="prompt">Não foi possível carregar as perguntas. Verifique sua conexão e tente de novo.</p>
+                <div class="actions actions-stacked">
+                    <button type="button" id="retry-btn" class="button button-gold">Tentar de novo</button>
+                    <button type="button" id="error-exit-btn" class="button">Sair para o início</button>
+                </div>
             </div>
         </main>
     </div>
-    <div id="reset-modal" class="modal-overlay hidden">
+
+    <div id="reset-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
         <div class="modal-box">
-            <h2 class="modal-title">Zerar Estatísticas</h2>
-            <p class="modal-text">Essa ação não pode ser desfeita, ao clicar aqui você perde todos os seus dados.</p>
-            <div class="modal-buttons">
-                <button id="reset-cancel-btn" class="button button-secondary">Cancelar</button>
-                <button id="reset-confirm-btn" class="button reset-confirm-btn">Zerar Tudo</button>
+            <h2 class="modal-title" id="reset-modal-title">Zerar estatísticas</h2>
+            <p class="modal-text">Você perde todas as estatísticas e todos os recordes. Essa ação não pode ser desfeita.</p>
+            <div class="actions">
+                <button type="button" id="reset-cancel-btn" class="button button-ink">Cancelar</button>
+                <button type="button" id="reset-confirm-btn" class="button button-wine">Zerar tudo</button>
             </div>
         </div>
     </div>
+
     <div id="print-area" class="print-area">
         <div class="print-card">
-<div class="print-inner">
-                <div class="print-ornament">✝</div>
+            <div class="print-inner">
+                <span data-ornament="rosette"></span>
                 <h1 class="print-title">Códice</h1>
                 <p class="print-subtitle">Quiz Teológico</p>
-                <div class="print-divider">
-                    <span class="print-divider-line"></span>
-                    <span class="print-divider-diamond">◆</span>
-                    <span class="print-divider-line"></span>
-                </div>
+                <span data-ornament="divider"></span>
 
                 <div id="print-empty" class="print-empty hidden">
                     <p class="print-empty-title">Ainda sem estatísticas</p>
@@ -246,12 +281,12 @@
                         </div>
                         <div class="print-stat" id="print-stat-streak">
                             <span class="print-stat-value" id="print-max-streak">0</span>
-                            <span class="print-stat-label">Maior Winstreak</span>
+                            <span class="print-stat-label">Maior Recorde</span>
                         </div>
                     </div>
                     <table class="print-table" id="print-table">
                         <thead>
-                            <tr><th>Categoria</th><th>Nível</th><th>Respondidas</th><th>Acertos</th><th>Aproveitamento</th></tr>
+                            <tr><th>Tema</th><th>Nível</th><th>Respondidas</th><th>Acertos</th><th>Aproveitamento</th></tr>
                         </thead>
                         <tbody id="print-table-body"></tbody>
                     </table>
@@ -268,7 +303,7 @@
             </div>
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
-    <script src="app.js"></script>
+
+    <script type="module" src="src/main.js"></script>
 </body>
 </html>

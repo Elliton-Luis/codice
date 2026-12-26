@@ -1,0 +1,756 @@
+[
+  {
+    "id": 68,
+    "question": "Qual apóstolo foi crucificado de cabeça para baixo, segundo a tradição?",
+    "options": [
+      "Pedro",
+      "Paulo",
+      "André",
+      "Tiago"
+    ],
+    "answer": 0,
+    "explanation": "A tradição afirma que Pedro pediu para ser crucificado de cabeça para baixo.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 141,
+    "question": "Qual santa é padroeira das mães e mãe de Santo Agostinho?",
+    "options": [
+      "Santa Mônica",
+      "Santa Helena",
+      "Santa Ana",
+      "Santa Isabel"
+    ],
+    "answer": 0,
+    "explanation": "Santa Mônica rezou por anos pela conversão de seu filho Agostinho.",
+    "reference": "Confissões de Santo Agostinho"
+  },
+  {
+    "id": 142,
+    "question": "Qual soldado romano martirizado é padroeiro dos atletas?",
+    "options": [
+      "São Sebastião",
+      "São Jorge",
+      "São Cristóvão",
+      "São Lourenço"
+    ],
+    "answer": 0,
+    "explanation": "São Sebastião, oficial romano, foi martirizado por sua fé e é padroeiro dos atletas e soldados.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 143,
+    "question": "Qual santo é invocado como protetor dos viajantes?",
+    "options": [
+      "São Cristóvão",
+      "Santo Expedito",
+      "São Rafael",
+      "São Miguel"
+    ],
+    "answer": 0,
+    "explanation": "A piedade popular invoca São Cristóvão como protetor dos viajantes.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 144,
+    "question": "Qual santo fundou a Companhia de Jesus?",
+    "options": [
+      "Santo Inácio de Loyola",
+      "São Francisco Xavier",
+      "São Pedro Canísio",
+      "São Roberto Belarmino"
+    ],
+    "answer": 0,
+    "explanation": "Santo Inácio de Loyola fundou a Companhia de Jesus, aprovada em 1540.",
+    "reference": "Constituições da Companhia de Jesus"
+  },
+  {
+    "id": 145,
+    "question": "Qual santa italiana é conhecida como a santa das causas impossíveis?",
+    "options": [
+      "Santa Rita de Cássia",
+      "Santa Luzia",
+      "Santa Águeda",
+      "Santa Clara"
+    ],
+    "answer": 0,
+    "explanation": "Santa Rita de Cássia é invocada como padroeira das causas impossíveis.",
+    "reference": "Vida de Santa Rita"
+  },
+  {
+    "id": 146,
+    "question": "Qual diácono romano foi martirizado sobre uma grelha?",
+    "options": [
+      "São Lourenço",
+      "Santo Estêvão",
+      "São Tarcísio",
+      "São Ceferino"
+    ],
+    "answer": 0,
+    "explanation": "São Lourenço, diácono de Roma, foi martirizado sobre uma grelha no ano 258.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 147,
+    "question": "Qual santa francesa, pastora, liderou os exércitos para libertar a França?",
+    "options": [
+      "Santa Joana d'Arc",
+      "Santa Bernadete",
+      "Santa Genoveva",
+      "Santa Margarida Maria"
+    ],
+    "answer": 0,
+    "explanation": "Santa Joana d'Arc, guiada por suas visões, conduziu os exércitos franceses e foi martirizada em 1431.",
+    "reference": "Processo de Joana d'Arc"
+  },
+  {
+    "id": 148,
+    "question": "Qual santo de Assis recebeu os estigmas de Cristo no Monte Alverne?",
+    "options": [
+      "São Francisco de Assis",
+      "Santo Antônio",
+      "São Pio de Pietrelcina",
+      "São João da Cruz"
+    ],
+    "answer": 0,
+    "explanation": "São Francisco recebeu os estigmas em 1224, no Monte Alverne, marcando seu corpo com as chagas de Cristo.",
+    "reference": "Vida de São Francisco"
+  },
+  {
+    "id": 212,
+    "question": "Qual santo é o fundador da Ordem dos Frades Menores?",
+    "options": [
+      "São Francisco de Assis",
+      "São Domingos",
+      "Santo Inácio de Loyola",
+      "São Boaventura"
+    ],
+    "answer": 0,
+    "explanation": "São Francisco fundou a Ordem dos Frades Menores em 1209.",
+    "reference": "Vida de São Francisco"
+  },
+  {
+    "id": 213,
+    "question": "Qual santo fundou a Ordem dos Pregadores, conhecida como dominicanos?",
+    "options": [
+      "São Domingos de Gusmão",
+      "São Francisco de Assis",
+      "São Pedro Nolasco",
+      "Santo Alberto Magno"
+    ],
+    "answer": 0,
+    "explanation": "São Domingos de Gusmão fundou a Ordem dos Pregadores para a pregação e o estudo.",
+    "reference": "Vida de São Domingos"
+  },
+  {
+    "id": 214,
+    "question": "Qual santa, esposa de um rei da Hungria, doou seus bens aos pobres após ficar viúva?",
+    "options": [
+      "Santa Isabel da Hungria",
+      "Santa Edwiges",
+      "Santa Clotilde",
+      "Santa Margarida"
+    ],
+    "answer": 0,
+    "explanation": "Santa Isabel da Hungria, princesa e viúva, dedicou a vida à caridade.",
+    "reference": "Vida de Santa Isabel"
+  },
+  {
+    "id": 215,
+    "question": "Qual santo, chamado de Doutor da Graça, é o autor da obra A Cidade de Deus?",
+    "options": [
+      "Santo Agostinho",
+      "São Jerônimo",
+      "São Tomás de Aquino",
+      "Santo Ambrósio"
+    ],
+    "answer": 0,
+    "explanation": "Santo Agostinho escreveu A Cidade de Deus e as Confissões.",
+    "reference": "A Cidade de Deus"
+  },
+  {
+    "id": 216,
+    "question": "Qual santo fundou a Congregação da Missão, conhecida como lazaristas, para servir os pobres?",
+    "options": [
+      "São Vicente de Paulo",
+      "São Camilo de Lélis",
+      "São João de Deus",
+      "São José Calasanz"
+    ],
+    "answer": 0,
+    "explanation": "São Vicente de Paulo dedicou a vida aos pobres e fundou os lazaristas.",
+    "reference": "Vida de São Vicente de Paulo"
+  },
+  {
+    "id": 217,
+    "question": "Qual santa, mãe do imperador Constantino, peregrinou à Terra Santa e venerou a Santa Cruz?",
+    "options": [
+      "Santa Helena",
+      "Santa Pulquéria",
+      "Santa Mônica",
+      "Santa Bárbara"
+    ],
+    "answer": 0,
+    "explanation": "A tradição diz que Santa Helena encontrou a Cruz de Cristo em Jerusalém.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 218,
+    "question": "Qual santo, sacerdote polonês, ofereceu sua vida no lugar de um pai de família em Auschwitz?",
+    "options": [
+      "São Maximiliano Kolbe",
+      "São José Cottolengo",
+      "São Pio de Pietrelcina",
+      "São João Bosco"
+    ],
+    "answer": 0,
+    "explanation": "São Maximiliano Kolbe morreu no lugar de outro prisioneiro no campo de concentração.",
+    "reference": "Martírio de São Maximiliano"
+  },
+  {
+    "id": 219,
+    "question": "Qual santa é invocada para os males dos olhos e é a padroeira dos cegos?",
+    "options": [
+      "Santa Luzia",
+      "Santa Águeda",
+      "Santa Apolônia",
+      "Santa Bárbara"
+    ],
+    "answer": 0,
+    "explanation": "Santa Luzia, mártir de Siracusa, é invocada para a proteção dos olhos.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 220,
+    "question": "Qual santo jesuíta é chamado de Apóstolo da Índia e do Japão?",
+    "options": [
+      "São Francisco Xavier",
+      "São Pedro Canísio",
+      "São Roberto Belarmino",
+      "São Luís Gonzaga"
+    ],
+    "answer": 0,
+    "explanation": "São Francisco Xavier, companheiro de Inácio de Loyola, evangelizou o Oriente.",
+    "reference": "Cartas de São Francisco Xavier"
+  },
+  {
+    "id": 221,
+    "question": "Qual santa fundou a Ordem das Ursulinas para a educação das meninas?",
+    "options": [
+      "Santa Ângela Mérici",
+      "Santa Rosa de Lima",
+      "Santa Teresa de Ávila",
+      "Santa Clara"
+    ],
+    "answer": 0,
+    "explanation": "Santa Ângela Mérici fundou as Ursulinas no século XVI.",
+    "reference": "Vida de Santa Ângela"
+  },
+  {
+    "id": 222,
+    "question": "Qual santo, abade de Claraval, é chamado de Doutor Melífluo por sua doce pregação?",
+    "options": [
+      "São Bernardo de Claraval",
+      "Santo Anselmo",
+      "São Pedro Damião",
+      "São Bruno"
+    ],
+    "answer": 0,
+    "explanation": "São Bernardo, grande pregador medieval, foi proclamado Doutor da Igreja.",
+    "reference": "Vida de São Bernardo"
+  },
+  {
+    "id": 593,
+    "question": "Qual santa de Assis, primeira seguidora de São Francisco, fundou as Pobres Damas em São Damião?",
+    "options": [
+      "Santa Clara de Assis",
+      "Santa Inês de Praga",
+      "Santa Ângela de Foligno",
+      "Santa Isabel da Hungria"
+    ],
+    "answer": 0,
+    "explanation": "Sob a orientação de São Francisco, Santa Clara fundou em São Damião a ordem das Pobres Damas, hoje chamadas Clarissas.",
+    "reference": "Vida de Santa Clara (Tomás de Celano)"
+  },
+  {
+    "id": 594,
+    "question": "Qual santo italiano, ex-soldado, fundou a Ordem dos Ministros dos Enfermos (camilianos), cujo hábito preto traz uma cruz vermelha?",
+    "options": [
+      "São Caetano de Thiene",
+      "São Camilo de Léllis",
+      "São Vicente de Paulo",
+      "São Jerônimo Emiliani"
+    ],
+    "answer": 1,
+    "explanation": "São Camilo de Léllis fundou os Ministros dos Enfermos e adotou a cruz vermelha no hábito como sinal de caridade para com os doentes.",
+    "reference": "Vida de São Camilo de Léllis"
+  },
+  {
+    "id": 596,
+    "question": "Qual santo francês fundou os Irmãos das Escolas Cristãs, dedicando-se à educação gratuita de meninos pobres e sendo hoje o patrono dos professores?",
+    "options": [
+      "São José Calasanz",
+      "São João Bosco",
+      "São Marcelino Champagnat",
+      "São João Batista de La Salle"
+    ],
+    "answer": 3,
+    "explanation": "São João Batista de La Salle fundou a Congregação dos Irmãos das Escolas Cristãs e foi proclamado patrono dos educadores.",
+    "reference": "Vida de São João Batista de La Salle"
+  },
+  {
+    "id": 597,
+    "question": "Qual santo, mestre da escola catedral de Reims, fundou na Cartuxa a ordem contemplativa dos cartuxos, marcada pelo silêncio e pela vida eremítica?",
+    "options": [
+      "São Bruno",
+      "São Bernardo de Claraval",
+      "São Romualdo",
+      "São Norberto"
+    ],
+    "answer": 0,
+    "explanation": "São Bruno fundou a Ordem dos Cartuxos na Grande Cartuxa, na França, caracterizada pelo isolamento, silêncio e oração contemplativa.",
+    "reference": "Vida de São Bruno"
+  },
+  {
+    "id": 598,
+    "question": "Qual santa sueca, mãe de oito filhos e fundadora da Ordem do Santíssimo Salvador (brigidinas), foi declarada uma das padroeiras da Europa?",
+    "options": [
+      "Santa Catarina de Sena",
+      "Santa Brígida da Suécia",
+      "Santa Teresa de Ávila",
+      "Santa Isabel da Hungria"
+    ],
+    "answer": 1,
+    "explanation": "Santa Brígida da Suécia fundou a Ordem Brigidina e, junto com Santa Catarina de Sena e Santa Teresa Benedita da Cruz, é padroeira da Europa.",
+    "reference": "Revelações de Santa Brígida; Vida de Santa Brígida"
+  },
+  {
+    "id": 599,
+    "question": "Qual santo alemão, convertido após sobreviver a uma tempestade, fundou no vale de Prémontré os cônegos regulares chamados premonstratenses (norbertinos)?",
+    "options": [
+      "São Bruno",
+      "São Romualdo",
+      "Santo Antônio Abade",
+      "São Norberto"
+    ],
+    "answer": 3,
+    "explanation": "São Norberto de Xanten fundou a Ordem Premonstratense em Prémontré em 1120, após sua conversão num temporal.",
+    "reference": "Vida de São Norberto"
+  },
+  {
+    "id": 600,
+    "question": "Qual bispo de Genebra, Doutor da Igreja, escreveu a Filoteia (Introdução à Vida Devota), guia clássico de espiritualidade para os leigos?",
+    "options": [
+      "São Francisco de Sales",
+      "São Francisco de Assis",
+      "São Francisco Xavier",
+      "Santo Afonso de Ligório"
+    ],
+    "answer": 0,
+    "explanation": "São Francisco de Sales escreveu a Filoteia, obra que ensina a santidade na vida cotidiana, e é Doutor da Igreja.",
+    "reference": "Filoteia, Introdução à Vida Devota"
+  },
+  {
+    "id": 601,
+    "question": "Qual bispo de Alexandria, grande defensor da fé nicena contra o arianismo, escreveu a Vida de Santo Antão, obra que difundiu o ideal monástico?",
+    "options": [
+      "São Basílio Magno",
+      "São Gregório de Nazianzo",
+      "Santo Atanásio",
+      "São Cirilo de Alexandria"
+    ],
+    "answer": 2,
+    "explanation": "Santo Atanásio, bispo de Alexandria e defensor do Concílio de Niceia, escreveu a Vida de Santo Antão, fundamental para o monaquismo.",
+    "reference": "Vida de Santo Antão (Santo Atanásio)"
+  },
+  {
+    "id": 602,
+    "question": "Qual sacerdote francês, fundador da Companhia de Maria e das Filhas da Sabedoria, escreveu o Tratado da Verdadeira Devoção à Santíssima Virgem?",
+    "options": [
+      "São João Eudes",
+      "São Luís Maria Grignion de Montfort",
+      "Santo Afonso de Ligório",
+      "São Bento"
+    ],
+    "answer": 1,
+    "explanation": "São Luís Maria Grignion de Montfort escreveu o Tratado da Verdadeira Devoção à Santíssima Virgem, de profunda espiritualidade mariana.",
+    "reference": "Tratado da Verdadeira Devoção à Santíssima Virgem"
+  },
+  {
+    "id": 604,
+    "question": "Qual monge beneditino inglês, chamado de Venerável, escreveu a História Eclesiástica do Povo Inglês e é considerado Doutor da Igreja?",
+    "options": [
+      "São Bento",
+      "São Beda",
+      "Santo Anselmo",
+      "São Bonifácio"
+    ],
+    "answer": 1,
+    "explanation": "São Beda, o Venerável, monge de Jarrow, escreveu a História Eclesiástica do Povo Inglês e foi declarado Doutor da Igreja.",
+    "reference": "História Eclesiástica do Povo Inglês (São Beda)"
+  },
+  {
+    "id": 605,
+    "question": "Qual monge sírio, Doutor da Igreja, defendeu a veneração das imagens sagradas contra os iconoclastas em sua obra Sobre as Imagens Sagradas?",
+    "options": [
+      "São João Crisóstomo",
+      "São João Clímaco",
+      "São João Damasceno",
+      "São João da Cruz"
+    ],
+    "answer": 2,
+    "explanation": "São João Damasceno, monge do mosteiro de São Sabas, escreveu tratados em defesa da veneração das imagens na controvérsia iconoclasta.",
+    "reference": "Sobre as Imagens Sagradas (São João Damasceno)"
+  },
+  {
+    "id": 606,
+    "question": "Qual santa, cortesã de Alexandria convertida ao não conseguir entrar numa igreja em Jerusalém, viveu cerca de 47 anos como eremita no deserto além do Jordão?",
+    "options": [
+      "Santa Maria Egipcíaca",
+      "Santa Maria Madalena",
+      "Santa Pelágia",
+      "Santa Teodora"
+    ],
+    "answer": 0,
+    "explanation": "Santa Maria Egipcíaca converteu-se em Jerusalém e levou vida penitente de eremita no deserto, sendo encontrada pelo abade Zósimo.",
+    "reference": "Vida de Santa Maria Egipcíaca (atribuída a Sofrônio de Jerusalém)"
+  },
+  {
+    "id": 607,
+    "question": "Qual bispo de Reims batizou o rei franco Clóvis no Natal, acontecimento decisivo para a cristianização da França?",
+    "options": [
+      "São Martinho de Tours",
+      "São Germano de Auxerre",
+      "São Hilário de Poitiers",
+      "São Remígio"
+    ],
+    "answer": 3,
+    "explanation": "São Remígio, bispo de Reims, batizou o rei Clóvis I, marco fundamental da conversão dos francos ao cristianismo.",
+    "reference": "História dos Francos (Gregório de Tours)"
+  },
+  {
+    "id": 608,
+    "question": "Qual princesa de Kiev, avó do príncipe Vladimir, recebeu o batismo em Constantinopla e é venerada como a primeira santa do povo russo?",
+    "options": [
+      "Santa Olga de Kiev",
+      "Santa Helena",
+      "Santa Pulquéria",
+      "Santa Teodora"
+    ],
+    "answer": 0,
+    "explanation": "Santa Olga de Kiev, batizada com o nome Helena, é considerada a primeira santa da Rússia e preparou a cristianização da Rus.",
+    "reference": "Crônica dos Tempos Passados (Povest vremennykh let)"
+  },
+  {
+    "id": 609,
+    "question": "Qual tírio, consagrado bispo por Santo Atanásio, evangelizou o reino de Axum e é chamado de Apóstolo da Etiópia?",
+    "options": [
+      "São Cirilo de Alexandria",
+      "São Frumêncio",
+      "São Basílio Magno",
+      "São Pantaleão"
+    ],
+    "answer": 1,
+    "explanation": "São Frumêncio foi ordenado bispo de Axum por Santo Atanásio e tornou-se o primeiro bispo da Etiópia, sendo chamado de Abba Selama.",
+    "reference": "História Eclesiástica (Rufino de Aquileia)"
+  },
+  {
+    "id": 610,
+    "question": "Segundo uma tradição antiga, qual apóstolo pregou na Índia e deu origem aos cristãos de São Tomé do Malabar, em Kerala?",
+    "options": [
+      "São Bartolomeu",
+      "São Filipe",
+      "São Tomé (Tomás)",
+      "São Mateus"
+    ],
+    "answer": 2,
+    "explanation": "A tradição afirma que o apóstolo Tomé evangelizou a Índia, originando as comunidades dos cristãos de São Tomé em Kerala.",
+    "reference": "Tradição das Igrejas de São Tomé (Kerala)"
+  },
+  {
+    "id": 612,
+    "question": "Qual missionário irlandês fundou mosteiros como Luxeuil e Bobbio na Europa continental, difundindo um cristianismo de regra austera?",
+    "options": [
+      "São Patrício",
+      "São Beda",
+      "Santo Agostinho de Cantuária",
+      "São Columbano"
+    ],
+    "answer": 3,
+    "explanation": "São Columbano, monge irlandês, fundou mosteiros na Gália e na Itália, como Luxeuil e Bobbio, onde sua regra rigorosa foi seguida.",
+    "reference": "Vida de São Columbano (Jonas de Bobbio)"
+  },
+  {
+    "id": 613,
+    "question": "Segundo a tradição, qual apóstolo, missionário na Armênia, sofreu o martírio por ter sido esfolado vivo antes de ser decapitado?",
+    "options": [
+      "São Bartolomeu",
+      "São Tiago Menor",
+      "São Simão Cananeu",
+      "São Matias"
+    ],
+    "answer": 0,
+    "explanation": "A tradição martirológica narra que São Bartolomeu, um dos Doze, foi esfolado vivo e depois decapitado na Armênia.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 614,
+    "question": "Qual bispo de Antioquia, discípulo de São João e autor de sete cartas, escreveu que era trigo de Deus e devia ser moído pelos dentes das feras em Roma?",
+    "options": [
+      "São Policarpo de Esmirna",
+      "Santo Inácio de Antioquia",
+      "São Clemente de Roma",
+      "São Justino Mártir"
+    ],
+    "answer": 1,
+    "explanation": "Santo Inácio de Antioquia, martirizado em Roma, escreveu na Carta aos Romanos que era trigo de Deus a ser moído pelos dentes das feras.",
+    "reference": "Carta aos Romanos (Santo Inácio de Antioquia)"
+  },
+  {
+    "id": 615,
+    "question": "Qual bispo de Esmirna, discípulo do apóstolo João, foi martirizado na fogueira por volta do ano 155, recusando-se a renunciar a Cristo?",
+    "options": [
+      "Santo Inácio de Antioquia",
+      "São Clemente de Roma",
+      "São Policarpo",
+      "Santo Irineu de Lião"
+    ],
+    "answer": 2,
+    "explanation": "São Policarpo, bispo de Esmirna e discípulo do apóstolo João, sofreu o martírio na fogueira, conforme o relato do Martírio de Policarpo.",
+    "reference": "Martírio de São Policarpo"
+  },
+  {
+    "id": 616,
+    "question": "Qual jovem santa italiana, ferida mortalmente ao resistir a uma agressão em 1902, perdoou o agressor pouco antes de morrer e foi canonizada com a mãe presente?",
+    "options": [
+      "Santa Inês",
+      "Santa Ágata",
+      "Santa Lúcia",
+      "Santa Maria Goretti"
+    ],
+    "answer": 3,
+    "explanation": "Santa Maria Goretti, mártir da pureza, perdoou Alessandro Serenelli antes de morrer e foi canonizada em 1950 com sua mãe presente na cerimônia.",
+    "reference": "Processo de canonização de Santa Maria Goretti"
+  },
+  {
+    "id": 617,
+    "question": "Qual jesuíta japonês, um dos 26 mártires de Nagasaki (1597), pregou do alto da cruz momentos antes de ser morto?",
+    "options": [
+      "São Paulo Miki",
+      "São Francisco Xavier",
+      "São Lorenzo Ruiz",
+      "São João Soan de Goto"
+    ],
+    "answer": 0,
+    "explanation": "São Paulo Miki, jesuíta japonês, foi crucificado com os 26 mártires de Nagasaki e pregou aos fiéis desde a cruz.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 618,
+    "question": "Qual frade franciscano paulista, nascido em 1739, é o primeiro santo nascido no Brasil, célebre pelas pílulas de papel abençoadas?",
+    "options": [
+      "São José de Anchieta",
+      "Santo Antônio de Sant'Anna Galvão (Frei Galvão)",
+      "Santa Paulina do Coração Agonizante de Jesus",
+      "São Francisco Xavier"
+    ],
+    "answer": 1,
+    "explanation": "Frei Galvão, nascido em Guaratinguetá, foi canonizado em 2007 como o primeiro santo nascido no Brasil, sendo famoso pelas pílulas de papel.",
+    "reference": "Processo de canonização de Frei Galvão (2007)"
+  },
+  {
+    "id": 622,
+    "question": "Qual arcebispo de San Salvador, defensor dos pobres durante a guerra civil, foi assassinado enquanto celebrava a Missa em 1980 e canonizado em 2018?",
+    "options": [
+      "Santo Alberto Hurtado",
+      "Santo Óscar Romero",
+      "Dom Hélder Câmara",
+      "São Toríbio de Mogrovejo"
+    ],
+    "answer": 1,
+    "explanation": "Santo Óscar Romero, arcebispo de San Salvador, foi morto em 24 de março de 1980 durante a celebração da Missa e canonizado em 2018.",
+    "reference": "Homilias de Dom Óscar Romero; canonização (2018)"
+  },
+  {
+    "id": 623,
+    "question": "Qual religiosa da Ordem da Visitação recebeu em Paray-le-Monial as revelações de Jesus sobre o Sagrado Coração (1673-1675), difundindo essa devoção na Igreja?",
+    "options": [
+      "Santa Joana de Chantal",
+      "Santa Teresa de Ávila",
+      "Santa Margarida Maria Alacoque",
+      "Santa Catarina de Sena"
+    ],
+    "answer": 2,
+    "explanation": "Santa Margarida Maria Alacoque, monja da Visitação em Paray-le-Monial, recebeu as aparições do Sagrado Coração de Jesus entre 1673 e 1675.",
+    "reference": "Autobiografia de Santa Margarida Maria Alacoque"
+  },
+  {
+    "id": 624,
+    "question": "Qual noviça das Filhas da Caridade recebeu em 1830 a visão de Nossa Senhora que deu origem à Medalha Milagrosa, com a invocação Ó Maria concebida sem pecado, rogai por nós?",
+    "options": [
+      "Santa Bernadette Soubirous",
+      "Santa Lúcia de Fátima",
+      "Santa Margarida Maria Alacoque",
+      "Santa Catarina Labouré"
+    ],
+    "answer": 3,
+    "explanation": "Santa Catarina Labouré, das Filhas da Caridade, recebeu em Paris a visão de Nossa Senhora que originou a Medalha Milagrosa.",
+    "reference": "Vida de Santa Catarina Labouré"
+  },
+  {
+    "id": 626,
+    "question": "Por que São Tarcísio, jovem leigo do século III, é venerado como padroeiro dos coroinhas e ministros da Eucaristia?",
+    "options": [
+      "Morreu ao transportar a Sagrada Eucaristia para cristãos presos em Roma",
+      "Escreveu a oração da Via-sacra para os condenados",
+      "Foi o primeiro a compor hinos eucarísticos da Igreja",
+      "Custodiava o tesouro litúrgico do Papa Dâmaso"
+    ],
+    "answer": 0,
+    "explanation": "A tradição, ligada a um epitáfio atribuído ao Papa Dâmaso, conta que o jovem Tarcísio, levando a Eucaristia às prisões de Roma, preferiu morrer a entregar o Corpo de Cristo, tornando-se modelo e padroeiro dos que servem o altar.",
+    "reference": "Tradição da Igreja; epitáfio atribuído ao Papa Dâmaso"
+  },
+  {
+    "id": 627,
+    "question": "Qual missionário belga dedicou a vida aos leprosos da ilha de Molokai, no Havaí, e morreu contagiado pela doença no fim do século XIX?",
+    "options": [
+      "São Damião de Molokai",
+      "Santo Antônio Maria Claret",
+      "São João de Brito",
+      "São Pedro Chanel"
+    ],
+    "answer": 0,
+    "explanation": "O religioso dos Sagrados Corações, chamado Damião, viveu entre os leprosos do Havaí desde 1873, transformou o leprosário e ali contraiu a lepra, da qual morreu em 1889, sendo canonizado por Bento XVI em 2009.",
+    "reference": "Cartas de São Damião de Molokai"
+  },
+  {
+    "id": 628,
+    "question": "Qual sacerdote de Praga, no século XIV, é venerado como mártir do sigilo da confissão por ter preferido morrer a revelar um segredo sacramental?",
+    "options": [
+      "São João Nepomuceno",
+      "São João Maria Vianney",
+      "São João Bosco",
+      "São João Crisóstomo"
+    ],
+    "answer": 0,
+    "explanation": "Segundo a tradição, o vigário-geral João Nepomuceno recusou contar ao rei Venceslau IV o que ouvira em confissão e foi lançado ao rio Vltava em 1393; por isso é protetor dos confessores e do segredo da confissão.",
+    "reference": "Martirológico Romano, 16 de maio"
+  },
+  {
+    "id": 629,
+    "question": "Qual cardeal-arcebispo de Milão tornou-se o grande executor da reforma do Concílio de Trento, fundando seminários e convocando sínodos diocesanos?",
+    "options": [
+      "São Carlos Borromeu",
+      "São Roberto Belarmino",
+      "São Filipe Néri",
+      "São Pedro Canísio"
+    ],
+    "answer": 0,
+    "explanation": "Quando Trento mandou criar seminários para o clero, Borromeu, sobrinho de Pio IV, foi modelo de bispo reformador em Milão, visitou a diocese, fez catecismos e reorganizou a vida pastoral no fim do século XVI.",
+    "reference": "Concílio de Trento, Sessão XXIII (decreto sobre os seminários)"
+  },
+  {
+    "id": 631,
+    "question": "Qual monge egípcio do século IV é lembrado como organizador do cenobitismo, ou seja, da vida monástica em comunidade sob um superior?",
+    "options": [
+      "São Pacômio",
+      "Santo Antão do Deserto",
+      "São Simeão Estilita",
+      "São Bento de Núrsia"
+    ],
+    "answer": 0,
+    "explanation": "Pacômio fundou em Tabenési, no alto Egito, uma família de mosteiros com vida comum, trabalho e obediência a um superior, enquanto Santo Antão representava o ideal eremítico solitário.",
+    "reference": "Vida de São Pacômio"
+  },
+  {
+    "id": 632,
+    "question": "Qual asceta sírio do século V passou os últimos anos de vida sobre o alto de uma coluna, pregando e atendendo peregrinos que vinham de longe?",
+    "options": [
+      "São Simeão Estilita",
+      "Santo Antão",
+      "São Pacômio",
+      "São Bernardo de Claraval"
+    ],
+    "answer": 0,
+    "explanation": "Para fugir das multidões que o procuravam, Simeão subiu a um estilobato, uma coluna com plataforma, onde viveu por décadas em oração e penitência perto de Antioquia; morreu em 459.",
+    "reference": "Teodoreto de Ciro, História Religiosa (São Simeão Estilita)"
+  },
+  {
+    "id": 633,
+    "question": "Qual bispo de Mira, na atual Turquia, é lembrado por ter dado secretamente dotes a três moças pobres para salvá-las do desespero, sendo ligado ao nascimento do Papai Noel?",
+    "options": [
+      "São Nicolau de Mira",
+      "São Lourenço de Roma",
+      "São Martinho de Tours",
+      "Santo Agostinho de Hipona"
+    ],
+    "answer": 0,
+    "explanation": "A Legenda Áurea narra que Nicolau socorreu três moças, confiando-lhes dote em segredo para que pudessem casar; dessa caridade nasceu a figura natalina de São Nicolau, o Papai Noel.",
+    "reference": "Jacopo de Varazze, Legenda Áurea (São Nicolau)"
+  },
+  {
+    "id": 634,
+    "question": "Qual bispo da Capadócia, Doutor da Igreja, escreveu regras de vida monástica que serviram de base ao monaquismo oriental e fundou um grande hospital junto à sua catedral?",
+    "options": [
+      "São Basílio Magno",
+      "São Gregório de Nissa",
+      "São João Crisóstomo",
+      "São Gregório Nazianzeno"
+    ],
+    "answer": 0,
+    "explanation": "Bispo de Cesareia, Basílio Magno redigiu as Grandes e as Pequenas Regras monásticas, defendeu a divindade do Espírito Santo e organizou a Basiliada, complexo de hospitais e abrigos que marcou a caridade da Igreja.",
+    "reference": "Grandes Regras de São Basílio Magno"
+  },
+  {
+    "id": 635,
+    "question": "Qual dominicano espanhol do século XV, apelidado de anjo do juízo, percorreu a Europa convidando à penitência e à conversão na época do Cisma do Ocidente?",
+    "options": [
+      "São Vicente Ferrer",
+      "São Domingos de Gusmão",
+      "São Tomás de Aquino",
+      "São Bernardino de Sena"
+    ],
+    "answer": 0,
+    "explanation": "Pregador incansável, Vicente Ferrer anunciou a conversão em Espanha, França e Itália no tempo do Cisma (1378-1417), com numerosas conversões narradas, e é padroeiro da província de Valência.",
+    "reference": "Vida de São Vicente Ferrer"
+  },
+  {
+    "id": 636,
+    "question": "Qual franciscano de Sena popularizou a devoção ao Santíssimo Nome de Jesus, pregando diante de um painel com as letras IHS dentro de um sol radiante?",
+    "options": [
+      "São Bernardino de Sena",
+      "São Francisco de Assis",
+      "Santo Antônio de Pádua",
+      "São Boaventura"
+    ],
+    "answer": 0,
+    "explanation": "No século XV, Bernardino, pregador da observância franciscana, difundiu o monograma de Cristo, IHS, chamando o povo a venerar o Nome de Jesus, e a Santa Sé aprovou seu culto.",
+    "reference": "Sermões de São Bernardino de Sena"
+  },
+  {
+    "id": 637,
+    "question": "Qual chanceler da Inglaterra, erudito e pai de família, foi decapitado em 1535 por recusar reconhecer o rei como chefe supremo da Igreja?",
+    "options": [
+      "São Tomás More",
+      "São João Fisher",
+      "São Eduardo o Confessor",
+      "São Canuto"
+    ],
+    "answer": 0,
+    "explanation": "Tomás More, amigo de Erasmo e autor de Utopia, recusou jurar o ato que tornava Henrique VIII cabeça da Igreja da Inglaterra; preso na Torre de Londres, morreu mártir em 1535 e é padroeiro dos governantes e juristas.",
+    "reference": "Cartas da Torre de Londres de São Tomás More"
+  },
+  {
+    "id": 638,
+    "question": "Qual duque do século X governou a Boêmia com espírito cristão e foi morto na porta de uma igreja pelo próprio irmão, sendo venerado como padroeiro dos tchecos?",
+    "options": [
+      "São Venceslau",
+      "São Ladislau",
+      "Santo Estêvão da Hungria",
+      "São Casimiro"
+    ],
+    "answer": 0,
+    "explanation": "Václav (Venceslau), duque da Boêmia, protegeu a fé e os pobres; assassinado por seu irmão Boleslau em 935, tornou-se símbolo nacional da Boêmia e de todos os tchecos.",
+    "reference": "Martirológico Romano, 28 de setembro"
+  }
+]

@@ -1,0 +1,665 @@
+[
+  {
+    "id": 160,
+    "question": "Em qual cidade foi celebrado o Concílio de Nicéia?",
+    "options": [
+      "Nicéia",
+      "Roma",
+      "Jerusalém",
+      "Alexandria"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Nicéia ocorreu em 325, na cidade de Nicéia, na Ásia Menor.",
+    "reference": "História dos Concílios"
+  },
+  {
+    "id": 161,
+    "question": "Qual concílio condenou a heresia de Nestório, que dividia a pessoa de Cristo?",
+    "options": [
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia",
+      "Concílio de Nicéia",
+      "Concílio de Constantinopla I"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Éfeso (431) condenou Nestório e proclamou Maria como Mãe de Deus.",
+    "reference": "Concílio de Éfeso"
+  },
+  {
+    "id": 162,
+    "question": "Qual concílio ecumênico foi convocado por São João XXIII como um novo Pentecostes?",
+    "options": [
+      "Concílio Vaticano II",
+      "Concílio Vaticano I",
+      "Concílio de Trento",
+      "Concílio de Florença"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio Vaticano II (1962-1965) renovou a liturgia e a vida da Igreja.",
+    "reference": "Sacrosanctum Concilium"
+  },
+  {
+    "id": 163,
+    "question": "Qual concílio definiu a divindade do Espírito Santo?",
+    "options": [
+      "Concílio de Constantinopla I",
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia",
+      "Concílio de Nicéia"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Constantinopla I (381) ampliou o Credo, afirmando a divindade do Espírito Santo.",
+    "reference": "Credo Niceno-Constantinopolitano"
+  },
+  {
+    "id": 164,
+    "question": "Qual concílio do século XV buscou a união com as Igrejas Orientais?",
+    "options": [
+      "Concílio de Florença",
+      "Concílio de Lião",
+      "Concílio de Basileia",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Florença (1439) proclamou a união com as Igrejas Orientais.",
+    "reference": "Laetentur Caeli"
+  },
+  {
+    "id": 165,
+    "question": "Qual concílio definiu solenemente o cânon dos livros bíblicos?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Florença",
+      "Concílio de Vienne",
+      "Concílio de Latrão V"
+    ],
+    "answer": 0,
+    "explanation": "Trento, em 1546, confirmou solenemente o cânon das Sagradas Escrituras.",
+    "reference": "Decreto de Trento sobre as Escrituras"
+  },
+  {
+    "id": 168,
+    "question": "Qual concílio definiu a veneração das sagradas imagens, encerrando a iconoclastia?",
+    "options": [
+      "Concílio de Nicéia II",
+      "Concílio de Nicéia I",
+      "Concílio de Constantinopla II",
+      "Concílio de Calcedônia"
+    ],
+    "answer": 0,
+    "explanation": "O Segundo Concílio de Nicéia (787) definiu a veneração das imagens.",
+    "reference": "Concílio de Nicéia II"
+  },
+  {
+    "id": 247,
+    "question": "Qual heresia, que negava a divindade de Cristo, foi condenada no Concílio de Nicéia?",
+    "options": [
+      "O arianismo",
+      "O nestorianismo",
+      "O pelagianismo",
+      "O monofisismo"
+    ],
+    "answer": 0,
+    "explanation": "Nicéia (325) condenou Ário, que negava a divindade do Filho.",
+    "reference": "Credo Niceno"
+  },
+  {
+    "id": 248,
+    "question": "Qual heresia, que confundia as naturezas de Cristo, foi condenada em Calcedônia?",
+    "options": [
+      "O monofisismo",
+      "O arianismo",
+      "O donatismo",
+      "O gnosticismo"
+    ],
+    "answer": 0,
+    "explanation": "Calcedônia (451) respondeu a Eutiques, que fundia as naturezas de Cristo.",
+    "reference": "Definição de Calcedônia"
+  },
+  {
+    "id": 249,
+    "question": "Em qual cidade foi realizado o Concílio de 431, que definiu a maternidade divina de Maria?",
+    "options": [
+      "Éfeso",
+      "Roma",
+      "Alexandria",
+      "Antioquia"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Éfeso ocorreu na cidade de Éfeso, na Ásia Menor.",
+    "reference": "Concílio de Éfeso"
+  },
+  {
+    "id": 250,
+    "question": "O que significa a palavra heresia, no contexto dos concílios?",
+    "options": [
+      "Uma doutrina contrária à fé ensinada pela Igreja",
+      "Uma forma de oração",
+      "Um livro litúrgico",
+      "Um canto da Missa"
+    ],
+    "answer": 0,
+    "explanation": "Heresia é a negação obstinada de uma verdade de fé.",
+    "reference": "Catecismo da Igreja Católica 2089"
+  },
+  {
+    "id": 251,
+    "question": "Qual concílio condenou o monotelismo, que afirmava haver uma só vontade em Cristo?",
+    "options": [
+      "Concílio de Constantinopla III",
+      "Concílio de Nicéia II",
+      "Concílio de Latrão",
+      "Concílio de Éfeso"
+    ],
+    "answer": 0,
+    "explanation": "Constantinopla III (680) definiu as duas vontades de Cristo, divina e humana.",
+    "reference": "Concílio de Constantinopla III"
+  },
+  {
+    "id": 252,
+    "question": "Qual concílio do século XII definiu que a eleição do Papa exigia dois terços dos votos dos cardeais?",
+    "options": [
+      "Concílio de Latrão III",
+      "Concílio de Latrão IV",
+      "Concílio de Lyon I",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "Latrão III (1179) estabeleceu a maioria de dois terços para evitar cismas.",
+    "reference": "Concílio de Latrão III"
+  },
+  {
+    "id": 253,
+    "question": "Qual concílio do século XIII reafirmou a união com as Igrejas orientais e o Filioque?",
+    "options": [
+      "Concílio de Lyon II",
+      "Concílio de Florença",
+      "Concílio de Constança",
+      "Concílio de Basileia"
+    ],
+    "answer": 0,
+    "explanation": "Lyon II (1274) proclamou a união com os gregos e reafirmou o Filioque.",
+    "reference": "Concílio de Lyon II"
+  },
+  {
+    "id": 254,
+    "question": "Qual concílio condenou o pregador João Hus, executado em 1415?",
+    "options": [
+      "Concílio de Constança",
+      "Concílio de Basileia",
+      "Concílio de Pisa",
+      "Concílio de Florença"
+    ],
+    "answer": 0,
+    "explanation": "Constança julgou e condenou João Hus por suas teses.",
+    "reference": "Concílio de Constança"
+  },
+  {
+    "id": 255,
+    "question": "Qual concílio, realizado entre 1545 e 1563, aconteceu em três períodos distintos?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Latrão V",
+      "Concílio de Vienne",
+      "Concílio de Basileia"
+    ],
+    "answer": 0,
+    "explanation": "Trento durou dezoito anos, em três fases, com vários papas.",
+    "reference": "História do Concílio de Trento"
+  },
+  {
+    "id": 256,
+    "question": "Qual concílio, no século IX, condenou o patriarca Fócio de Constantinopla?",
+    "options": [
+      "Concílio de Constantinopla IV",
+      "Concílio de Constantinopla III",
+      "Concílio de Nicéia II",
+      "Concílio de Latrão"
+    ],
+    "answer": 0,
+    "explanation": "Constantinopla IV (869-870) tratou da crise de Fócio.",
+    "reference": "Concílio de Constantinopla IV"
+  },
+  {
+    "id": 257,
+    "question": "Qual concílio também tratou da controvérsia sobre a pobreza franciscana?",
+    "options": [
+      "Concílio de Vienne",
+      "Concílio de Lyon I",
+      "Concílio de Lyon II",
+      "Concílio de Latrão"
+    ],
+    "answer": 0,
+    "explanation": "Vienne (1311) discutiu a questão da pobreza evangélica dos franciscanos.",
+    "reference": "Concílio de Vienne"
+  },
+  {
+    "id": 258,
+    "question": "Qual concílio foi convocado pelo imperador Teodósio I?",
+    "options": [
+      "Concílio de Constantinopla I",
+      "Concílio de Nicéia",
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia"
+    ],
+    "answer": 0,
+    "explanation": "Teodósio I convocou o Concílio de Constantinopla (381).",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 259,
+    "question": "Qual bispo de Alexandria presidiu o Concílio de Éfeso em 431?",
+    "options": [
+      "São Cirilo de Alexandria",
+      "Santo Atanásio",
+      "São Basílio",
+      "São Gregório Magno"
+    ],
+    "answer": 0,
+    "explanation": "São Cirilo de Alexandria presidiu os trabalhos de Éfeso.",
+    "reference": "Concílio de Éfeso"
+  },
+  {
+    "id": 461,
+    "question": "O bispo Fótino de Sírmio ensinou que Jesus era um mero homem sobre quem o Verbo divino desceu, negando a divindade do Cristo. Qual sínodo de 351 condenou explicitamente essa doutrina subordinacionista?",
+    "options": [
+      "Sínodo de Sírmio",
+      "Sínodo de Rimini",
+      "Concílio de Cartago",
+      "Concílio de Sárdica"
+    ],
+    "answer": 0,
+    "explanation": "Em 351, o Sínodo de Sírmio anatematizou Fótino e sua cristologia, que se assemelhava ao adocionismo, num momento em que Constâncio II buscava fórmulas de compromisso com o arianismo.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 462,
+    "question": "Em 359, hospedados por decisão do imperador Constâncio II, muitos bispos ocidentais cederam e aceitaram uma fórmula ariana 'homoeana', segundo a qual o Filho seria apenas semelhante (hómoios) ao Pai. Que sínodo foi esse?",
+    "options": [
+      "Sínodo de Sárdica",
+      "Sínodo de Rimini",
+      "Concílio de Hipona",
+      "Concílio de Orange"
+    ],
+    "answer": 1,
+    "explanation": "O Sínodo de Rimini (Ariminum), realizado com o sínodo oriental de Selêucia, sancionou em 359 a fórmula homoeana imposta pelo imperador, episódio que Jerônimo resumiu com a célebre queixa sobre o mundo que acordou 'ariano'.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 463,
+    "question": "Reunido em 343 na atual Sófia para tentar superar a crise ariana, este sínodo reconheceu formalmente o direito de bispos depostos recorrerem ao bispo de Roma, precedente das apelações à Santa Sé. Qual era?",
+    "options": [
+      "Sínodo de Sírmio",
+      "Concílio de Calcedônia",
+      "Sínodo de Sárdica",
+      "Sínodo de Rimini"
+    ],
+    "answer": 2,
+    "explanation": "O Sínodo de Sárdica (343) acolheu o recurso de bispos condenados ao papa Júlio I, estabelecendo dispositivo canônico que influenciaria a jurisdição e o primado romanos.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 464,
+    "question": "Convocado por Cesário de Arles e celebrado em 529, este sínodo condenou o semipelagianismo ao ensinar que a graça precisa e inicia o próprio começo da fé (initium fidei), sem suprimir o livre-arbítrio. Qual foi?",
+    "options": [
+      "Concílio de Cartago",
+      "Sínodo de Sárdica",
+      "Concílio de Éfeso",
+      "Sínodo de Orange"
+    ],
+    "answer": 3,
+    "explanation": "O Sínodo de Orange (529) declarou que o crer, o iniciar a fé e o perseverar são dons da graça, sentimentais contra os semipelagianos; seus cânones foram posteriormente confirmados pelo papa Bonifácio II.",
+    "reference": "Cânones do Sínodo de Orange (529)"
+  },
+  {
+    "id": 465,
+    "question": "O primeiro sínodo de Toledo, celebrado por volta de 400, condenou uma heresia nascida na Hispânia que mesclava doutrinas de extração maniqueísta com rigorismo ascético radical. Qual heresia era essa?",
+    "options": [
+      "Pelagianismo",
+      "Nestorianismo",
+      "Adocianismo",
+      "Priscilianismo"
+    ],
+    "answer": 3,
+    "explanation": "O Sínodo de Toledo de 400 anatematizou o priscilianismo, movimento ligado a Prisciliano, executado em 385, acusado de ensinos esotéricos, dualistas e de ascetismo extremo.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 466,
+    "question": "Foi neste concílio visigótico, celebrado logo após a conversão do rei Recaredo ao catolicismo (589), que o Ocidente acrescentou ao Credo niceno a cláusula de que o Espírito Santo procede do Pai 'e do Filho' (Filioque). Onde ele ocorreu?",
+    "options": [
+      "Rimini",
+      "Tréveris",
+      "Mérida",
+      "Toledo"
+    ],
+    "answer": 3,
+    "explanation": "O III Concílio de Toledo (589) introduziu o Filioque na recitação do Credo da liturgia hispânica, prática que depois se difundiu por todo o Ocidente.",
+    "reference": "III Concílio de Toledo (589)"
+  },
+  {
+    "id": 467,
+    "question": "O sínodo romano celebrado sob o papa Dâmaso I, em 382, condenou a doutrina de um bispo para quem Cristo não possuía alma humana racional, pois o Logos ocuparia o lugar da mente. Que heresia foi condenada?",
+    "options": [
+      "Apolinarismo",
+      "Macedonianismo",
+      "Monotelismo",
+      "Adocianismo"
+    ],
+    "answer": 0,
+    "explanation": "O Sínodo de Roma (382) reprovou o apolinarismo: Apolinário de Laodiceia mutilava a humanidade de Cristo ao negar-lhe a alma humana intelectual, antecipando condenações que se seguiram nos sínodos orientais.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 468,
+    "question": "Celebrado por volta de 306 e dotado de um cânon célebre sobre a continência dos clérigos (cânon 33), este concílio ocorreu em região da Península Ibérica próxima a Granada. Em que província ficou sediado?",
+    "options": [
+      "Lusitânia",
+      "Tarragona",
+      "Galécia",
+      "Bética"
+    ],
+    "answer": 3,
+    "explanation": "O Concílio de Elvira, na Bética hispânica, determinou pela primeira vez o celibato/continência plena de bispos, presbíteros e diáconos, marco da disciplina clerical ocidental.",
+    "reference": "Cânon 33 do Concílio de Elvira (c. 306)"
+  },
+  {
+    "id": 469,
+    "question": "O cânon 6 do Concílio de Nicéia (325), ao regular a jurisdição eclesiástica, resguardou as antigas prerrogativas de quais sedes, definindo solenemente a extensão de sua autoridade?",
+    "options": [
+      "Roma, Constantinopla e Jerusalém",
+      "Alexandria, Éfeso e Corinto",
+      "Antioquia, Cartago e Milão",
+      "Roma, Alexandria e Antioquia"
+    ],
+    "answer": 3,
+    "explanation": "O cânon 6 de Nicéia reconheceu os antigos privilégios de Roma, de Alexandria (sobre o Egito e a Líbia) e de Antioquia, articulando a hierarquia das grandes sedes no Oriente.",
+    "reference": "Cânon 6 do Concílio de Nicéia (325)"
+  },
+  {
+    "id": 470,
+    "question": "O cânon 3 do Primeiro Concílio de Constantinopla (381) conferiu à nova capital imperial qual prerrogativa em relação à sé de Roma, decisão que o Ocidente não acolheu de imediato?",
+    "options": [
+      "Jurisdição universal sobre toda a Igreja",
+      "Primazia de honra logo após Roma",
+      "Direito de presidir todos os concílios",
+      "Título de sede do apóstolo Pedro"
+    ],
+    "answer": 1,
+    "explanation": "O cânon 3 concedeu a Constantinopla a primazia de honra secundária a Roma, por ser considerada a 'nova Roma'; essa equiparação só foi pacificada tardiamente nas igrejas orientais.",
+    "reference": "Cânon 3 do Concílio de Constantinopla I (381)"
+  },
+  {
+    "id": 471,
+    "question": "Dirigido pelo patriarca Dióscoro de Alexandria em 449, um sínodo depôs o bispo Flaviano de Constantinopla e absolveu Eutiques, num julgamento anulado pelo papa como um 'latrocínio'. Como ficou conhecido?",
+    "options": [
+      "Segundo Concílio de Calcedônia",
+      "Sínodo do Carvalho",
+      "Concílio de Antioquia",
+      "Ladrão de Éfeso"
+    ],
+    "answer": 3,
+    "explanation": "O sínodo de 449, dominado por Dióscoro, foi chamado de Ladrão de Éfeso (Latrocinium Ephesinum), título cunhado por Leão I, e foi juridicamente desfeito quatro anos depois, em Calcedônia.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 472,
+    "question": "O cânon 28 do Concílio de Calcedônia (451) levantou a questão da primazia ao conceder em termos honoríficos um tratamento a Constantinopla que o papa Leão I recusou ratificar. O que ele decidiu?",
+    "options": [
+      "Conferir a Jerusalém a primazia universal",
+      "Submeter Alexandria à autoridade de Constantinopla",
+      "Elevar Constantinopla à paridade de honra com Roma",
+      "Transferir a sede pontifícia para o Oriente"
+    ],
+    "answer": 2,
+    "explanation": "O cânon 28 elevou Constantinopla, 'nova Roma', à igualdade de privilégios com Roma no Oriente; Leão I contestou a decisão por considerar que ela desrespeitava os cânones antigos e o primado romano.",
+    "reference": "Cânon 28 do Concílio de Calcedônia (451)"
+  },
+  {
+    "id": 473,
+    "question": "A luta das imagens, que preparou o Sétimo Concílio Ecumênico (Nicéia II, 787), foi iniciada em 726 por um imperador que mandou retirar e destruir ícones. Qual imperador deu início a essa primeira fase da iconoclastia?",
+    "options": [
+      "Constantino V Coprônimo",
+      "Teodósio II",
+      "Justiniano I",
+      "Leão III, o Isáurio"
+    ],
+    "answer": 3,
+    "explanation": "Leão III, o Isáurio, deflagrou a iconoclastia a partir de 726; Constantino V a intensificou. Nicéia II, convocado sob Irene, restaurou a veneração das imagens presidido pelo patriarca Tarásio.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 474,
+    "question": "O IV Concílio de Latrão (1215), que definiu a transubstanciação e obrigou a confissão anual dos fiéis, foi convocado e presidido por qual papa?",
+    "options": [
+      "Inocêncio IV",
+      "Gregório IX",
+      "Honório III",
+      "Inocêncio III"
+    ],
+    "answer": 3,
+    "explanation": "Inocêncio III convocou e dominou o IV Concílio de Latrão (1215), o mais importante do século XIII, marcado pelas definições doutrinais e pelas reformas disciplinares da Igreja.",
+    "reference": "Concílio de Latrão IV (1215)"
+  },
+  {
+    "id": 475,
+    "question": "Após a morte do antipapa Anacleto II, o papa Inocêncio II convocou em 1139 um concílio para condenar o cisma dos Pierleoni, reformar o clero e reafirmar a unidade da Igreja. Qual concílio foi esse?",
+    "options": [
+      "I Concílio de Latrão",
+      "III Concílio de Latrão",
+      "Concílio de Vienne",
+      "II Concílio de Latrão"
+    ],
+    "answer": 3,
+    "explanation": "O II Concílio de Latrão (1139), reunido por Inocêncio II, encerrou o cisma provocado por Anacleto II, excomungou seus partidários e aprovou medidas disciplinares contra o clericalismo simoníaco e concubinário.",
+    "reference": "Concílio de Latrão II (1139)"
+  },
+  {
+    "id": 476,
+    "question": "Como se chama a doutrina dos séculos XIV e XV, patrocinada sobretudo pelo Concílio de Basileia (1431-1439), segundo a qual um concílio geral teria autoridade superior à do papa?",
+    "options": [
+      "Galicanismo",
+      "Jansenismo",
+      "Curialismo",
+      "Conciliarismo"
+    ],
+    "answer": 3,
+    "explanation": "O conciliarismo, defendido em Basileia contra Eugênio IV, sustentava que a assembleia conciliar estava acima do Sumo Pontífice, tese que a Igreja acabou rejeitando em favor do primado papal.",
+    "reference": "Concílio de Basileia / História da Igreja"
+  },
+  {
+    "id": 477,
+    "question": "Em 1439, o decreto Exsultate Deo definiu a união com os armênios e expôs pela primeira vez, de modo sistemático, o ensinamento sobre os sete sacramentos, sua matéria e forma. De qual concílio ecumênico esse decreto faz parte?",
+    "options": [
+      "Concílio de Constança",
+      "Concílio de Basileia",
+      "Concílio de Latrão V",
+      "Concílio de Ferrara-Florença"
+    ],
+    "answer": 3,
+    "explanation": "O decreto Exsultate Deo (22 de novembro de 1439) é um dos documentos de união do Concílio de Ferrara-Florença, que ali fixou a doutrina católica dos sete sacramentos na sessão dedicada aos armênios.",
+    "reference": "Decreto Exsultate Deo (Florença, 1439)"
+  },
+  {
+    "id": 478,
+    "question": "Na sessão de 1516, sob Leão X, a bula Pastor aeternus gregem condenou a Sanção Pragmática de Bourges e proclamou que o papa possui autoridade suprema sobre todos os concílios. De qual concílio ecumênico emana essa decisão?",
+    "options": [
+      "IV Concílio de Latrão",
+      "Concílio de Basileia",
+      "Concílio de Constança",
+      "V Concílio de Latrão"
+    ],
+    "answer": 3,
+    "explanation": "O V Concílio de Latrão (1512-1517), com a bula Pastor aeternus gregem, rejeitou as pretensões galicanas da Sanção Pragmática e reafirmou o primado papal sobre o próprio concílio.",
+    "reference": "Bula Pastor aeternus gregem (Latrão V, 1516)"
+  },
+  {
+    "id": 479,
+    "question": "Promulgada em 1870 pelo Concílio Vaticano I, esta constituição dogmática tratou da relação entre fé e razão, condenando tanto o racionalismo quanto o fideísmo. Qual foi?",
+    "options": [
+      "Pastor Aeternus",
+      "Dei Verbum",
+      "Fides et Ratio",
+      "Dei Filius"
+    ],
+    "answer": 3,
+    "explanation": "A constituição Dei Filius (24 de abril de 1870) definiu a possibilidade e a credibilidade da fé humana pela razão, condenando os erros do racionalismo e do fideísmo antes da definição da infalibilidade.",
+    "reference": "Constituição Dei Filius (Vaticano I)"
+  },
+  {
+    "id": 480,
+    "question": "Qual documento do Concílio Vaticano II tratou das relações da Igreja com as religiões não cristãs, declarando que os judeus não podem ser acusados coletivamente de responsabilidade pela morte de Jesus?",
+    "options": [
+      "Unitatis Redintegratio",
+      "Dignitatis Humanae",
+      "Gaudium et Spes",
+      "Nostra Aetate"
+    ],
+    "answer": 3,
+    "explanation": "A declaração Nostra Aetate (28 de outubro de 1965), sobre as relações com as religiões não cristãs, afirmou que o povo judeu permanece muito amado por Deus e o isentou de uma culpa coletiva no deicídio.",
+    "reference": "Nostra Aetate (Vaticano II)"
+  },
+  {
+    "id": 481,
+    "question": "Celebrado em 692 em Constantinopla para completar os concílios quinto e sexto, este sínodo promulgou cânones de disciplina eclesiástica e litúrgica que a sede romana não acolheu como ecumênicos. Qual nome designa esse concílio?",
+    "options": [
+      "Concílio de Sárdica",
+      "Concílio de Vienne",
+      "Concílio de Antioquia",
+      "Concílio Trullano (Quinisexto)"
+    ],
+    "answer": 3,
+    "explanation": "O Concílio de Trullo (em grego 'Trullanos'), também chamado Quinisexto por 'completar' os concílios V e VI, reuniu-se em 692 sob Justiniano II e legislou a disciplina do Oriente, sem aceitação universal de Roma.",
+    "reference": "Concílio Trullano (Quinisexto, 692)"
+  },
+  {
+    "id": 482,
+    "question": "O cânon 20 do Concílio de Nicéia (325) proibiu uma prática litúrgica específica para os domingos e para o tempo pascal. Qual postura a norma prescrevia para a oração dominical?",
+    "options": [
+      "Ajoelhados",
+      "Prostrados",
+      "Sentados",
+      "De pé"
+    ],
+    "answer": 3,
+    "explanation": "O cânon 20 de Nicéia vetou a genuflexão aos domingos e na Páscoa, ordenando que os fiéis orassem de pé em sinal de vigília e ressurreição, norma reafirmada depois em Cartago.",
+    "reference": "Cânon 20 do Concílio de Nicéia (325)"
+  },
+  {
+    "id": 439,
+    "question": "Qual papa convocou o Concílio de Trento, aberto em 1545?",
+    "options": [
+      "Leão X",
+      "Inocêncio III",
+      "Paulo III",
+      "Pio V"
+    ],
+    "answer": 2,
+    "explanation": "O Concílio de Trento foi convocado pelo Papa Paulo III e aberto em dezembro de 1545, na cidade de Trento.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 443,
+    "question": "Qual constituição do Concílio Vaticano II fala sobre a Revelação divina e a Palavra de Deus?",
+    "options": [
+      "Sacrosanctum Concilium",
+      "Dignitatis Humanae",
+      "Dei Verbum",
+      "Lumen Gentium"
+    ],
+    "answer": 2,
+    "explanation": "A constituição dogmática Dei Verbum (1965) trata da Revelação de Deus e de sua transmissão pela Escritura e pela Tradição.",
+    "reference": "Dei Verbum (Concílio Vaticano II)"
+  },
+  {
+    "id": 444,
+    "question": "Qual imperatriz bizantina trabalhou pela restauração do culto das imagens e apoiou a convocação do Concílio de Nicéia II, em 787?",
+    "options": [
+      "Irene de Atenas",
+      "Teodora",
+      "Helena",
+      "Pulquéria"
+    ],
+    "answer": 0,
+    "explanation": "A imperatriz Irene, junto com seu filho Constantino VI, convocou o Segundo Concílio de Nicéia (787), que rejeitou a iconoclastia.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 451,
+    "question": "Qual foi o primeiro concílio ecumênico celebrado no Ocidente, na basílica de Latrão em Roma, no ano de 1123?",
+    "options": [
+      "I Concílio de Latrão",
+      "Concílio de Florença",
+      "IV Concílio de Latrão",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "Até então os concílios ecumênicos se realizaram no Oriente; o Primeiro Concílio de Latrão (1123) foi o primeiro do Ocidente.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 454,
+    "question": "Qual papa convocou o Quarto Concílio de Latrão, celebrado em Roma em 1215?",
+    "options": [
+      "Inocêncio III",
+      "Gregório VII",
+      "Celestino V",
+      "Bento XV"
+    ],
+    "answer": 0,
+    "explanation": "O Papa Inocêncio III convocou o IV Concílio de Latrão (1215), um dos mais importantes da Idade Média.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 455,
+    "question": "Qual concílio do século XIII foi o primeiro concílio ecumênico celebrado em território francês, na cidade de Lyon?",
+    "options": [
+      "Concílio de Constança",
+      "I Concílio de Lyon",
+      "Concílio de Vienne",
+      "Concílio de Florença"
+    ],
+    "answer": 1,
+    "explanation": "O Primeiro Concílio de Lyon (1245) foi o primeiro concílio ecumênico realizado na França.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 457,
+    "question": "Qual concílio, celebrado na França entre 1311 e 1312, foi convocado pelo Papa Clemente V?",
+    "options": [
+      "Concílio de Pisa",
+      "Concílio de Vienne",
+      "Concílio de Lyon II",
+      "Concílio de Constança"
+    ],
+    "answer": 1,
+    "explanation": "O Concílio de Vienne foi convocado por Clemente V e celebrado na França no início do século XIV.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 459,
+    "question": "O concílio ecumênico do século XV convocado para tratar da união entre Ocidente e Oriente começou em Ferrara e foi transferido para qual cidade italiana?",
+    "options": [
+      "Florença",
+      "Roma",
+      "Pisa",
+      "Nápoles"
+    ],
+    "answer": 0,
+    "explanation": "O concílio começou em Ferrara em 1438 e foi transferido para Florença em 1439, onde se proclamou a união com os gregos.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 460,
+    "question": "Qual foi o último concílio ecumênico celebrado antes do Concílio de Trento?",
+    "options": [
+      "Concílio de Vienne",
+      "Concílio de Basileia",
+      "V Concílio de Latrão",
+      "Concílio de Florença"
+    ],
+    "answer": 2,
+    "explanation": "O Quinto Concílio de Latrão (1512-1517) foi o último concílio ecumênico antes do Concílio de Trento (1545-1563).",
+    "reference": "História da Igreja"
+  }
+]

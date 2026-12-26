@@ -1,0 +1,548 @@
+[
+  {
+    "id": 97,
+    "question": "Qual dogma afirma que Maria foi preservada do pecado original desde a sua concepção?",
+    "options": [
+      "Imaculada Conceição",
+      "Assunção",
+      "Maternidade Divina",
+      "Virgindade Perpétua"
+    ],
+    "answer": 0,
+    "explanation": "A Imaculada Conceição foi definida em 1854 pelo Papa Pio IX.",
+    "reference": "Ineffabilis Deus"
+  },
+  {
+    "id": 98,
+    "question": "Qual dogma define que Maria foi elevada ao céu em corpo e alma?",
+    "options": [
+      "Assunção de Maria",
+      "Imaculada Conceição",
+      "Medianeira de todas as graças",
+      "Corredentora"
+    ],
+    "answer": 0,
+    "explanation": "O dogma da Assunção foi proclamado em 1950 por Pio XII.",
+    "reference": "Munificentissimus Deus"
+  },
+  {
+    "id": 119,
+    "question": "Qual palavra grega, que significa testemunha, deu origem à palavra mártir?",
+    "options": [
+      "Mártys",
+      "Diákonos",
+      "Apóstolos",
+      "Epískopos"
+    ],
+    "answer": 0,
+    "explanation": "Mártir vem do grego \"mártys\", que significa testemunha: o mártir dá testemunho de Cristo com a própria vida.",
+    "reference": "Grego do Novo Testamento"
+  },
+  {
+    "id": 149,
+    "question": "Qual Doutor da Igreja é chamado de Doutor Angélico?",
+    "options": [
+      "São Tomás de Aquino",
+      "Santo Agostinho",
+      "São Boaventura",
+      "São João Damasceno"
+    ],
+    "answer": 0,
+    "explanation": "São Tomás de Aquino, autor da Suma Teológica, é o Doutor Angélico.",
+    "reference": "Suma Teológica"
+  },
+  {
+    "id": 150,
+    "question": "Qual santo franciscano, autor do Itinerário da Mente para Deus, é o Doutor Seráfico?",
+    "options": [
+      "São Boaventura",
+      "São Duns Escoto",
+      "Santo Alberto Magno",
+      "São Tomás de Aquino"
+    ],
+    "answer": 0,
+    "explanation": "São Boaventura, mestre franciscano, é o Doutor Seráfico.",
+    "reference": "Itinerário da Mente para Deus"
+  },
+  {
+    "id": 151,
+    "question": "Qual sacerdote, o Cura d'Ars, é o padroeiro dos párocos?",
+    "options": [
+      "São João Maria Vianney",
+      "São João Bosco",
+      "São Filipe Néri",
+      "São Vicente de Paulo"
+    ],
+    "answer": 0,
+    "explanation": "São João Maria Vianney, pároco de Ars, é o padroeiro dos sacerdotes que exercem a cura de almas.",
+    "reference": "Vida do Cura d'Ars"
+  },
+  {
+    "id": 152,
+    "question": "Qual carmelita, autor da Noite Escura da Alma, é Doutor da Igreja?",
+    "options": [
+      "São João da Cruz",
+      "São João da Mata",
+      "São João de Deus",
+      "São João Eudes"
+    ],
+    "answer": 0,
+    "explanation": "São João da Cruz, com Santa Teresa, reformou o Carmelo e escreveu grandes obras místicas.",
+    "reference": "Noite Escura da Alma"
+  },
+  {
+    "id": 153,
+    "question": "Qual papa do século XX, o Papa Bom, convocou o Concílio Vaticano II?",
+    "options": [
+      "São João XXIII",
+      "São Pio X",
+      "São Paulo VI",
+      "São João Paulo I"
+    ],
+    "answer": 0,
+    "explanation": "São João XXIII, o Papa Bom, convocou o Concílio Vaticano II em 1959.",
+    "reference": "Gaudet Mater Ecclesia"
+  },
+  {
+    "id": 154,
+    "question": "Qual bispo evangelizador da Irlanda explicava a Trindade com um trevo?",
+    "options": [
+      "São Patrício",
+      "São Columbano",
+      "São Beda",
+      "São Bonifácio"
+    ],
+    "answer": 0,
+    "explanation": "São Patrício, apóstolo da Irlanda, usava o trevo de três folhas para falar da Santíssima Trindade.",
+    "reference": "Confissão de São Patrício"
+  },
+  {
+    "id": 155,
+    "question": "Qual santa italiana, Doutora da Igreja, convenceu o Papa a voltar a Roma de Avinhão?",
+    "options": [
+      "Santa Catarina de Sena",
+      "Santa Brígida",
+      "Santa Teresa de Ávila",
+      "Santa Hildegarda"
+    ],
+    "answer": 0,
+    "explanation": "Santa Catarina de Sena exortou o Papa Gregório XI a retornar de Avinhão para Roma.",
+    "reference": "Diálogos de Santa Catarina"
+  },
+  {
+    "id": 223,
+    "question": "Qual santo, bispo de Milão, batizou Santo Agostinho?",
+    "options": [
+      "Santo Ambrósio",
+      "Santo Atanásio",
+      "São Basílio",
+      "São Cirilo de Jerusalém"
+    ],
+    "answer": 0,
+    "explanation": "Santo Ambrósio batizou Agostinho na Vigília Pascal de 387.",
+    "reference": "Confissões de Santo Agostinho"
+  },
+  {
+    "id": 224,
+    "question": "Qual santo traduziu a Bíblia para o latim, produzindo a Vulgata?",
+    "options": [
+      "São Jerônimo",
+      "São João Crisóstomo",
+      "Santo Efrém",
+      "São Gregório de Nazianzo"
+    ],
+    "answer": 0,
+    "explanation": "São Jerônimo, por pedido do Papa Dâmaso, traduziu as Escrituras para o latim.",
+    "reference": "Vulgata Latina"
+  },
+  {
+    "id": 225,
+    "question": "Qual santo, arcebispo de Constantinopla, é chamado de Boca de Ouro por seus sermões?",
+    "options": [
+      "São João Crisóstomo",
+      "São Basílio Magno",
+      "São Gregório de Nissa",
+      "São Gregório de Nazianzo"
+    ],
+    "answer": 0,
+    "explanation": "São João Crisóstomo foi grande pregador e patriarca de Constantinopla.",
+    "reference": "Homilias de São João Crisóstomo"
+  },
+  {
+    "id": 226,
+    "question": "Qual santo compôs os hinos Pange Lingua e Tantum Ergo para a festa do Santíssimo Sacramento?",
+    "options": [
+      "São Tomás de Aquino",
+      "São Boaventura",
+      "Santo Alberto Magno",
+      "São Gregório Magno"
+    ],
+    "answer": 0,
+    "explanation": "São Tomás de Aquino compôs o Ofício do Santíssimo Sacramento a pedido do Papa.",
+    "reference": "Ofício de Corpus Christi"
+  },
+  {
+    "id": 227,
+    "question": "Qual santo, papa, escreveu a Regra Pastoral para orientar o ministério dos bispos?",
+    "options": [
+      "São Gregório Magno",
+      "São Leão Magno",
+      "São Celestino",
+      "São Inocêncio"
+    ],
+    "answer": 0,
+    "explanation": "São Gregório Magno, papa e Doutor, escreveu a Regra Pastoral.",
+    "reference": "Regra Pastoral"
+  },
+  {
+    "id": 228,
+    "question": "Qual terciária dominicana do Peru foi a primeira pessoa nascida nas Américas a ser canonizada?",
+    "options": [
+      "Santa Rosa de Lima",
+      "Santa Teresa de Los Andes",
+      "Santa Mariana de Jesus",
+      "Santa Catarina Tekakwitha"
+    ],
+    "answer": 0,
+    "explanation": "Santa Rosa de Lima, terciária dominicana, foi canonizada em 1671 pelo Papa Clemente X.",
+    "reference": "Vida de Santa Rosa de Lima"
+  },
+  {
+    "id": 229,
+    "question": "Qual santo, com seu irmão Metódio, evangelizou os eslavos e criou um alfabeto próprio?",
+    "options": [
+      "São Cirilo",
+      "São Venceslau",
+      "Santo Adalberto",
+      "São Ruperto"
+    ],
+    "answer": 0,
+    "explanation": "São Cirilo e São Metódio, apóstolos dos eslavos, criaram o alfabeto glagolítico.",
+    "reference": "Vida de São Cirilo"
+  },
+  {
+    "id": 230,
+    "question": "Qual santo português, fundador da Ordem Hospitaleira, é o padroeiro dos doentes e dos hospitais?",
+    "options": [
+      "São João de Deus",
+      "São João da Mata",
+      "São João Batista",
+      "São João Berchmans"
+    ],
+    "answer": 0,
+    "explanation": "São João de Deus dedicou a vida ao cuidado dos enfermos.",
+    "reference": "Vida de São João de Deus"
+  },
+  {
+    "id": 231,
+    "question": "Qual santo, Doutor da Igreja, escreveu As Glórias de Maria e fundou os redentoristas?",
+    "options": [
+      "Santo Afonso Maria de Ligório",
+      "São Francisco de Sales",
+      "São Luís Maria de Montfort",
+      "São Pedro Julião Eymard"
+    ],
+    "answer": 0,
+    "explanation": "Santo Afonso de Ligório é doutor da moral e autor de obras marianas.",
+    "reference": "As Glórias de Maria"
+  },
+  {
+    "id": 232,
+    "question": "Qual santa, mística carmelita e Doutora da Igreja, escreveu o Castelo Interior?",
+    "options": [
+      "Santa Teresa de Ávila",
+      "Santa Teresa de Lisieux",
+      "Santa Brígida",
+      "Santa Hildegarda"
+    ],
+    "answer": 0,
+    "explanation": "Santa Teresa de Ávila descreveu no Castelo Interior o caminho da alma a Deus.",
+    "reference": "Castelo Interior"
+  },
+  {
+    "id": 571,
+    "question": "Qual Doutor da Igreja foi proclamado em 1950 padroeiro dos confessores e dos moralistas católicos?",
+    "options": [
+      "Santo Afonso Maria de Ligório",
+      "São Roberto Belarmino",
+      "São Francisco de Sales",
+      "São Carlos Borromeu"
+    ],
+    "answer": 0,
+    "explanation": "O Papa Pio XII proclamou Santo Afonso Maria de Ligório padroeiro dos confessores e moralistas pelo peso teológico e moral de seus escritos, além de sua experiência pastoral como bispo.",
+    "reference": "Papa Pio XII (1950), declaração do patronato sobre confessores e moralistas"
+  },
+  {
+    "id": 572,
+    "question": "Qual cardeal jesuíta, hoje santo e Doutor da Igreja, comunicou pessoalmente a Galileu Galilei, em 1616, a advertência do Santo Ofício contra o heliocentrismo?",
+    "options": [
+      "São Roberto Belarmino",
+      "São Inácio de Loyola",
+      "São Pedro Canísio",
+      "São Francisco de Borja"
+    ],
+    "answer": 0,
+    "explanation": "Em 26 de fevereiro de 1616, o Cardeal Roberto Belarmino notificou Galileu da condenação da doutrina heliocêntrica pelo Santo Ofício; catorze anos depois, foi o mesmo Belarmino quem expediu o certificado em favor de Galileu.",
+    "reference": "Santo Ofício, admoestação a Galileu (26/02/1616)"
+  },
+  {
+    "id": 573,
+    "question": "Qual jesuíta holandês, autor do catecismo Summa Doctrinae Christianae (1555), é conhecido como o Segundo Apóstolo da Alemanha?",
+    "options": [
+      "São Pedro Canísio",
+      "São Francisco Xavier",
+      "São Pedro Claver",
+      "São Roberto Belarmino"
+    ],
+    "answer": 0,
+    "explanation": "Pedro Canísio escreveu catecismos que formaram várias gerações nas regiões alemãs durante a Reforma Católica, o que lhe rendeu o título de Segundo Apóstolo da Alemanha; foi declarado Doutor da Igreja em 1925.",
+    "reference": "São Pedro Canísio, Summa Doctrinae Christianae (1555)"
+  },
+  {
+    "id": 574,
+    "question": "Durante os nove meses em que esteve preso num cárcere do convento carmelita de Toledo (1577-1578), qual místico compôs parte dos versos do Cântico Espiritual?",
+    "options": [
+      "São João da Cruz",
+      "São João de Ávila",
+      "São Pedro de Alcântara",
+      "Santo Afonso de Ligório"
+    ],
+    "answer": 0,
+    "explanation": "São João da Cruz foi sequestrado e encarcerado em Toledo pelos frades da observância antiga; do cárcere brotou parte da poesia do Cântico Espiritual, obra que ele depois comentou em prosa.",
+    "reference": "Vida de São João da Cruz — cárcere de Toledo (1577-1578)"
+  },
+  {
+    "id": 575,
+    "question": "Qual abadessa beneditina alemã, mística e Doutora da Igreja (2012), compôs o Ordo Virtutum, uma das mais antigas obras de teatro moral musicado?",
+    "options": [
+      "Santa Hildegarda de Bingen",
+      "Santa Gertrudes de Helfta",
+      "Santa Ângela de Foligno",
+      "Santa Brígida da Suécia"
+    ],
+    "answer": 0,
+    "explanation": "Hildegarda de Bingen, chamada Sibila do Reno, deixou obras de teologia, música e ciência; o Ordo Virtutum (c. 1151) é tido como o mais antigo exemplo conhecido de moralidade musicada.",
+    "reference": "Santa Hildegarda de Bingen, Ordo Virtutum (c. 1151)"
+  },
+  {
+    "id": 576,
+    "question": "Qual bispo do século IV, irmão de São Basílio Magno e de Santa Macrina, escreveu a Vida de Moisés e integra o grupo dos Padres Capadócios?",
+    "options": [
+      "São Gregório de Nissa",
+      "São Gregório Nazianzeno",
+      "São Gregório Magno",
+      "São Gregório de Tours"
+    ],
+    "answer": 0,
+    "explanation": "Gregório, bispo de Nissa, era irmão de sangue de Basílio e de Macrina; com Basílio e Gregório Nazianzeno formou os grandes Padres Capadócios, e sua obra mística Vida de Moisés marcou a espiritualidade cristã.",
+    "reference": "São Gregório de Nissa, Vida de Moisés (De vita Moysis)"
+  },
+  {
+    "id": 577,
+    "question": "Qual bispo de Jerusalém do século IV, Doutor da Igreja, é célebre pelas Catequeses que ministrava aos catecúmenos antes e depois do batismo?",
+    "options": [
+      "São Cirilo de Jerusalém",
+      "São Cirilo de Alexandria",
+      "São Hilário de Poitiers",
+      "São Basílio Magno"
+    ],
+    "answer": 0,
+    "explanation": "Cirilo, bispo de Jerusalém, expôs aos catecúmenos as verdades da fé nas famosas Catequeses pré e pós-batismais do século IV; foi declarado Doutor da Igreja pelo Papa Leão XIII em 1882.",
+    "reference": "São Cirilo de Jerusalém, Catequeses (séc. IV)"
+  },
+  {
+    "id": 578,
+    "question": "Qual patriarca de Alexandria foi a figura central do Concílio de Éfeso (431) e defendeu o título de Mãe de Deus (Theotokos) contra a cristologia de Nestório?",
+    "options": [
+      "São Cirilo de Alexandria",
+      "São Atanásio de Alexandria",
+      "São Cirilo de Jerusalém",
+      "São Gregório Nazianzeno"
+    ],
+    "answer": 0,
+    "explanation": "Cirilo de Alexandria liderou a condenação de Nestório no Concílio de Éfeso, que definiu Maria como Theotokos (Mãe de Deus); por sua doutrina, foi declarado Doutor da Igreja por Leão XIII em 1882.",
+    "reference": "Concílio de Éfeso (431); Cartas de São Cirilo contra Nestório"
+  },
+  {
+    "id": 579,
+    "question": "Qual diácono sírio do século IV, autor de inúmeros hinos teológicos, é chamado Harpa do Espírito Santo e foi declarado Doutor da Igreja permanecendo no diaconato?",
+    "options": [
+      "Santo Efrém, o Sírio",
+      "São Romano, o Melode",
+      "São João Damasceno",
+      "Santo Hilário de Poitiers"
+    ],
+    "answer": 0,
+    "explanation": "Efrém, diácono de Edessa (c. 306-373), jamais foi ordenado presbítero; seus hinos e escritos lhe valeram o título de Harpa do Espírito Santo e o doutorado conferido por Bento XV em 1920.",
+    "reference": "Papa Bento XV, carta apostólica Principi Apostolorum Petro (1920)"
+  },
+  {
+    "id": 580,
+    "question": "Qual papa santo restaurou o uso do canto gregoriano e disciplinou a música sacra com o motu proprio Tra le Sollecitudini (1903)?",
+    "options": [
+      "São Pio X",
+      "Papa Leão XIII",
+      "Papa Bento XIV",
+      "Papa Pio XII"
+    ],
+    "answer": 0,
+    "explanation": "O motu proprio Tra le Sollecitudini, de São Pio X, colocou a música sacra a serviço da liturgia e promoveu a recuperação do canto gregoriano, alinhado ao seu lema de restaurar tudo em Cristo.",
+    "reference": "São Pio X, motu proprio Tra le Sollecitudini (1903)"
+  },
+  {
+    "id": 581,
+    "question": "Qual encíclica de São João Paulo II, publicada em 1995, é inteiramente dedicada ao ecumenismo e ao empenho pela unidade visível dos cristãos?",
+    "options": [
+      "Ut unum sint",
+      "Unitatis Redintegratio",
+      "Orientalium Ecclesiarum",
+      "Redemptoris Missio"
+    ],
+    "answer": 0,
+    "explanation": "Ut unum sint (1995) trata do compromisso ecumênico como exigência batismal e reflexo da oração de Cristo pela unidade; a Unitatis Redintegratio, embora trate do mesmo tema, é decreto do Concílio Vaticano II, não encíclica.",
+    "reference": "São João Paulo II, encíclica Ut unum sint (1995)"
+  },
+  {
+    "id": 582,
+    "question": "Qual papa, santo e Doutor da Igreja, em 452 encontrou-se com Átila, o Huno, perto de Mântua e o dissuadiu de marchar sobre Roma?",
+    "options": [
+      "São Leão Magno",
+      "São Gregório Magno",
+      "Papa Celestino I",
+      "Papa Inocêncio I"
+    ],
+    "answer": 0,
+    "explanation": "Segundo o Cronicão de Próspero de Aquitânia, o Papa Leão I encontrou Átila às margens do rio Míncio em 452 e negociou a retirada dos hunos, poupando Roma de nova devastação.",
+    "reference": "Próspero de Aquitânia, Cronicão (452); Martirológio Romano, 11 de novembro"
+  },
+  {
+    "id": 583,
+    "question": "Qual papa, santo e Doutor da Igreja, enviou em 596 o monge Agostinho (futuro bispo de Cantuária) para evangelizar os anglo-saxões da Inglaterra?",
+    "options": [
+      "São Gregório Magno",
+      "São Leão Magno",
+      "Papa Celestino I",
+      "Papa Martinho I"
+    ],
+    "answer": 0,
+    "explanation": "Ainda monge, Gregório vira jovens anglo-saxões no mercado de escravos de Roma e idealizou a missão; como papa, enviou Agostinho à Inglaterra em 596, expedição narrada na História Eclesiástica de Beda, o Venerável.",
+    "reference": "Beda, História Eclesiástica do Povo Inglês, livro I, cap. 23ss"
+  },
+  {
+    "id": 584,
+    "question": "Qual rainha de Portugal, esposa de D. Dinis e terciária franciscana, foi venerada como Rainha Santa e ficou conhecida por suas intervenções de paz no reino?",
+    "options": [
+      "Santa Isabel de Portugal",
+      "Santa Isabel da Hungria",
+      "Santa Edviges da Polônia",
+      "Santa Margarida da Escócia"
+    ],
+    "answer": 0,
+    "explanation": "Isabel de Aragão, casada com D. Dinis de Portugal, dedicou-se aos pobres e à pacificação do reino, inclusive entre o marido e o filho; viúva, entrou para as Clarissas e morreu em Estremoz em 1336.",
+    "reference": "Vida de Santa Isabel de Portugal; Martirológio Romano, 4 de julho"
+  },
+  {
+    "id": 585,
+    "question": "Qual monja beneditina do mosteiro de Helfta, chamada Gertrudes, a Grande, é uma das grandes místicas do Sagrado Coração e autora do Mensageiro do Amor Divino?",
+    "options": [
+      "Santa Gertrudes de Helfta",
+      "Santa Hildegarda de Bingen",
+      "Santa Matilde de Hackeborn",
+      "Santa Ângela de Foligno"
+    ],
+    "answer": 0,
+    "explanation": "Gertrudes de Helfta (1256-1302) deixou o Legatus divinae pietatis (Mensageiro do Amor Divino), que narra suas experiências místicas e difundiu a devoção ao Sagrado Coração de Jesus.",
+    "reference": "Santa Gertrudes de Helfta, Legatus divinae pietatis"
+  },
+  {
+    "id": 586,
+    "question": "Qual rei da França, canonizado em 1297, mandou construir a Sainte-Chapelle em Paris para guardar a Coroa de Espinhos e morreu de doença em Túnis durante a cruzada, em 1270?",
+    "options": [
+      "São Luís IX",
+      "São Fernando III de Castela",
+      "Santo Estêvão da Hungria",
+      "Santo Henrique II"
+    ],
+    "answer": 0,
+    "explanation": "Luís IX comprou de Bizâncio relíquias da Paixão, incluindo a Coroa de Espinhos, e ergueu a Sainte-Chapelle para abrigá-las; adoeceu e morreu diante de Túnis em 1270, na segunda cruzada que empreendera.",
+    "reference": "Jean de Joinville, Vida de São Luís; Martirológio Romano, 25 de agosto"
+  },
+  {
+    "id": 587,
+    "question": "Antes do martírio em Auschwitz, qual frei franciscano fundou em Roma, em 1917, a Milícia da Imaculada e depois publicou o jornal Cavaleiro da Imaculada?",
+    "options": [
+      "São Maximiliano Maria Kolbe",
+      "São Pio de Pietrelcina (Padre Pio)",
+      "São Leopoldo Mandić",
+      "São Félix de Cantalice"
+    ],
+    "answer": 0,
+    "explanation": "Kolbe, franciscano conventual, fundou a Milícia da Imaculada para consagrar as pessoas a Nossa Senhora e propagou essa espiritualidade pelo jornal Cavaleiro da Imaculada, antes de morrer mártir em 1941.",
+    "reference": "Escritos de São Maximiliano Maria Kolbe — fundação da Milícia da Imaculada (1917)"
+  },
+  {
+    "id": 588,
+    "question": "Qual carmelita, de origem judaica, filósofa e convertida ao catolicismo, foi declarada copadroeira da Europa em 1999, ao lado de Santa Brígida e Santa Catarina?",
+    "options": [
+      "Santa Teresa Benedita da Cruz (Edith Stein)",
+      "Santa Teresa de Ávila",
+      "Santa Teresinha do Menino Jesus",
+      "Santa Faustina Kowalska"
+    ],
+    "answer": 0,
+    "explanation": "Edith Stein, religiosa carmelita sob o nome de Teresa Benedita da Cruz, foi morta em Auschwitz em 1942; o Papa João Paulo II a elevou a copadroeira da Europa pela carta apostólica Spes aedificandi (1999).",
+    "reference": "São João Paulo II, carta apostólica Spes aedificandi (1999)"
+  },
+  {
+    "id": 589,
+    "question": "Qual sacerdote espanhol, fundador da Instituição Teresiana para a educação, foi fuzilado em Madrid em julho de 1936 durante a perseguição religiosa da guerra civil espanhola e canonizado em 2003?",
+    "options": [
+      "São Pedro Poveda",
+      "São Josemaría Escrivá",
+      "Beato Álvaro del Portillo",
+      "Santo Toríbio Romo"
+    ],
+    "answer": 0,
+    "explanation": "Pedro Poveda, criador da Instituição Teresiana, foi martirizado nos primeiros dias do terror revolucionário em Madrid (1936) e canonizado por São João Paulo II em maio de 2003, exemplo entre os mártires da guerra civil espanhola.",
+    "reference": "Vida de São Pedro Poveda; canonização (04/05/2003)"
+  },
+  {
+    "id": 590,
+    "question": "Qual papa, no século IX, recebeu em Roma os irmãos Cirilo e Metódio e aprovou o uso da língua eslava na liturgia com o alfabeto por eles criado?",
+    "options": [
+      "Papa Adriano II",
+      "Papa Nicolau I",
+      "Papa João VIII",
+      "Papa Leão IX"
+    ],
+    "answer": 0,
+    "explanation": "Segundo a Vida de Cirilo, o Papa Adriano II aprovou os livros litúrgicos eslavos, ordenou Metódio ao presbiterado e autorizou a celebração nessa língua, contra os que sustentavam apenas o latim, o grego e o hebraico.",
+    "reference": "Vida de São Cirilo (Vita Cyrilli, séc. IX)"
+  },
+  {
+    "id": 591,
+    "question": "Antes de evangelizar a Irlanda, qual santo fora capturado aos dezesseis anos por piratas irlandeses e passou seis anos como escravo pastor, experiência decisiva em sua vocação?",
+    "options": [
+      "São Patrício",
+      "São Columbano",
+      "Santo Aidano",
+      "São Niniano"
+    ],
+    "answer": 0,
+    "explanation": "Na Confissão, São Patrício narra ter sido levado cativo ainda adolescente para a Irlanda, onde pastoreou rebanhos e descobriu a oração; fugiu, tornou-se sacerdote e voltou à ilha como missionário ainda no século V.",
+    "reference": "São Patrício, Confissão (Confessio, séc. V)"
+  },
+  {
+    "id": 592,
+    "question": "Qual monge inglês, de nome de batismo Winfrid, foi assassinado por pagãos na Frísia, em Dokkum, em 754, enquanto lia, depois de ter evangelizado a Germânia?",
+    "options": [
+      "São Bonifácio",
+      "Santo Ansgário",
+      "São Suitberto",
+      "São Patrício"
+    ],
+    "answer": 0,
+    "explanation": "Winfrid, que recebeu do Papa Gregório II o nome de Bonifácio, foi morto com companheiros por pagãos na Frísia em 754; sua vida é narrada na biografia escrita pelo monge Willibaldo ainda no século VIII.",
+    "reference": "Willibaldo, Vita Bonifatii (séc. VIII); Martirológio Romano, 5 de junho"
+  }
+]

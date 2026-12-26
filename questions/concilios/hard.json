@@ -1,0 +1,366 @@
+[
+  {
+    "id": 96,
+    "question": "Em quais concílios do século IV foi definido o cânon completo da Bíblia Católica?",
+    "options": [
+      "Hipona (393) e Cartago (397)",
+      "Nicéia (325)",
+      "Éfeso (431)",
+      "Calcedônia (451)"
+    ],
+    "answer": 0,
+    "explanation": "Os Concílios de Hipona (393) e Cartago (397) fixaram o cânon bíblico.",
+    "reference": "Concílio de Hipona e Cartago"
+  },
+  {
+    "id": 99,
+    "question": "Qual termo teológico designa a união das naturezas divina e humana na pessoa de Cristo?",
+    "options": [
+      "União hipostática",
+      "Kenosis",
+      "Transubstanciação",
+      "Pericorese"
+    ],
+    "answer": 0,
+    "explanation": "A união hipostática foi definida no Concílio de Calcedônia (451).",
+    "reference": "Concílio de Calcedônia"
+  },
+  {
+    "id": 100,
+    "question": "Qual concílio utilizou pela primeira vez o termo \"transubstanciação\"?",
+    "options": [
+      "Concílio de Latrão IV",
+      "Concílio de Trento",
+      "Concílio de Nicéia",
+      "Concílio de Éfeso"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Latrão IV (1215) empregou o termo transubstanciação.",
+    "reference": "Concílio de Latrão IV"
+  },
+  {
+    "id": 166,
+    "question": "Qual concílio definiu o dogma da Assunção de Maria?",
+    "options": [
+      "Nenhum concílio; foi definido por Pio XII em 1950",
+      "Concílio Vaticano I",
+      "Concílio de Éfeso",
+      "Concílio de Trento"
+    ],
+    "answer": 0,
+    "explanation": "A Assunção foi proclamada dogma pelo Papa Pio XII, sem convocação de concílio.",
+    "reference": "Munificentissimus Deus"
+  },
+  {
+    "id": 167,
+    "question": "Qual concílio afirmou que o Filho é da mesma substância que o Pai?",
+    "options": [
+      "Concílio de Nicéia",
+      "Concílio de Constantinopla I",
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia"
+    ],
+    "answer": 0,
+    "explanation": "Nicéia (325) introduziu no Credo o termo da mesma substância, igual ao Pai.",
+    "reference": "Credo Niceno"
+  },
+  {
+    "id": 171,
+    "question": "Qual concílio determinou a reforma litúrgica que deu origem à Missa de São Pio V?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Latrão IV",
+      "Concílio de Vienne",
+      "Concílio de Florença"
+    ],
+    "answer": 0,
+    "explanation": "Trento mandou reformar os livros litúrgicos, resultando na Missa tridentina.",
+    "reference": "Bula Quo Primum"
+  },
+  {
+    "id": 172,
+    "question": "Qual concílio respondeu ao monofisismo de Eutiques, afirmando as duas naturezas de Cristo?",
+    "options": [
+      "Concílio de Calcedônia",
+      "Concílio de Constantinopla I",
+      "Concílio de Éfeso",
+      "Concílio de Nicéia"
+    ],
+    "answer": 0,
+    "explanation": "Calcedônia (451) respondeu a Eutiques, que confundia as naturezas de Cristo.",
+    "reference": "Definição de Calcedônia"
+  },
+  {
+    "id": 173,
+    "question": "Qual concílio obrigou a confissão anual e a comunhão pascal dos fiéis?",
+    "options": [
+      "Concílio de Latrão IV",
+      "Concílio de Trento",
+      "Concílio de Vienne",
+      "Concílio de Lyon II"
+    ],
+    "answer": 0,
+    "explanation": "Latrão IV (1215) tornou obrigatória a confissão ao menos uma vez por ano.",
+    "reference": "Cânon 21 do Latrão IV"
+  },
+  {
+    "id": 260,
+    "question": "O que o Concílio de Nicéia decidiu sobre a data da Páscoa?",
+    "options": [
+      "Que a Páscoa não seguisse o calendário judaico",
+      "Que a Páscoa fosse em qualquer dia",
+      "Que a Páscoa fosse abolida",
+      "Que a Páscoa fosse em dezembro"
+    ],
+    "answer": 0,
+    "explanation": "Nicéia estabeleceu que a Páscoa seria celebrada no domingo, sem depender do calendário judaico.",
+    "reference": "Concílio de Nicéia"
+  },
+  {
+    "id": 261,
+    "question": "Qual concílio do século VI condenou os chamados Três Capítulos?",
+    "options": [
+      "Concílio de Constantinopla II",
+      "Concílio de Constantinopla III",
+      "Concílio de Nicéia II",
+      "Concílio de Latrão"
+    ],
+    "answer": 0,
+    "explanation": "Constantinopla II (553) condenou os Três Capítulos, textos de teólogos nestorianos.",
+    "reference": "Concílio de Constantinopla II"
+  },
+  {
+    "id": 262,
+    "question": "Qual concílio reafirmou a doutrina do purgatório e das indulgências?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Latrão",
+      "Concílio de Florença",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "Trento reafirmou o purgatório e a validade das indulgências.",
+    "reference": "Decreto sobre o Purgatório"
+  },
+  {
+    "id": 263,
+    "question": "Qual concílio do século XV entrou em conflito com o Papa sobre a autoridade conciliar?",
+    "options": [
+      "Concílio de Basileia",
+      "Concílio de Constança",
+      "Concílio de Florença",
+      "Concílio de Pisa"
+    ],
+    "answer": 0,
+    "explanation": "Basileia-Ferrara-Florença teve tensões entre conciliarismo e primado papal.",
+    "reference": "Concílio de Basileia"
+  },
+  {
+    "id": 264,
+    "question": "Qual concílio do século XIII depôs o imperador Frederico II?",
+    "options": [
+      "Concílio de Lyon I",
+      "Concílio de Lyon II",
+      "Concílio de Latrão IV",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "Lyon I (1245) depôs Frederico II, em conflito com a Santa Sé.",
+    "reference": "Concílio de Lyon I"
+  },
+  {
+    "id": 265,
+    "question": "Qual concílio do início do século XII encerrou a chamada investidura leiga?",
+    "options": [
+      "Concílio de Latrão I",
+      "Concílio de Latrão II",
+      "Concílio de Vienne",
+      "Concílio de Constança"
+    ],
+    "answer": 0,
+    "explanation": "Latrão I (1123) confirmou a Concordata de Worms, fim da investidura por leigos.",
+    "reference": "Concílio de Latrão I"
+  },
+  {
+    "id": 266,
+    "question": "Qual documento do Concílio Vaticano II trata da liberdade religiosa?",
+    "options": [
+      "Dignitatis Humanae",
+      "Sacrosanctum Concilium",
+      "Lumen Gentium",
+      "Dei Verbum"
+    ],
+    "answer": 0,
+    "explanation": "Dignitatis Humanae, de 1965, trata da liberdade religiosa.",
+    "reference": "Dignitatis Humanae"
+  },
+  {
+    "id": 267,
+    "question": "O que significa o termo ex cathedra, usado na definição da infalibilidade papal?",
+    "options": [
+      "Quando o Papa fala como pastor supremo e define uma verdade de fé",
+      "Quando o Papa reza em latim",
+      "Quando o Papa assina um documento",
+      "Quando o Papa nomeia um bispo"
+    ],
+    "answer": 0,
+    "explanation": "Ex cathedra refere-se às definições solenes do Papa sobre fé e moral.",
+    "reference": "Pastor Aeternus"
+  },
+  {
+    "id": 268,
+    "question": "Qual imperador convocou o Concílio de Éfeso em 431?",
+    "options": [
+      "Teodósio II",
+      "Constantino",
+      "Teodósio I",
+      "Marciano"
+    ],
+    "answer": 0,
+    "explanation": "Teodósio II convocou o Concílio de Éfeso.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 269,
+    "question": "Qual concílio definiu a colegialidade dos bispos com o Papa, no século XX?",
+    "options": [
+      "Concílio Vaticano II",
+      "Concílio Vaticano I",
+      "Concílio de Trento",
+      "Concílio de Florença"
+    ],
+    "answer": 0,
+    "explanation": "O Vaticano II apresentou a doutrina do colégio episcopal com o Papa.",
+    "reference": "Lumen Gentium 22"
+  },
+  {
+    "id": 440,
+    "question": "Qual decreto do Concílio de Trento declarou a tradução latina de São Jerônimo, a Vulgata, como a edição autêntica para a Igreja Católica?",
+    "options": [
+      "O decreto sobre o purgatório",
+      "O decreto sobre a Vulgata, na Sessão IV",
+      "O decreto de Graciano",
+      "O Pastor Aeternus"
+    ],
+    "answer": 1,
+    "explanation": "Na Sessão IV de 1546, o Concílio de Trento declarou a Vulgata a edição autêntica para leituras públicas, disputas e sermões.",
+    "reference": "Decreto de Trento sobre a edição e o uso dos livros sagrados (Sessão IV)"
+  },
+  {
+    "id": 441,
+    "question": "Qual constituição dogmática do Concílio Vaticano I tratou da relação entre a fé e a razão, defendendo que Deus pode ser conhecido pela razão natural?",
+    "options": [
+      "Pastor Aeternus",
+      "Dei Filius",
+      "Gaudium et Spes",
+      "Lumen Gentium"
+    ],
+    "answer": 1,
+    "explanation": "A constituição dogmática Dei Filius (1870), sobre a fé católica, afirmou que a razão pode conhecer Deus e que fé e razão não se contradizem.",
+    "reference": "Dei Filius (Concílio Vaticano I)"
+  },
+  {
+    "id": 446,
+    "question": "Qual imperador bizantino convocou o Concílio de Calcedônia, realizado em 451?",
+    "options": [
+      "Constantino",
+      "Marciano",
+      "Teodósio II",
+      "Justiniano"
+    ],
+    "answer": 1,
+    "explanation": "O Concílio de Calcedônia (451), quarto concílio ecumênico, foi convocado pelo imperador Marciano e definiu as duas naturezas de Cristo.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 447,
+    "question": "Qual heresia, que negava a divindade do Espírito Santo, foi condenada pelo Primeiro Concílio de Constantinopla (381)?",
+    "options": [
+      "pelagianismo",
+      "arianismo",
+      "macedonianismo",
+      "nestorianismo"
+    ],
+    "answer": 2,
+    "explanation": "O Concílio de Constantinopla I condenou o macedonianismo, cujos seguidores, os pneumatomacos, negavam que o Espírito Santo é Deus.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 448,
+    "question": "Qual imperador bizantino convocou o Segundo Concílio de Constantinopla, em 553?",
+    "options": [
+      "Teodósio I",
+      "Justiniano I",
+      "Basílio I",
+      "Leão VI"
+    ],
+    "answer": 1,
+    "explanation": "O Segundo Concílio de Constantinopla (553), quinto concílio ecumênico, foi convocado pelo imperador Justiniano I.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 450,
+    "question": "Qual foi o oitavo concílio ecumênico da Igreja, celebrado no século IX?",
+    "options": [
+      "Nicéia II",
+      "Constantinopla III",
+      "Constantinopla IV",
+      "Latrão IV"
+    ],
+    "answer": 2,
+    "explanation": "O Quarto Concílio de Constantinopla, de 869-870, que cuidou do cisma de Fócio, é o oitavo concílio ecumênico.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 452,
+    "question": "Qual concílio do século XII renovou as leis sobre a continência e o celibato do clero, exigindo abstinência dos ministros ordenados?",
+    "options": [
+      "Concílio de Constança",
+      "I Concílio de Latrão",
+      "Concílio de Basileia",
+      "II Concílio de Latrão"
+    ],
+    "answer": 3,
+    "explanation": "O Segundo Concílio de Latrão (1139) renovou a disciplina do celibato clerical, determinando a continência para quem recebeu ordens maiores.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 453,
+    "question": "Qual concílio do século XII condenou os hereges valdenses e os cátaros, também chamados albigenses?",
+    "options": [
+      "V Concílio de Latrão",
+      "III Concílio de Latrão",
+      "II Concílio de Latrão",
+      "I Concílio de Lyon"
+    ],
+    "answer": 1,
+    "explanation": "O Terceiro Concílio de Latrão (1179), sob Alexandre III, condenou os valdenses e os cátaros (albigenses) e seus seguidores.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 456,
+    "question": "Qual papa convocou o Segundo Concílio de Lyon, em 1274, no qual se proclamou a união com os gregos?",
+    "options": [
+      "Inocêncio IV",
+      "Clemente V",
+      "Gregório X",
+      "Gregório IX"
+    ],
+    "answer": 2,
+    "explanation": "O Papa Gregório X convocou o II Concílio de Lyon (1274), que proclamou a união com as Igrejas orientais.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 458,
+    "question": "Qual imperador deu apoio decisivo à realização do Concílio de Constança, aberto em 1414 para superar o Grande Cisma do Ocidente?",
+    "options": [
+      "Sigismundo",
+      "Carlos Magno",
+      "Filipe IV",
+      "Otão III"
+    ],
+    "answer": 0,
+    "explanation": "O imperador Sigismundo apoiou a convocação do Concílio de Constança (1414-1418), que encerrou a crise dos papas rivais.",
+    "reference": "História da Igreja"
+  }
+]

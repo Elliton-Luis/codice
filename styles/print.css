@@ -1,0 +1,183 @@
+/* Imagem de Exportar: fica fora da tela e usa px, porque o rem muda com a tela. */
+.print-area {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+}
+
+.print-card {
+    width: 640px;
+    background: var(--background);
+    border: 3px double var(--gold);
+    border-radius: 4px;
+    padding: 14px;
+    text-align: center;
+    font: 600 16px/1.35 var(--title-font);
+    color: var(--cream);
+}
+
+.print-inner {
+    border: 1px solid rgba(210, 172, 91, 0.55);
+    border-radius: 4px;
+    padding: 44px 46px 40px;
+}
+
+.print-title {
+    color: var(--gold);
+    font-size: 2.2em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 6px;
+}
+
+.print-subtitle {
+    color: var(--cream-soft);
+    font-style: italic;
+    font-size: 1.15em;
+    margin: 0 0 22px;
+}
+
+.print-empty {
+    padding: 24px 0 8px;
+}
+
+.print-empty-title {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: var(--cream);
+    margin: 0 0 10px;
+}
+
+.print-empty-text {
+    font-size: 1.05em;
+    color: var(--cream-soft);
+    font-style: italic;
+    margin: 0 0 24px;
+    line-height: 1.5;
+}
+
+.print-hero {
+    margin-bottom: 26px;
+}
+
+.print-hero-value {
+    display: block;
+    font-size: 5.2em;
+    font-weight: bold;
+    color: var(--gold);
+    line-height: 1.05;
+}
+
+.print-hero-label {
+    display: block;
+    font-size: 0.9em;
+    color: var(--cream-soft);
+    margin-top: 6px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.print-summary {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.print-stat {
+    flex: 1;
+    max-width: 180px;
+    border: 2px solid rgba(210, 172, 91, 0.85);
+    border-radius: 4px;
+    padding: 16px 10px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.print-stat-value {
+    display: block;
+    font-size: 2.2em;
+    font-weight: bold;
+    color: var(--gold);
+    line-height: 1.1;
+}
+
+.print-stat-label {
+    display: block;
+    font-size: 0.72em;
+    color: var(--cream-soft);
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.print-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.print-table th,
+.print-table td {
+    padding: 11px 12px;
+    font-size: 1.05em;
+}
+
+.print-table th {
+    color: var(--gold);
+    border-bottom: 2px solid var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9em;
+}
+
+.print-table td {
+    border-bottom: 1px solid rgba(210, 172, 91, 0.3);
+    color: var(--cream);
+}
+
+.print-quote {
+    border: 2px solid rgba(210, 172, 91, 0.6);
+    border-radius: 4px;
+    padding: 24px 26px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.print-quote-text {
+    font-style: italic;
+    font-size: 1.3em;
+    font-weight: bold;
+    line-height: 1.55;
+    color: var(--cream);
+    margin: 0 0 14px;
+}
+
+.print-quote-author {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 1em;
+    margin: 0;
+}
+
+.print-footer {
+    margin-top: 22px;
+}
+
+.print-footer-brand {
+    color: var(--gold);
+    font-size: 1em;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+}
+
+.print-footer-date {
+    color: var(--cream-soft);
+    font-size: 0.8em;
+    margin: 0;
+    opacity: 0.85;
+}
+
+.print-card .rosette { width: 110px; height: 110px; margin: 0 auto 14px; }
+.print-card .divider { width: 260px; height: 14px; margin: 0 auto 30px; }

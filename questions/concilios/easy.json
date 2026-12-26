@@ -1,0 +1,301 @@
+[
+  {
+    "id": 132,
+    "question": "O que foi decidido no Concílio de Jerusalém narrado em Atos 15?",
+    "options": [
+      "Que os cristãos vindos do paganismo não precisavam se circuncidar para serem salvos",
+      "Que todos os cristãos deveriam guardar toda a Lei de Moisés",
+      "Que os gentios não poderiam entrar na Igreja",
+      "Que a circuncisão era obrigatória para todos os cristãos"
+    ],
+    "answer": 0,
+    "explanation": "No Concílio de Jerusalém, a Igreja decidiu que os cristãos não judeus não precisavam se circuncidar, apenas evitar a idolatria e a impureza.",
+    "reference": "Atos 15:1-29"
+  },
+  {
+    "id": 156,
+    "question": "Qual concílio, no ano 325, definiu a divindade de Jesus Cristo contra o arianismo?",
+    "options": [
+      "Concílio de Nicéia",
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia",
+      "Concílio de Trento"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Nicéia (325) condenou o arianismo e redigiu o início do Credo.",
+    "reference": "Credo Niceno"
+  },
+  {
+    "id": 157,
+    "question": "O que significa um concílio ecumênico?",
+    "options": [
+      "Uma reunião de bispos da Igreja inteira",
+      "Uma reunião de uma só diocese",
+      "Uma assembleia somente de leigos",
+      "Um encontro de uma única nação"
+    ],
+    "answer": 0,
+    "explanation": "Ecumênico vem do grego oikoumene, o mundo habitado, e reúne os bispos da Igreja universal.",
+    "reference": "Código de Direito Canônico"
+  },
+  {
+    "id": 158,
+    "question": "Qual concílio definiu o dogma da infalibilidade papal em 1870?",
+    "options": [
+      "Concílio Vaticano I",
+      "Concílio Vaticano II",
+      "Concílio de Trento",
+      "Concílio de Florença"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio Vaticano I definiu o primado e a infalibilidade papal.",
+    "reference": "Pastor Aeternus"
+  },
+  {
+    "id": 159,
+    "question": "Qual concílio do século XVI respondeu à Reforma Protestante reafirmando os sacramentos?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Latrão IV",
+      "Concílio de Vienne",
+      "Concílio de Constança"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Trento (1545-1563) definiu a doutrina sobre a justificação e os sete sacramentos.",
+    "reference": "Decretos de Trento"
+  },
+  {
+    "id": 169,
+    "question": "Qual concílio condenou o pelagianismo, que negava a necessidade da graça?",
+    "options": [
+      "Concílio de Cartago",
+      "Concílio de Éfeso",
+      "Concílio de Nicéia",
+      "Concílio de Calcedônia"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Cartago (418) condenou Pelágio, que minimizava a graça divina.",
+    "reference": "Decretos de Cartago"
+  },
+  {
+    "id": 233,
+    "question": "Qual concílio, em 431, definiu Maria como Mãe de Deus?",
+    "options": [
+      "Concílio de Éfeso",
+      "Concílio de Nicéia",
+      "Concílio de Calcedônia",
+      "Concílio de Constantinopla"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Éfeso definiu a Maternidade Divina de Maria contra Nestório.",
+    "reference": "Concílio de Éfeso"
+  },
+  {
+    "id": 234,
+    "question": "Qual concílio definiu que Cristo tem duas naturezas, divina e humana, sem confusão?",
+    "options": [
+      "Concílio de Calcedônia",
+      "Concílio de Éfeso",
+      "Concílio de Nicéia",
+      "Concílio de Latrão"
+    ],
+    "answer": 0,
+    "explanation": "Calcedônia (451) definiu a união das duas naturezas de Cristo.",
+    "reference": "Definição de Calcedônia"
+  },
+  {
+    "id": 235,
+    "question": "Qual concílio, em 381, completou o Credo afirmando a divindade do Espírito Santo?",
+    "options": [
+      "Concílio de Constantinopla I",
+      "Concílio de Nicéia",
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia"
+    ],
+    "answer": 0,
+    "explanation": "Constantinopla I (381) ampliou o Credo sobre o Espírito Santo.",
+    "reference": "Credo Niceno-Constantinopolitano"
+  },
+  {
+    "id": 236,
+    "question": "Qual concílio confirmou o cânon dos 73 livros da Bíblia Católica em 1546?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Florença",
+      "Concílio de Latrão",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "Trento confirmou solenemente o cânon bíblico.",
+    "reference": "Decreto sobre as Escrituras"
+  },
+  {
+    "id": 237,
+    "question": "Qual concílio ecumênico do século XX renovou a liturgia e a vida da Igreja?",
+    "options": [
+      "Concílio Vaticano II",
+      "Concílio Vaticano I",
+      "Concílio de Trento",
+      "Concílio de Éfeso"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio Vaticano II (1962-1965) promoveu a renovação litúrgica e pastoral.",
+    "reference": "Sacrosanctum Concilium"
+  },
+  {
+    "id": 238,
+    "question": "Qual é considerado o primeiro concílio ecumênico da história?",
+    "options": [
+      "Concílio de Nicéia",
+      "Concílio de Constantinopla",
+      "Concílio de Éfeso",
+      "Concílio de Calcedônia"
+    ],
+    "answer": 0,
+    "explanation": "Nicéia (325) foi o primeiro concílio ecumênico, convocado para defender a fé.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 239,
+    "question": "Quem convoca e preside atualmente os concílios ecumênicos?",
+    "options": [
+      "O Papa",
+      "O imperador",
+      "O cardeal decano",
+      "O rei"
+    ],
+    "answer": 0,
+    "explanation": "Os concílios ecumênicos são convocados e presididos pelo Papa.",
+    "reference": "Código de Direito Canônico"
+  },
+  {
+    "id": 240,
+    "question": "Qual concílio foi convocado pelo imperador Constantino para resolver a controvérsia ariana?",
+    "options": [
+      "Concílio de Nicéia",
+      "Concílio de Trento",
+      "Concílio de Éfeso",
+      "Concílio de Florença"
+    ],
+    "answer": 0,
+    "explanation": "Constantino convocou Nicéia (325) para pacificar a Igreja diante do arianismo.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 241,
+    "question": "Qual concílio do século XIV suprimiu a Ordem dos Templários?",
+    "options": [
+      "Concílio de Vienne",
+      "Concílio de Lyon",
+      "Concílio de Constança",
+      "Concílio de Basileia"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Vienne (1311-1312) suprimiu a Ordem do Templo.",
+    "reference": "Concílio de Vienne"
+  },
+  {
+    "id": 242,
+    "question": "Qual concílio do século XIII regulamentou a eleição do Papa em conclave?",
+    "options": [
+      "Concílio de Lyon II",
+      "Concílio de Vienne",
+      "Concílio de Latrão IV",
+      "Concílio de Constança"
+    ],
+    "answer": 0,
+    "explanation": "Lyon II (1274) promulgou as normas do conclave papal.",
+    "reference": "Ubi periculum"
+  },
+  {
+    "id": 243,
+    "question": "Qual concílio pôs fim ao Grande Cisma do Ocidente e elegeu o Papa Martinho V?",
+    "options": [
+      "Concílio de Constança",
+      "Concílio de Basileia",
+      "Concílio de Florença",
+      "Concílio de Pisa"
+    ],
+    "answer": 0,
+    "explanation": "Constança (1414-1418) encerrou a crise com três papas simultâneos.",
+    "reference": "Concílio de Constança"
+  },
+  {
+    "id": 244,
+    "question": "Qual concílio reafirmou a presença real de Cristo na Eucaristia contra os reformadores?",
+    "options": [
+      "Concílio de Trento",
+      "Concílio de Latrão IV",
+      "Concílio de Florença",
+      "Concílio de Vienne"
+    ],
+    "answer": 0,
+    "explanation": "Trento reafirmou a presença real e o sacrifício da Missa.",
+    "reference": "Decreto sobre a Eucaristia"
+  },
+  {
+    "id": 245,
+    "question": "Como os católicos devem acolher os decretos de um concílio ecumênico confirmados pelo Papa?",
+    "options": [
+      "Como doutrina de fé que deve ser seguida",
+      "Como simples sugestões",
+      "Como leis de um só país",
+      "Como regras opcionais"
+    ],
+    "answer": 0,
+    "explanation": "Os decretos dos concílios ecumênicos, com o Papa, pertencem ao Magistério da Igreja.",
+    "reference": "Lumen Gentium 25"
+  },
+  {
+    "id": 246,
+    "question": "Em que ano foi realizado o primeiro Concílio de Nicéia?",
+    "options": [
+      "325",
+      "381",
+      "431",
+      "451"
+    ],
+    "answer": 0,
+    "explanation": "O Concílio de Nicéia ocorreu no ano 325.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 442,
+    "question": "Qual documento do Concílio Vaticano II trata das relações da Igreja Católica com as religiões não cristãs, incluindo o judaísmo e o islamismo?",
+    "options": [
+      "Dignitatis Humanae",
+      "Unitatis Redintegratio",
+      "Dei Verbum",
+      "Nostra Aetate"
+    ],
+    "answer": 3,
+    "explanation": "A declaração Nostra Aetate (1965) trata do diálogo e do respeito da Igreja para com as religiões não cristãs.",
+    "reference": "Nostra Aetate (Concílio Vaticano II)"
+  },
+  {
+    "id": 445,
+    "question": "Depois de Nicéia (325) e Constantinopla I (381), qual foi o terceiro concílio ecumênico da história?",
+    "options": [
+      "Nicéia II",
+      "Calcedônia",
+      "Concílio de Éfeso",
+      "Concílio de Trento"
+    ],
+    "answer": 2,
+    "explanation": "O Concílio de Éfeso, em 431, é o terceiro concílio ecumênico; os dois primeiros foram Nicéia I e Constantinopla I.",
+    "reference": "História da Igreja"
+  },
+  {
+    "id": 449,
+    "question": "Qual concílio, realizado em Constantinopla entre 680 e 681, é considerado o sexto concílio ecumênico da Igreja?",
+    "options": [
+      "Latrão I",
+      "Constantinopla III",
+      "Nicéia II",
+      "Constantinopla II"
+    ],
+    "answer": 1,
+    "explanation": "O Terceiro Concílio de Constantinopla (680-681), que tratou da questão do monotelismo, é o sexto concílio ecumênico.",
+    "reference": "História da Igreja"
+  }
+]

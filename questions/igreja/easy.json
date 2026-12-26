@@ -1,0 +1,574 @@
+[
+  {
+    "id": 174,
+    "question": "Qual sacramento é a porta de entrada para a vida cristã?",
+    "options": [
+      "Batismo",
+      "Crisma",
+      "Eucaristia",
+      "Penitência"
+    ],
+    "answer": 0,
+    "explanation": "O Batismo inicia a vida cristã, perdoando o pecado original.",
+    "reference": "Catecismo da Igreja Católica 1213"
+  },
+  {
+    "id": 175,
+    "question": "Qual é a fonte e o ápice de toda a vida cristã?",
+    "options": [
+      "A Eucaristia",
+      "O Batismo",
+      "O Matrimônio",
+      "A Confirmação"
+    ],
+    "answer": 0,
+    "explanation": "A Eucaristia é a fonte e o ápice de toda a vida cristã.",
+    "reference": "Lumen Gentium 11"
+  },
+  {
+    "id": 176,
+    "question": "Quem é o sucessor de São Pedro à frente da Igreja Católica?",
+    "options": [
+      "O Papa",
+      "O cardeal decano",
+      "O patriarca",
+      "O arcebispo primaz"
+    ],
+    "answer": 0,
+    "explanation": "O Papa, bispo de Roma, é o sucessor de Pedro e chefe visível da Igreja.",
+    "reference": "Lumen Gentium 18"
+  },
+  {
+    "id": 177,
+    "question": "Quantos sacramentos existem na Igreja Católica?",
+    "options": [
+      "Sete",
+      "Cinco",
+      "Dez",
+      "Três"
+    ],
+    "answer": 0,
+    "explanation": "A Igreja tem sete sacramentos: Batismo, Crisma, Eucaristia, Penitência, Unção, Ordem e Matrimônio.",
+    "reference": "Catecismo 1210"
+  },
+  {
+    "id": 178,
+    "question": "Qual parte da Missa traz as leituras, o salmo e o Evangelho?",
+    "options": [
+      "Liturgia da Palavra",
+      "Liturgia Eucarística",
+      "Ritos Iniciais",
+      "Ritos Finais"
+    ],
+    "answer": 0,
+    "explanation": "Na Liturgia da Palavra se proclamam as leituras e o Evangelho.",
+    "reference": "Sacrosanctum Concilium 56"
+  },
+  {
+    "id": 179,
+    "question": "Em que momento da Missa o pão e o vinho se tornam o Corpo e o Sangue de Cristo?",
+    "options": [
+      "Na consagração",
+      "Na apresentação dos dons",
+      "Na comunhão",
+      "No ato penitencial"
+    ],
+    "answer": 0,
+    "explanation": "Na consagração ocorre a transubstanciação, pela força do Espírito Santo e das palavras de Cristo.",
+    "reference": "Catecismo 1333"
+  },
+  {
+    "id": 180,
+    "question": "Qual gesto os fiéis fazem ao entrar na igreja com água benta?",
+    "options": [
+      "O sinal da cruz",
+      "Ajoelhar-se",
+      "Rezar o Creio",
+      "A prostração"
+    ],
+    "answer": 0,
+    "explanation": "O sinal da cruz com água benta recorda o nosso Batismo.",
+    "reference": "Bênção da água batismal"
+  },
+  {
+    "id": 181,
+    "question": "Qual oração Jesus ensinou aos discípulos quando lhe pediram que os ensinasse a rezar?",
+    "options": [
+      "Pai-Nosso",
+      "Ave-Maria",
+      "Creio",
+      "Glória"
+    ],
+    "answer": 0,
+    "explanation": "Jesus ensinou o Pai-Nosso aos seus discípulos.",
+    "reference": "Lucas 11:1-4; Mateus 6:9-13"
+  },
+  {
+    "id": 270,
+    "question": "O que é o cibório, usado na liturgia católica?",
+    "options": [
+      "O vaso que guarda as hóstias consagradas",
+      "O livro das leituras",
+      "A veste do sacerdote",
+      "O sino da Missa"
+    ],
+    "answer": 0,
+    "explanation": "O cibório é o recipiente que guarda o Corpo de Cristo na Eucaristia.",
+    "reference": "Paramentos e objetos litúrgicos"
+  },
+  {
+    "id": 271,
+    "question": "O que o sinal da cruz recorda ao cristão?",
+    "options": [
+      "A Santíssima Trindade e a salvação por Cristo",
+      "A saudação entre amigos",
+      "O início da colheita",
+      "A aliança de Noé"
+    ],
+    "answer": 0,
+    "explanation": "Fazer o sinal da cruz é professar a fé na Trindade e na cruz de Cristo.",
+    "reference": "Catecismo da Igreja Católica 2157"
+  },
+  {
+    "id": 272,
+    "question": "Qual sacramento celebra a aliança de amor entre um homem e uma mulher, segundo a Igreja?",
+    "options": [
+      "O Matrimônio",
+      "O Batismo",
+      "A Crisma",
+      "A Ordem"
+    ],
+    "answer": 0,
+    "explanation": "O Matrimônio é o sacramento que une o homem e a mulher em aliança.",
+    "reference": "Catecismo 1601"
+  },
+  {
+    "id": 273,
+    "question": "Qual é o tempo litúrgico que prepara a celebração do Natal?",
+    "options": [
+      "O Advento",
+      "A Quaresma",
+      "A Páscoa",
+      "O Tempo Comum"
+    ],
+    "answer": 0,
+    "explanation": "O Advento é o tempo de preparação para o Natal.",
+    "reference": "Normas gerais do ano litúrgico"
+  },
+  {
+    "id": 274,
+    "question": "Qual é o tempo litúrgico de preparação para a Páscoa?",
+    "options": [
+      "A Quaresma",
+      "O Advento",
+      "O Natal",
+      "O Tempo Comum"
+    ],
+    "answer": 0,
+    "explanation": "A Quaresma, de quarenta dias, prepara a Páscoa.",
+    "reference": "Sacrosanctum Concilium 109"
+  },
+  {
+    "id": 275,
+    "question": "O que significa a palavra amém, dita ao final das orações?",
+    "options": [
+      "Assim seja",
+      "Louvado seja",
+      "Obrigado",
+      "Vem, Senhor"
+    ],
+    "answer": 0,
+    "explanation": "Amém é uma palavra hebraica que significa assim seja, firme e verdadeiro.",
+    "reference": "Catecismo 2856"
+  },
+  {
+    "id": 276,
+    "question": "Em que momento da Missa os fiéis rezam o Pai-Nosso?",
+    "options": [
+      "Pouco antes da Comunhão",
+      "No início da Missa",
+      "Após o Evangelho",
+      "No final da celebração"
+    ],
+    "answer": 0,
+    "explanation": "O Pai-Nosso é rezado antes da Comunhão, preparando o rito da paz.",
+    "reference": "Ordinário da Missa"
+  },
+  {
+    "id": 277,
+    "question": "Em caso de emergência, quem pode administrar o Batismo?",
+    "options": [
+      "Qualquer pessoa, mesmo não batizada, com a intenção da Igreja",
+      "Apenas um padre ou um bispo",
+      "Apenas um católico já crismado",
+      "Apenas um diácono autorizado pelo bispo"
+    ],
+    "answer": 0,
+    "explanation": "Em caso de necessidade, qualquer pessoa pode batizar, mesmo que não seja batizada. Ela precisa querer fazer o que a Igreja faz, usar água e dizer a fórmula da Trindade.",
+    "reference": "Catecismo 1256"
+  },
+  {
+    "id": 278,
+    "question": "Qual é a função principal do diácono na Igreja?",
+    "options": [
+      "Servir na liturgia e na caridade",
+      "Presidir a Missa",
+      "Governar a diocese",
+      "Celebrar a Eucaristia"
+    ],
+    "answer": 0,
+    "explanation": "O diácono serve ao altar, à Palavra e à caridade.",
+    "reference": "Catecismo 1570"
+  },
+  {
+    "id": 279,
+    "question": "O que é a homilia, feita na Missa?",
+    "options": [
+      "A explicação da Palavra de Deus pelo sacerdote",
+      "O canto de entrada",
+      "A leitura do Evangelho",
+      "A oração dos fiéis"
+    ],
+    "answer": 0,
+    "explanation": "A homilia explica as leituras e aplica a Palavra à vida dos fiéis.",
+    "reference": "Sacrosanctum Concilium 52"
+  },
+  {
+    "id": 280,
+    "question": "Qual anjo acompanha e protege cada pessoa, segundo a tradição cristã?",
+    "options": [
+      "O Anjo da Guarda",
+      "O Arcanjo Miguel",
+      "O Arcanjo Gabriel",
+      "O Arcanjo Rafael"
+    ],
+    "answer": 0,
+    "explanation": "Cada fiel tem um anjo da guarda que o acompanha.",
+    "reference": "Catecismo 336"
+  },
+  {
+    "id": 281,
+    "question": "Por que os fiéis se ajoelham diante do Santíssimo Sacramento?",
+    "options": [
+      "Para adorar a Cristo realmente presente",
+      "Para descansar durante a Missa",
+      "Para pedir uma bênção especial",
+      "Para imitar os apóstolos"
+    ],
+    "answer": 0,
+    "explanation": "A genuflexão diante do Santíssimo é sinal de adoração a Cristo presente.",
+    "reference": "Catecismo 1378"
+  },
+  {
+    "id": 483,
+    "question": "Quais são os três sacramentos da iniciação cristã?",
+    "options": [
+      "Batismo, Crisma e Eucaristia",
+      "Batismo, Matrimônio e Ordem",
+      "Eucaristia, Penitência e Unção dos Enfermos",
+      "Batismo, Penitência e Crisma"
+    ],
+    "answer": 0,
+    "explanation": "A iniciação cristã é realizada por três sacramentos: Batismo, Crisma (Confirmação) e Eucaristia, que lançam os fundamentos de toda a vida cristã. Matrimônio e Ordem são sacramentos de vocação/serviço, e Penitência e Unção são sacramentos de cura.",
+    "reference": "Catecismo da Igreja Católica §1212"
+  },
+  {
+    "id": 484,
+    "question": "Quem deu início à Igreja, segundo a fé católica?",
+    "options": [
+      "Jesus Cristo",
+      "São Pedro",
+      "O Espírito Santo",
+      "Os doze apóstolos"
+    ],
+    "answer": 0,
+    "explanation": "O Catecismo ensina que foi o Senhor Jesus que deu início à sua Igreja com o anúncio do Reino de Deus. Pedro é a pedra sobre a qual ela foi edificada e o Espírito Santo a manifesta e santifica, mas o fundador é Cristo.",
+    "reference": "Catecismo da Igreja Católica §763"
+  },
+  {
+    "id": 485,
+    "question": "O que a Igreja celebra cinquenta dias após a Páscoa, com a efusão do Espírito Santo sobre os apóstolos?",
+    "options": [
+      "Pentecostes",
+      "Corpus Christi",
+      "A Ascensão do Senhor",
+      "A Epifania"
+    ],
+    "answer": 0,
+    "explanation": "Pentecostes, no término das sete semanas pascais, celebra a Páscoa de Cristo completada pela efusão do Espírito Santo, que se comunica como Pessoa divina e fortalece os apóstolos.",
+    "reference": "Catecismo da Igreja Católica §731"
+  },
+  {
+    "id": 486,
+    "question": "Onde é guardado, na igreja, o Santíssimo Sacramento destinado à adoração e à comunhão dos fiéis?",
+    "options": [
+      "No tabernáculo",
+      "Na sacristia",
+      "No ambão",
+      "Na pia batismal"
+    ],
+    "answer": 0,
+    "explanation": "O tabernáculo (ou sacrário) deve ocupar, na igreja, um dos lugares mais dignos, pois guarda o Senhor realmente presente no Santíssimo Sacramento e favorece a sua adoração.",
+    "reference": "Catecismo da Igreja Católica §1183"
+  },
+  {
+    "id": 487,
+    "question": "Na liturgia, o altar é considerado o lugar onde...",
+    "options": [
+      "se torna presente o sacrifício de Cristo, a mesa do Senhor",
+      "se guardam o pão e o vinho para a semana",
+      "o sacerdote coloca as vestes litúrgicas",
+      "se proclama a Palavra de Deus nas leituras"
+    ],
+    "answer": 0,
+    "explanation": "Sobre o altar, centro da igreja, torna-se presente o sacrifício da cruz sob os sinais sacramentais; por isso ele é também chamado a mesa do Senhor para a qual o povo de Deus é convidado.",
+    "reference": "Catecismo da Igreja Católica §1182"
+  },
+  {
+    "id": 488,
+    "question": "Qual cor litúrgica é usada nas celebrações do Tempo Comum?",
+    "options": [
+      "Verde",
+      "Branca",
+      "Roxa",
+      "Vermelha"
+    ],
+    "answer": 0,
+    "explanation": "A cor verde, símbolo de esperança, é usada nos domingos e dias feriais do Tempo Comum. O roxo marca os tempos de penitência, o branco as festas do Senhor e dos santos e o vermelho o Espírito Santo e os mártires.",
+    "reference": "Missal Romano, Instrução Geral, n. 346"
+  },
+  {
+    "id": 489,
+    "question": "Qual oração começa com a saudação do anjo Gabriel a Maria: \"Ave, cheia de graça, o Senhor é contigo\"?",
+    "options": [
+      "Ave-Maria",
+      "Salve Rainha",
+      "Credo",
+      "Glória ao Pai"
+    ],
+    "answer": 0,
+    "explanation": "A oração da Ave-Maria é aberta pela saudação do anjo Gabriel (Lucas 1,28). A Salve Rainha e o Credo são orações com origens e conteúdo diferentes da saudação angélica.",
+    "reference": "Lucas 1:28; Catecismo da Igreja Católica §2676"
+  },
+  {
+    "id": 490,
+    "question": "Quem elege o novo Papa, reunido em conclave, após a morte ou renúncia de um Pontífice?",
+    "options": [
+      "O Colégio dos Cardeais",
+      "Todos os bispos do mundo",
+      "Os padres e diáconos da diocese de Roma",
+      "Uma assembleia de leigos de cada país"
+    ],
+    "answer": 0,
+    "explanation": "É atribuição própria dos cardeais eleger o Sumo Pontífice no conclave, conforme o Código de Direito Canônico. Os cardeais são criados livremente pelo Papa para o serviço da Igreja universal e o governo da Sé de Roma.",
+    "reference": "Código de Direito Canônico, c. 349"
+  },
+  {
+    "id": 491,
+    "question": "Em quais dias o preceito eclesiástico obriga os fiéis a participar da Santa Missa?",
+    "options": [
+      "Aos domingos e demais festas de preceito",
+      "Apenas no Natal e na Páscoa",
+      "Somente nas sextas-feiras da Quaresma",
+      "Todos os dias do Advento"
+    ],
+    "answer": 0,
+    "explanation": "O mandamento da Igreja determina que, nos domingos e nas festas de preceito, os fiéis têm a obrigação de participar da Missa, salvo dispensa por motivo sério.",
+    "reference": "Catecismo da Igreja Católica §2180"
+  },
+  {
+    "id": 492,
+    "question": "Como o Concílio Vaticano II chama a Igreja, considerada a assembleia convocada por Deus em todos os tempos e lugares?",
+    "options": [
+      "Povo de Deus",
+      "Cúria Romana",
+      "Colégio Cardinalício",
+      "Sínodo dos Bispos"
+    ],
+    "answer": 0,
+    "explanation": "A Lumen Gentium descreve a Igreja como Povo de Deus, a assembleia que Deus reúne no mundo inteiro, peregrina em direção à pátria celeste. Cúria, cardeais e sínodo são órgãos de serviço e não essa denominação da Igreja.",
+    "reference": "Lumen Gentium 9; Catecismo da Igreja Católica §781"
+  },
+  {
+    "id": 493,
+    "question": "Qual é a fórmula pronunciada pelo ministro ao conferir o sacramento do Batismo?",
+    "options": [
+      "N., eu te batizo em nome do Pai e do Filho e do Espírito Santo",
+      "Recebe o Espírito Santo e permanece em paz",
+      "Eu te selo com o sinal da cruz que nos salva",
+      "Eu te unjo com o óleo da santa crisma"
+    ],
+    "answer": 0,
+    "explanation": "Na Igreja latina, o Batismo é conferido com as palavras \"N., eu te batizo em nome do Pai e do Filho e do Espírito Santo\", acompanhadas da tríplice infusão da água.",
+    "reference": "Catecismo da Igreja Católica §1240"
+  },
+  {
+    "id": 494,
+    "question": "O que a Igreja celebra na Solenidade do Natal?",
+    "options": [
+      "O nascimento de Jesus Cristo",
+      "A ressurreição de Jesus Cristo",
+      "A visita dos magos a Jesus",
+      "O batismo de Jesus no Jordão"
+    ],
+    "answer": 0,
+    "explanation": "O Natal celebra o nascimento de Jesus, Verbo encarnado, em Belém. A visita dos magos é celebrada na Epifania, o batismo de Jesus na festa do Batismo do Senhor e a ressurreição na Páscoa.",
+    "reference": "Catecismo da Igreja Católica §525"
+  },
+  {
+    "id": 495,
+    "question": "O que significa a palavra \"católica\", nome dado à Igreja desde os primeiros séculos?",
+    "options": [
+      "Universal",
+      "Antiga",
+      "Sagrada",
+      "Romana"
+    ],
+    "answer": 0,
+    "explanation": "Católica vem do grego katholikós, que significa universal: a Igreja é católica porque Cristo está presente nela e ela é enviada em missão a toda a humanidade, possuindo a plenitude dos meios de salvação.",
+    "reference": "Catecismo da Igreja Católica §830"
+  },
+  {
+    "id": 496,
+    "question": "Como a Igreja chama a família cristã, primeira comunidade em que se vive e transmite a fé?",
+    "options": [
+      "Igreja doméstica",
+      "Assembleia litúrgica",
+      "Comunidade religiosa",
+      "Paróquia"
+    ],
+    "answer": 0,
+    "explanation": "A família cristã é chamada de Igreja doméstica: nela os pais são os primeiros anunciadores da fé aos filhos e cada família torna presente a Igreja em sua própria casa.",
+    "reference": "Catecismo da Igreja Católica §1655"
+  },
+  {
+    "id": 497,
+    "question": "Como se chama o sacerdote que, nomeado pelo bispo, está à frente de uma paróquia?",
+    "options": [
+      "Pároco",
+      "Cardeal",
+      "Abade",
+      "Capelão"
+    ],
+    "answer": 0,
+    "explanation": "O pároco é o pastor próprio da paróquia que lhe é confiada, exercendo o ministério pastoral sob a autoridade do bispo diocesano. Cardeais, abades e capelães têm funções distintas da condução pastoral ordinária de uma paróquia.",
+    "reference": "Código de Direito Canônico, c. 519"
+  },
+  {
+    "id": 498,
+    "question": "O que a Igreja celebra quarenta dias após a Páscoa, dez dias antes de Pentecostes?",
+    "options": [
+      "A Ascensão do Senhor ao Céu",
+      "A Transfiguração de Jesus",
+      "A vinda do Espírito Santo",
+      "A Ressurreição do Senhor"
+    ],
+    "answer": 0,
+    "explanation": "A Ascensão celebra a entrada definitiva da humanidade de Jesus na glória do céu, quarenta dias depois da Ressurreição. No Brasil, a liturgia a celebra no domingo seguinte.",
+    "reference": "Catecismo da Igreja Católica §659"
+  },
+  {
+    "id": 499,
+    "question": "Além dos mistérios gozosos, dolorosos e gloriosos, que conjunto de mistérios São João Paulo II acrescentou à oração do terço em 2002?",
+    "options": [
+      "Os mistérios luminosos",
+      "Os mistérios eucarísticos",
+      "Os mistérios marianos",
+      "Os mistérios angélicos"
+    ],
+    "answer": 0,
+    "explanation": "Na carta apostólica Rosarium Virginis Mariae, São João Paulo II propôs os mistérios luminosos, meditando na vida pública de Jesus: do Batismo no Jordão à instituição da Eucaristia. O terço medita, assim, quatro conjuntos de mistérios.",
+    "reference": "Rosarium Virginis Mariae, n. 19 (São João Paulo II, 2002)"
+  },
+  {
+    "id": 500,
+    "question": "O que ensina o dogma da Assunção sobre a Virgem Maria?",
+    "options": [
+      "Ela foi elevada ao Céu em corpo e alma",
+      "Ela foi elevada ao Céu somente em espírito",
+      "Ela foi concebida sem o pecado original",
+      "Ela se tornou rainha após a morte de Jesus"
+    ],
+    "answer": 0,
+    "explanation": "O dogma da Assunção proclama que, terminado o curso de sua vida terrena, Maria foi elevada em corpo e alma à glória do Céu, antecipando a ressurreição de todos os que serão membros do Corpo de Cristo. A Imaculada Conceição é outro dogma, relativo à sua concepção.",
+    "reference": "Catecismo da Igreja Católica §966"
+  },
+  {
+    "id": 501,
+    "question": "O que os fiéis recebem sobre a cabeça no início da Quaresma, na Quarta-feira de Cinzas?",
+    "options": [
+      "Cinzas",
+      "Água benta",
+      "Óleo dos catecúmenos",
+      "Ramos bentos"
+    ],
+    "answer": 0,
+    "explanation": "Na Quarta-feira de Cinzas os fiéis recebem a imposição das cinzas, sinal de penitência e conversão, que marca o início da Quaresma. Os ramos são lembrados no Domingo de Ramos e a água e o óleo têm outras funções na liturgia.",
+    "reference": "Normas Gerais do Ano Litúrgico e do Calendário, n. 26; Missal Romano"
+  },
+  {
+    "id": 502,
+    "question": "Em quais dias a Igreja prescreve, juntos, o jejum e a abstinência de carne?",
+    "options": [
+      "Quarta-feira de Cinzas e Sexta-feira Santa",
+      "Todos os sábados do Advento",
+      "Os domingos do Tempo Comum",
+      "Somente as festas de preceito"
+    ],
+    "answer": 0,
+    "explanation": "O Código de Direito Canônico determina que a abstinência é observada em todas as sextas-feiras do ano, e que na Quarta-feira de Cinzas e na Sexta-feira da Paixão e Morte do Senhor se observam juntos o jejum e a abstinência.",
+    "reference": "Código de Direito Canônico, c. 1251"
+  },
+  {
+    "id": 503,
+    "question": "O que o Círio Pascal, aceso e entoado na Vigília Pascal, representa para os cristãos?",
+    "options": [
+      "Cristo ressuscitado, a luz do mundo",
+      "O Espírito Santo descendo em Pentecostes",
+      "O fogo da sarça ardente diante de Moisés",
+      "As candeias do templo de Jerusalém"
+    ],
+    "answer": 0,
+    "explanation": "Na Vigília Pascal é abençoado e aceso o Círio Pascal, que representa Cristo ressuscitado, Luz que ilumina as trevas; ao longo da Páscoa ele permanece aceso junto ao altar e é usado no Batismo.",
+    "reference": "Missal Romano, Vigília Pascal na Noite Santa (Exultet)"
+  },
+  {
+    "id": 504,
+    "question": "Quando o sacerdote saúda a assembleia com \"O Senhor esteja convosco\", o que o povo responde?",
+    "options": [
+      "Ele está no meio de nós",
+      "Graças a Deus",
+      "Amém",
+      "E também convosco"
+    ],
+    "answer": 0,
+    "explanation": "Nos ritos iniciais da Missa, após a saudação do sacerdote \"O Senhor esteja convosco\", o povo responde \"Ele está no meio de nós\", saudação que se repete antes do Evangelho e no prefácio.",
+    "reference": "Missal Romano, Ritos Iniciais"
+  },
+  {
+    "id": 191,
+    "question": "Por qual sacramento o fiel recebe o perdão dos pecados cometidos depois do Batismo?",
+    "options": [
+      "Penitência (Reconciliação)",
+      "Unção dos Enfermos",
+      "Confirmação (Crisma)",
+      "Ordem"
+    ],
+    "answer": 0,
+    "explanation": "Na Penitência, também chamada de Reconciliação ou Confissão, o fiel recebe de Deus o perdão pelo ministério do sacerdote.",
+    "reference": "Catecismo 1422"
+  },
+  {
+    "id": 195,
+    "question": "Qual sacramento fortalece os enfermos e moribundos?",
+    "options": [
+      "A Unção dos Enfermos",
+      "A Penitência",
+      "O Batismo",
+      "A Ordem"
+    ],
+    "answer": 0,
+    "explanation": "A Unção dos Enfermos conforta e fortalece os doentes graves.",
+    "reference": "Catecismo 1520"
+  }
+]

@@ -4,3 +4,6 @@
 commit_pattern.md
 commit_pattern_pt.md
 .env
+
+# Dependências do npm
+node_modules/

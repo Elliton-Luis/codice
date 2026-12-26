@@ -1,0 +1,15 @@
+{
+  "name": "codice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test \"tests/unit/*.test.js\" \"tests/screen/*.test.js\"",
+    "test:unit": "node --test \"tests/unit/*.test.js\"",
+    "test:screen": "node --test \"tests/screen/*.test.js\"",
+    "check:questions": "node scripts/check-questions.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
