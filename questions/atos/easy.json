@@ -1,0 +1,119 @@
+[
+  {
+    "id": 25,
+    "question": "Quem foi escolhido para substituir Judas Iscariotes no colégio dos apóstolos?",
+    "options": [
+      "Matias",
+      "Barnabé",
+      "Estêvão",
+      "Paulo"
+    ],
+    "answer": 0,
+    "explanation": "Matias foi escolhido por sorteio para ocupar o lugar de Judas no colégio apostólico.",
+    "reference": "Atos 1:26"
+  },
+  {
+    "id": 27,
+    "question": "Qual é o último livro da Bíblia Sagrada?",
+    "options": [
+      "Judas",
+      "Apocalipse",
+      "Malaquias",
+      "Hebreus"
+    ],
+    "answer": 1,
+    "explanation": "Apocalipse é o último livro da Bíblia e revela o triunfo final de Cristo sobre o mal.",
+    "reference": "Apocalipse 22:21"
+  },
+  {
+    "id": 48,
+    "question": "Quem escreveu o livro do Apocalipse?",
+    "options": [
+      "João",
+      "Pedro",
+      "Paulo",
+      "Tiago"
+    ],
+    "answer": 0,
+    "explanation": "João escreveu o Apocalipse, a revelação de Jesus Cristo.",
+    "reference": "Apocalipse 1:1"
+  },
+  {
+    "id": 333,
+    "question": "Para onde Jesus, quarenta dias após a ressurreição, foi elevado à vista dos apóstolos no Monte das Oliveiras?",
+    "options": [
+      "Ao Egito",
+      "A Damasco",
+      "À Galileia",
+      "Ao céu"
+    ],
+    "answer": 3,
+    "explanation": "Eleito diante dos apóstolos, Jesus foi elevado ao céu, enquanto uma nuvem o ocultou dos seus olhares, prometendo voltar.",
+    "reference": "Atos 1:9-11"
+  },
+  {
+    "id": 334,
+    "question": "O que aconteceu com Saulo, o perseguidor dos cristãos, a caminho de Damasco, mudando radicalmente a sua vida?",
+    "options": [
+      "Sofreu um naufrágio",
+      "Viu uma luz do céu, ouviu a voz de Jesus e ficou temporariamente cego",
+      "Foi atacado por serpentes",
+      "Perdeu toda a sua riqueza"
+    ],
+    "answer": 1,
+    "explanation": "No caminho de Damasco, Saulo foi envolvido por uma luz do céu, ouviu a voz de Jesus 'Saulo, Saulo, por que me persegues?' e ficou cego por três dias, para depois se converter.",
+    "reference": "Atos 9:3-9"
+  },
+  {
+    "id": 335,
+    "question": "Quem foi libertado da prisão por um anjo, que o tirou das correntes e o guiou para fora do cárcere, passando pelos guardas?",
+    "options": [
+      "Tiago, irmão de João",
+      "Estêvão",
+      "Barnabé",
+      "Pedro"
+    ],
+    "answer": 3,
+    "explanation": "Herodes havia mandado prender Pedro, e na noite anterior ao julgamento o anjo do Senhor o libertou, fazendo cair as correntes.",
+    "reference": "Atos 12:7-10"
+  },
+  {
+    "id": 337,
+    "question": "Qual carta do Novo Testamento ensina de forma marcante que 'a fé sem obras é morta'?",
+    "options": [
+      "Carta de Judas",
+      "Carta aos Efésios",
+      "Segunda carta aos Tessalonicenses",
+      "Carta de Tiago"
+    ],
+    "answer": 3,
+    "explanation": "A Carta de Tiago insiste que uma fé verdadeira se traduz em obras concretas, pois 'a fé sem obras é morta em si mesma'.",
+    "reference": "Tiago 2:26"
+  },
+  {
+    "id": 338,
+    "question": "Em qual cidade os discípulos de Jesus foram chamados pela primeira vez de 'cristãos'?",
+    "options": [
+      "Corinto",
+      "Roma",
+      "Atenas",
+      "Antioquia"
+    ],
+    "answer": 3,
+    "explanation": "O livro dos Atos registra que foi em Antioquia que os discípulos foram chamados pela primeira vez de cristãos.",
+    "reference": "Atos 11:26"
+  },
+  {
+    "id": 339,
+    "question": "Quem foi levado pelo Espírito ao encontro de um eunuco etíope viajando de carruagem, explicou as Escrituras e o batizou no caminho?",
+    "options": [
+      "O centurião Cornélio",
+      "O apóstolo Tiago",
+      "O levita Barnabé",
+      "O diácono Filipe"
+    ],
+    "answer": 3,
+    "explanation": "O diácono Filipe foi conduzido ao caminho do eunuco etíope, anunciou-lhe Jesus e o batizou quando avistaram água.",
+    "reference": "Atos 8:35-38"
+  }
+]

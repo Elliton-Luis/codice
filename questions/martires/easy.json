@@ -1,0 +1,509 @@
+[
+  {
+    "id": 19,
+    "question": "Qual era a profissão de São Lucas, autor do terceiro Evangelho?",
+    "options": [
+      "Pescador",
+      "Médico",
+      "Carpinteiro",
+      "Soldado"
+    ],
+    "answer": 1,
+    "explanation": "São Lucas era médico, como São Paulo o chama na Carta aos Colossenses.",
+    "reference": "Colossenses 4:14"
+  },
+  {
+    "id": 130,
+    "question": "Quem foi a mãe de Jesus?",
+    "options": [
+      "Maria",
+      "Marta",
+      "Isabel",
+      "Ana"
+    ],
+    "answer": 0,
+    "explanation": "Maria, a virgem de Nazaré, foi escolhida por Deus para ser a mãe do Salvador.",
+    "reference": "Lucas 1:26-38"
+  },
+  {
+    "id": 133,
+    "question": "Quem foi o primeiro papa da Igreja Católica?",
+    "options": [
+      "São Pedro",
+      "São Paulo",
+      "São Tiago",
+      "São João"
+    ],
+    "answer": 0,
+    "explanation": "São Pedro, apóstolo de Jesus, é considerado o primeiro papa, por nomeação do próprio Cristo.",
+    "reference": "Mateus 16:18"
+  },
+  {
+    "id": 139,
+    "question": "Qual apóstolo recebeu de Cristo as chaves do Reino dos Céus?",
+    "options": [
+      "São Pedro",
+      "São Tiago",
+      "São João",
+      "Santo André"
+    ],
+    "answer": 0,
+    "explanation": "Jesus entregou a Pedro as chaves do Reino, tornando-o o primeiro papa.",
+    "reference": "Mateus 16:19"
+  },
+  {
+    "id": 203,
+    "question": "Qual apóstolo é o padroeiro da Escócia?",
+    "options": [
+      "Santo André",
+      "São Tiago",
+      "São Filipe",
+      "São Bartolomeu"
+    ],
+    "answer": 0,
+    "explanation": "Santo André, irmão de Pedro, é venerado como padroeiro da Escócia.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 208,
+    "question": "Qual santa mártir romana, cujo nome lembra a palavra cordeirinha, é invocada pelas jovens?",
+    "options": [
+      "Santa Inês",
+      "Santa Cecília",
+      "Santa Luzia",
+      "Santa Águeda"
+    ],
+    "answer": 0,
+    "explanation": "Santa Inês, mártir dos primeiros séculos, é modelo de pureza e fidelidade a Cristo.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 209,
+    "question": "Qual santa é a padroeira dos músicos e cantores?",
+    "options": [
+      "Santa Cecília",
+      "Santa Filomena",
+      "Santa Apolônia",
+      "Santa Bárbara"
+    ],
+    "answer": 0,
+    "explanation": "Santa Cecília, mártir romana, é invocada por músicos e cantores.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 509,
+    "question": "Qual santo soldado, padroeiro da Inglaterra, costuma ser representado vencendo um dragão?",
+    "options": [
+      "São Jorge",
+      "São Sebastião",
+      "São Longuinho",
+      "São Cristóvão"
+    ],
+    "answer": 0,
+    "explanation": "São Jorge, soldado do cristianismo primitivo, é o padroeiro da Inglaterra e é lembrado como o santo guerreiro; a luta contra o dragão é uma alegoria da vitória do bem sobre o mal.",
+    "reference": "Martirológio Romano; tradição da Igreja"
+  },
+  {
+    "id": 511,
+    "question": "Qual santo, esposo de Maria e pai adotivo de Jesus, é invocado como padroeiro dos trabalhadores?",
+    "options": [
+      "São José",
+      "São Joaquim",
+      "São Zacarias",
+      "São Simeão"
+    ],
+    "answer": 0,
+    "explanation": "São José, esposo de Maria e guardião de Jesus, é o padroeiro dos trabalhadores; o Papa Pio XII instituiu a festa de São José Operário em 1955.",
+    "reference": "Festa de São José Operário (Pio XII, 1955)"
+  },
+  {
+    "id": 512,
+    "question": "Segundo a tradição, qual santa é a mãe de Maria Santíssima e, portanto, avó materna de Jesus?",
+    "options": [
+      "Santa Ana",
+      "Santa Isabel",
+      "Santa Marta",
+      "Santa Inês"
+    ],
+    "answer": 0,
+    "explanation": "Santa Ana é venerada pela tradição como a mãe de Maria e avó de Jesus, ao lado de seu esposo São Joaquim; sua memória litúrgica é celebrada em 26 de julho.",
+    "reference": "Tradição da Igreja (Protoevangelho de Tiago)"
+  },
+  {
+    "id": 514,
+    "question": "Quem foi o primeiro mártir do cristianismo, apedrejado por testemunhar Jesus perante o Sinédrio?",
+    "options": [
+      "Santo Estêvão",
+      "São Tiago Maior",
+      "São Bartolomeu",
+      "São Barnabé"
+    ],
+    "answer": 0,
+    "explanation": "Santo Estêvão, um dos sete diáconos, foi apedrejado em Jerusalém por sua pregação, tornando-se o protomártir; São Paulo (então Saulo) presenciou o martírio.",
+    "reference": "Atos dos Apóstolos 7:59-60"
+  },
+  {
+    "id": 515,
+    "question": "Qual arcanjo, cujo nome significa 'quem como Deus', é invocado como protetor da Igreja e aparece vencendo o dragão no Apocalipse?",
+    "options": [
+      "São Miguel",
+      "São Gabriel",
+      "São Rafael",
+      "São Uriel"
+    ],
+    "answer": 0,
+    "explanation": "São Miguel Arcanjo é retratado no Apocalipse vencendo o dragão, figura do demônio, e é invocado em oração como defensor da Igreja de Cristo.",
+    "reference": "Apocalipse 12:7-9"
+  },
+  {
+    "id": 516,
+    "question": "Qual discípula de Jesus, primeira a ver o Ressuscitado, anunciou a ressurreição aos apóstolos e é chamada pela tradição 'Apóstola dos Apóstolos'?",
+    "options": [
+      "Maria Madalena",
+      "Marta de Betânia",
+      "Verônica",
+      "Maria de Cleófas"
+    ],
+    "answer": 0,
+    "explanation": "Maria Madalena foi a primeira testemunha da ressurreição e levou a notícia aos apóstolos, sendo chamada pela tradição de 'Apóstola dos Apóstolos'.",
+    "reference": "João 20:11-18"
+  },
+  {
+    "id": 519,
+    "question": "Quem batizou Jesus no rio Jordão e é chamado de Precursor por anunciar a vinda do Senhor?",
+    "options": [
+      "São João Batista",
+      "São Simeão",
+      "São Zacarias",
+      "Santo André"
+    ],
+    "answer": 0,
+    "explanation": "João Batista batizou Jesus no Jordão, quando o céu se abriu e o Espírito Santo desceu sobre Ele; por preparar os caminhos do Senhor, é chamado de Precursor.",
+    "reference": "Mateus 3:13-17"
+  },
+  {
+    "id": 520,
+    "question": "Qual apóstolo, que era o perseguidor Saulo, converteu-se na estrada de Damasco e tornou-se o 'Apóstolo dos Gentios'?",
+    "options": [
+      "São Paulo",
+      "São Barnabé",
+      "Santo Estêvão",
+      "São Pedro"
+    ],
+    "answer": 0,
+    "explanation": "Saulo, ao encontrar Jesus na estrada de Damasco, converteu-se e passou a chamar-se Paulo; enviado pelo Senhor, evangelizou os povos gentios em muitas regiões do mundo.",
+    "reference": "Atos dos Apóstolos 9:1-22"
+  },
+  {
+    "id": 521,
+    "question": "Quais irmãos gêmeos, médicos, martirizados por sua fé, são os padroeiros dos médicos e farmacêuticos?",
+    "options": [
+      "São Cosme e São Damião",
+      "São Gervásio e São Protásio",
+      "São Cirilo e São Metódio",
+      "São Pedro e São Paulo"
+    ],
+    "answer": 0,
+    "explanation": "Cosme e Damião, irmãos gêmeos e médicos, exerceram a medicina gratuitamente e foram martirizados; por isso são invocados como padroeiros dos médicos e farmacêuticos.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 523,
+    "question": "Qual santa, irmã de Lázaro e de Maria de Betânia, hospedou Jesus em sua casa enquanto o servia?",
+    "options": [
+      "Santa Marta",
+      "Santa Verônica",
+      "Santa Isabel",
+      "Santa Inês"
+    ],
+    "answer": 0,
+    "explanation": "Marta, irmã de Lázaro e Maria, recebeu Jesus em sua casa em Betânia, ocupando-se em servi-lo, como narra o Evangelho de Lucas.",
+    "reference": "Lucas 10:38-42"
+  },
+  {
+    "id": 524,
+    "question": "Qual arcanjo foi enviado por Deus a Nazaré para anunciar a Maria que ela conceberia o Salvador?",
+    "options": [
+      "São Gabriel",
+      "São Miguel",
+      "São Rafael",
+      "São Uriel"
+    ],
+    "answer": 0,
+    "explanation": "O arcanjo Gabriel saudou Maria e comunicou que ela conceberia Jesus, tornando-se o mensageiro da Boa-Nova da Encarnação.",
+    "reference": "Lucas 1:26-31"
+  },
+  {
+    "id": 525,
+    "question": "Qual condenado, crucificado ao lado de Jesus, arrependeu-se e recebeu a promessa de estar com Ele no Paraíso, sendo chamado de 'bom ladrão'?",
+    "options": [
+      "São Dimas",
+      "São José de Arimateia",
+      "São Nicodemos",
+      "São Longuinho"
+    ],
+    "answer": 0,
+    "explanation": "Na cruz, Jesus prometeu ao malfeitor arrependido: 'Hoje estarás comigo no Paraíso'; a tradição atribuiu a ele o nome de Dimas, o bom ladrão.",
+    "reference": "Lucas 23:39-43"
+  },
+  {
+    "id": 526,
+    "question": "Qual santo, bispo de Sebaste, é invocado contra as doenças da garganta e recebe uma bênção especial das gargantas em sua festa, no dia 3 de fevereiro?",
+    "options": [
+      "São Brás",
+      "São Roque",
+      "Santo Antão",
+      "São Pantaleão"
+    ],
+    "answer": 0,
+    "explanation": "São Brás, bispo e mártir, é invocado contra os males de garganta; a tradição preserva a bênção das gargantas realizada em sua memória no dia 3 de fevereiro.",
+    "reference": "Martirológio Romano; Bênção das Gargantas de São Brás"
+  },
+  {
+    "id": 529,
+    "question": "São Sebastião, soldado romano martirizado, é tradicionalmente invocado pelos fiéis para proteção contra o quê?",
+    "options": [
+      "Tempestades e raios",
+      "Pestes e epidemias",
+      "Naufrágios",
+      "Incêndios"
+    ],
+    "answer": 1,
+    "explanation": "Além de padroeiro dos atletas, São Sebastião é invocado contra a peste e as epidemias, tradição ligada ao seu martírio.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 530,
+    "question": "Qual soldado, segundo a tradição, traspassou o lado de Jesus com uma lança durante a crucificação?",
+    "options": [
+      "São Sebastião",
+      "São Dismas",
+      "São Longuinho",
+      "São Brás"
+    ],
+    "answer": 2,
+    "explanation": "A tradição identifica como Longuinho o soldado que abriu o lado de Cristo com a lança, conforme narrado em João 19,34.",
+    "reference": "João 19:34; tradição da Igreja"
+  },
+  {
+    "id": 531,
+    "question": "Segundo a tradição, qual santo, conhecido como gigante, teria carregado o Menino Jesus nos ombros ao atravessar um rio?",
+    "options": [
+      "São Nicolau",
+      "São Cristóvão",
+      "São Jorge",
+      "São Longuinho"
+    ],
+    "answer": 1,
+    "explanation": "A lenda de São Cristóvão narra que ele, um gigante, atravessava viajantes pelo rio e um dia carregou o próprio Cristo, ganhando o nome que significa 'portador de Cristo'.",
+    "reference": "Legenda Áurea"
+  },
+  {
+    "id": 533,
+    "question": "Santa Luzia, jovem mártir invocada para os males dos olhos, era natural de qual cidade da Sicília?",
+    "options": [
+      "Palermo",
+      "Roma",
+      "Catânia",
+      "Siracusa"
+    ],
+    "answer": 3,
+    "explanation": "Santa Luzia foi martirizada em Siracusa, na Sicília, no início do século IV, durante a perseguição de Diocleciano.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 534,
+    "question": "Antes de ser chamado por Jesus, qual era a profissão de São Pedro?",
+    "options": [
+      "Cobrador de impostos",
+      "Pescador",
+      "Carpinteiro",
+      "Agricultor"
+    ],
+    "answer": 1,
+    "explanation": "Pedro era pescador no mar da Galileia, junto com seu irmão André, quando Jesus o chamou para ser pescador de homens.",
+    "reference": "Mateus 4:18-19"
+  },
+  {
+    "id": 535,
+    "question": "Qual apóstolo afirmou que só acreditaria na ressurreição de Jesus se visse e tocasse as suas chagas?",
+    "options": [
+      "Filipe",
+      "Tiago",
+      "Bartolomeu",
+      "Tomé"
+    ],
+    "answer": 3,
+    "explanation": "Tomé duvidou da ressurreição e pediu para ver e tocar as chagas de Cristo; por isso é conhecido como Tomé, o incrédulo.",
+    "reference": "João 20:24-29"
+  },
+  {
+    "id": 536,
+    "question": "Qual apóstolo, antes de seguir Jesus, trabalhava como cobrador de impostos, chamado de publicano?",
+    "options": [
+      "São João",
+      "São Mateus",
+      "Santo André",
+      "São Simão"
+    ],
+    "answer": 1,
+    "explanation": "Mateus era publicano, cobrador de impostos, quando Jesus o chamou; ele é o autor do primeiro Evangelho.",
+    "reference": "Mateus 9:9"
+  },
+  {
+    "id": 537,
+    "question": "Qual apóstolo, irmão de São Pedro, anunciou a ele: 'Achamos o Messias'?",
+    "options": [
+      "São Tiago",
+      "Santo André",
+      "São Filipe",
+      "São Tomé"
+    ],
+    "answer": 1,
+    "explanation": "André, irmão de Simão Pedro, foi um dos primeiros discípulos e levou Pedro para conhecer Jesus.",
+    "reference": "João 1:40-42"
+  },
+  {
+    "id": 538,
+    "question": "Qual apóstolo, chamado de 'discípulo amado', é tradicionalmente considerado o autor do quarto Evangelho e do Apocalipse?",
+    "options": [
+      "São Pedro",
+      "São Marcos",
+      "São João",
+      "São Tiago"
+    ],
+    "answer": 2,
+    "explanation": "A tradição atribui a João, o discípulo amado, o quarto Evangelho e o livro do Apocalipse, escritos no final do século I.",
+    "reference": "João 21:24; Apocalipse 1:1"
+  },
+  {
+    "id": 539,
+    "question": "Qual apóstolo é venerado no famoso santuário de peregrinação de Santiago de Compostela, na Espanha?",
+    "options": [
+      "São Tiago Menor",
+      "São Bartolomeu",
+      "São Filipe",
+      "São Tiago Maior"
+    ],
+    "answer": 3,
+    "explanation": "A tradição diz que São Tiago Maior evangelizou a Espanha e que suas relíquias estão em Compostela, destino de peregrinações.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 540,
+    "question": "Qual amigo de Jesus, irmão de Marta e Maria, foi ressuscitado por Ele em Betânia?",
+    "options": [
+      "Zaqueu",
+      "Lázaro",
+      "Nicodemos",
+      "Bartimeu"
+    ],
+    "answer": 1,
+    "explanation": "Jesus ressuscitou Lázaro quatro dias após sua morte, diante de Marta e Maria, na aldeia de Betânia.",
+    "reference": "João 11:43-44"
+  },
+  {
+    "id": 541,
+    "question": "Segundo a tradição, qual santa enxugou o rosto de Jesus com um pano a caminho do Calvário?",
+    "options": [
+      "Santa Marta",
+      "Santa Verônica",
+      "Santa Salomé",
+      "Santa Maria de Cleófas"
+    ],
+    "answer": 1,
+    "explanation": "A tradição da Via Sacra conta que Verônica enxugou o rosto de Jesus e o pano ficou com a imagem de Cristo impressa, o Véu da Verônica.",
+    "reference": "Tradição da Via Sacra"
+  },
+  {
+    "id": 542,
+    "question": "Qual santa mártir de Alexandria, morta no século III, é padroeira dos dentistas?",
+    "options": [
+      "Santa Águeda",
+      "Santa Cecília",
+      "Santa Apolônia",
+      "Santa Inês"
+    ],
+    "answer": 2,
+    "explanation": "Santa Apolônia sofreu o martírio em Alexandria, onde lhe arrancaram os dentes, e é invocada pelos que sofrem dores dentárias.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 543,
+    "question": "Qual santa mártir é tradicionalmente invocada contra tempestades, raios e relâmpagos?",
+    "options": [
+      "Santa Cecília",
+      "Santa Bárbara",
+      "Santa Filomena",
+      "Santa Águeda"
+    ],
+    "answer": 1,
+    "explanation": "A tradição ligada a Santa Bárbara, mártir do século IV, a tornou protetora contra os raios e as tempestades.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 544,
+    "question": "Qual santo mártir é celebrado no dia 14 de fevereiro e é considerado o padroeiro dos namorados?",
+    "options": [
+      "São Nicolau",
+      "São Jorge",
+      "São Sebastião",
+      "São Valentim"
+    ],
+    "answer": 3,
+    "explanation": "São Valentim, sacerdote romano martirizado no século III, é comemorado em 14 de fevereiro, dia dos namorados em muitos países.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 545,
+    "question": "Qual santo é popularmente invocado para as causas urgentes, quando se precisa de uma resolução rápida?",
+    "options": [
+      "São Judas Tadeu",
+      "São Vito",
+      "Santo Expedito",
+      "Santo Onofre"
+    ],
+    "answer": 2,
+    "explanation": "Santo Expedito é invocado na devoção popular para as causas urgentes, pedindo graças rápidas e solução imediata de problemas.",
+    "reference": "Devoção popular"
+  },
+  {
+    "id": 549,
+    "question": "Qual apóstolo é o autor da Epístola de Judas, uma das cartas mais curtas do Novo Testamento?",
+    "options": [
+      "São Tomé",
+      "São Judas Tadeu",
+      "São Filipe",
+      "São Bartolomeu"
+    ],
+    "answer": 1,
+    "explanation": "São Judas Tadeu, apóstolo e irmão de Tiago, é identificado como autor da Epístola de Judas, que adverte contra os falsos mestres.",
+    "reference": "Judas 1:1"
+  },
+  {
+    "id": 556,
+    "question": "Qual jovem mártir do século III é venerado como padroeiro dos coroinhas por ter sido morto ao proteger a Sagrada Eucaristia?",
+    "options": [
+      "São Sebastião",
+      "São Lourenço",
+      "São Tarcísio",
+      "Santo Estêvão"
+    ],
+    "answer": 2,
+    "explanation": "Segundo a tradição, Tarcísio, acólito de Roma, foi atacado e morto por se recusar a entregar a Eucaristia que transportava; por isso é o padroeiro dos coroinhas.",
+    "reference": "Martirológio Romano"
+  },
+  {
+    "id": 561,
+    "question": "Qual santa mártir de Cartago escreveu, na prisão, um diário de seu martírio antes de morrer na arena?",
+    "options": [
+      "Santa Inês",
+      "Santa Perpétua",
+      "Santa Cecília",
+      "Santa Águeda"
+    ],
+    "answer": 1,
+    "explanation": "Santa Perpétua, jovem mãe e catecúmena de Cartago, registrou na prisão suas visões e os passos rumo ao martírio, texto conhecido como a Paixão de Perpétua e Felicidade.",
+    "reference": "Paixão de Perpétua e Felicidade"
+  }
+]

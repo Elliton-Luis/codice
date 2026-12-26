@@ -1,18 +1,5 @@
 [
   {
-    "id": 2,
-    "question": "O que significou a visão de Pedro sobre os animais que a lei judaica considerava impuros em Atos 10?",
-    "options": [
-      "Que a lei alimentar havia mudado estritamente para a saúde",
-      "Que Deus não faz acepção de pessoas e a salvação é para todos os povos gentios",
-      "Que ele deveria abrir mão da pregação e focar nos judeus",
-      "Que o fim do mundo estava muito próximo"
-    ],
-    "answer": 1,
-    "explanation": "A visão revelou a Pedro que Deus purificou os gentios, abrindo a porta da salvação e da Igreja para todos os povos, quebrando a barreira da separação.",
-    "reference": "Atos 10:34-35"
-  },
-  {
     "id": 4,
     "question": "Qual capítulo do livro de Isaías é amplamente conhecido por descrever o sofrimento do Messias, chamando-o de \"Servo Sofredor\"?",
     "options": [
@@ -24,58 +11,6 @@
     "answer": 2,
     "explanation": "Isaías 53 é o ápice do Cântico do Servo Sofredor, profetizando detalhadamente os padecimentos, a rejeição e a morte expiatória de Cristo.",
     "reference": "Isaías 53"
-  },
-  {
-    "id": 5,
-    "question": "O que significou o rasgar do véu do santuário do templo de alto a baixo, no momento exato da morte de Jesus na cruz?",
-    "options": [
-      "O fim irrevogável da aliança de Deus com os homens",
-      "A destruição iminente e física do Templo de Jerusalém",
-      "O livre e direto acesso a Deus Pai mediado pelo sacrifício de Cristo",
-      "Um evento natural causado por um terremoto comum na região"
-    ],
-    "answer": 2,
-    "explanation": "O véu separava o Santo dos Santos. Seu rasgo simboliza que, pelo sangue de Jesus, a humanidade não está mais separada e tem livre acesso à presença de Deus.",
-    "reference": "Hebreus 10:19-20"
-  },
-  {
-    "id": 9,
-    "question": "Na explicação da Parábola do Semeador dada por Jesus, o que representa a \"semente que caiu entre os espinhos\"?",
-    "options": [
-      "Aqueles que ouvem a palavra, mas não a compreendem",
-      "Aqueles que abandonam a fé rapidamente por causa de tribulação ou perseguição",
-      "Aqueles em quem os cuidados do mundo e a ilusão das riquezas sufocam a palavra",
-      "Aqueles que ouvem a palavra e produzem frutos a cem por um"
-    ],
-    "answer": 2,
-    "explanation": "Jesus ensina que os espinhos simbolizam as preocupações desta vida e o engano das riquezas, que sufocam a Palavra, tornando a pessoa infrutífera.",
-    "reference": "Marcos 4:18-19"
-  },
-  {
-    "id": 12,
-    "question": "O que significa o conceito teológico de \"Kenosis\" (esvaziamento), descrito por Paulo no famoso hino cristológico da Carta aos Filipenses capítulo 2?",
-    "options": [
-      "A perda definitiva da natureza divina de Cristo ao nascer em Belém",
-      "O ato de Jesus esvaziar-se de sua glória para assumir a forma de servo e natureza humana",
-      "O esvaziamento do Espírito Santo sobre os apóstolos no Pentecostes",
-      "A ordem para que os cristãos doem todos os seus bens materiais aos pobres"
-    ],
-    "answer": 1,
-    "explanation": "Filipenses 2:7 fala sobre como Cristo, sendo igual a Deus, esvaziou-se a si mesmo (Kenosis), assumindo a condição de servo e tornando-se obediente até a morte de cruz.",
-    "reference": "Filipenses 2:5-8"
-  },
-  {
-    "id": 14,
-    "question": "Qual é o tema central e profético do chamado \"Sermão Escatológico\" (ou Sermão do Monte das Oliveiras), registrado detalhadamente em Mateus 24?",
-    "options": [
-      "As Bem-Aventuranças e o ensino moral sobre a Lei",
-      "O fim dos tempos, a destruição do Templo de Jerusalém e os sinais da volta do Filho do Homem",
-      "A instituição da Eucaristia e a traição de Judas",
-      "O embate com os fariseus sobre regras de pureza e sábados"
-    ],
-    "answer": 1,
-    "explanation": "Em Mateus 24, Jesus responde, em particular, às perguntas dos discípulos sobre quando o templo seria destruído e quais seriam os sinais do fim dos tempos.",
-    "reference": "Mateus 24:3"
   },
   {
     "id": 15,
@@ -91,58 +26,6 @@
     "reference": "Gênesis 3:15"
   },
   {
-    "id": 103,
-    "question": "Qual pecado, segundo os evangelhos, não será perdoado?",
-    "options": [
-      "Blasfêmia contra o Espírito Santo",
-      "Apostasia",
-      "Idolatria",
-      "Renegação da fé"
-    ],
-    "answer": 0,
-    "explanation": "Jesus afirma que a blasfêmia contra o Espírito Santo não será perdoada.",
-    "reference": "Mateus 12:31-32"
-  },
-  {
-    "id": 104,
-    "question": "A quem a tradição antiga atribuiu a Carta aos Hebreus, embora o texto não diga quem é o autor?",
-    "options": [
-      "A São Paulo",
-      "A São Pedro",
-      "A São Tiago",
-      "A São Judas"
-    ],
-    "answer": 0,
-    "explanation": "A tradição antiga ligou a carta a São Paulo, mas o texto não traz o nome do autor, e a maioria dos estudiosos de hoje pensa em outro escritor.",
-    "reference": "Carta aos Hebreus"
-  },
-  {
-    "id": 105,
-    "question": "Qual é o significado teológico de \"Parusia\"?",
-    "options": [
-      "A segunda vinda gloriosa de Cristo",
-      "O dom do Espírito Santo",
-      "A transfiguração no monte",
-      "A ressurreição final"
-    ],
-    "answer": 0,
-    "explanation": "Parusia é a vinda gloriosa de Cristo no fim dos tempos.",
-    "reference": "1 Tessalonicenses 4:15-17"
-  },
-  {
-    "id": 108,
-    "question": "Em qual epístola Paulo descreve as obras da carne e o fruto do Espírito?",
-    "options": [
-      "Gálatas",
-      "Efésios",
-      "Romanos",
-      "Colossenses"
-    ],
-    "answer": 0,
-    "explanation": "Em Gálatas 5, Paulo contrasta as obras da carne com o fruto do Espírito.",
-    "reference": "Gálatas 5:19-23"
-  },
-  {
     "id": 109,
     "question": "Qual parte do livro de Isaías é chamada de \"Livro da Consolação\" do exílio?",
     "options": [
@@ -156,19 +39,6 @@
     "reference": "Isaías 40"
   },
   {
-    "id": 113,
-    "question": "Qual grupo religioso judaico negava a ressurreição?",
-    "options": [
-      "Saduceus",
-      "Fariseus",
-      "Zelotes",
-      "Essênios"
-    ],
-    "answer": 0,
-    "explanation": "Os saduceus negavam a ressurreição, os anjos e os espíritos.",
-    "reference": "Atos 23:8"
-  },
-  {
     "id": 116,
     "question": "Qual profeta anunciou que o Messias nasceria de uma virgem?",
     "options": [
@@ -180,19 +50,6 @@
     "answer": 0,
     "explanation": "Isaías 7:14 anuncia a virgem que conceberá o Emanuel.",
     "reference": "Isaías 7:14"
-  },
-  {
-    "id": 197,
-    "question": "Em qual passagem São Paulo ensina que o corpo do cristão é templo do Espírito Santo?",
-    "options": [
-      "1 Coríntios 6:19",
-      "Romanos 12:1",
-      "Efésios 5:18",
-      "Gálatas 5:16"
-    ],
-    "answer": 0,
-    "explanation": "Paulo exorta a fugir da imoralidade porque o corpo do fiel é templo do Espírito Santo.",
-    "reference": "1 Coríntios 6:19"
   },
   {
     "id": 198,
@@ -260,58 +117,6 @@
     "reference": "Números 21,8-9; João 3,14"
   },
   {
-    "id": 343,
-    "question": "Após a multiplicação dos pães, Jesus afirmou ser o 'pão da vida'. Que evento do Êxodo ele aponta como prefiguração de si mesmo?",
-    "options": [
-      "O maná que caiu do céu no deserto, alimento dado por Deus aos pais",
-      "As primícias das colheitas oferecidas pelos sacerdotes no Templo",
-      "O pão dos pães da proposição, renovado a cada sábado no santuário",
-      "Os bolos sem fermento comidos na noite da Páscoa"
-    ],
-    "answer": 0,
-    "explanation": "Jesus contrastou o maná, que os pais comeram e ainda assim morreram, com o pão que desce do céu e dá a vida eterna: 'eu sou o pão da vida' (Jo 6,35).",
-    "reference": "Êxodo 16,4; João 6,31-35"
-  },
-  {
-    "id": 344,
-    "question": "Que afirmação Paulo faz ao escrever que 'Cristo, nossa páscoa, foi imolado' (1 Cor 5,7)?",
-    "options": [
-      "Que o cordeiro pascal sacrificado no Êxodo é figura de Cristo, cujo sangue liberta da morte",
-      "Que a páscoa comemorava apenas a colheita das primícias no Templo",
-      "Que o cordeiro só podia ser oferecido no Dia da Expiação, uma vez por ano",
-      "Que os pães ázimos eram oferta paga pela falta cometida no deserto"
-    ],
-    "answer": 0,
-    "explanation": "A páscoa recordava o cordeiro imolado cujo sangue marcou as casas dos hebreus no Egito; Paulo aplica essa imagem a Cristo, imolado para a nossa libertação.",
-    "reference": "Êxodo 12,5-13; 1 Coríntios 5,7"
-  },
-  {
-    "id": 345,
-    "question": "Em Romanos 5,14, Paulo chama Adão de 'figura daquele que havia de vir'. Que termo grego da teologia exegética corresponde a essa palavra traduzida por 'figura'?",
-    "options": [
-      "'Týpos', indicando Adão como 'tipo' (prefiguração) de Cristo, base da chamada tipologia bíblica",
-      "'Parákletos', referindo-se ao Espírito que animava o primeiro homem",
-      "'Kenosis', o esvaziamento de Adão diante da serpente no paraíso",
-      "'Lex', a lei que condenava o pecado de Adão à morte"
-    ],
-    "answer": 0,
-    "explanation": "O grego 'typos' (figura, modelo) funda o conceito de tipologia: Adão é o tipo antigo cujo oposto, Cristo, traz justiça e vida para todos (Rm 5,15-19).",
-    "reference": "Romanos 5,14"
-  },
-  {
-    "id": 346,
-    "question": "Pedro, diante do sinédrio, cita a 'pedra que foi rejeitada pelos construtores e tornou-se a pedra angular' (Sl 118,22). A quem ele aplica essa imagem?",
-    "options": [
-      "A Jesus Cristo, rejeitado pelas autoridades de Israel, mas feito pedra fundamental da salvação",
-      "A si mesmo, Pedro, primeira pedra sobre a qual Jesus edificou a sua Igreja",
-      "A Estêvão, primeiro mártir, degrau do colégio apostólico",
-      "A Paulo, perseguidor que se tornou apóstolo dos gentios"
-    ],
-    "answer": 0,
-    "explanation": "Condenado por seus juízes, Jesus é a pedra angular: rejeitado pelos construtores do antigo povo, tornou-se fundamento da nova casa de Deus (At 4,10-11).",
-    "reference": "Salmos 118,22; Atos 4,11"
-  },
-  {
     "id": 347,
     "question": "Jacó sonhou com uma escada que unia céu e terra, com anjos de Deus subindo e descendo por ela. Como Jesus retoma esse sonho em João 1,51?",
     "options": [
@@ -323,19 +128,6 @@
     "answer": 0,
     "explanation": "Jesus se apresenta como o lugar novo do encontro entre o céu e a terra: 'vereis os anjos de Deus subindo e descendo sobre o Filho do Homem' (Jo 1,51), eco de Gênesis 28,12.",
     "reference": "Gênesis 28,12; João 1,51"
-  },
-  {
-    "id": 348,
-    "question": "No alto do monte, durante a transfiguração, quem aparece falando com Jesus, e o que a tradição interpreta nesses personagens?",
-    "options": [
-      "Moisés e Elias, símbolos da Lei e dos Profetas que dão testemunho de Cristo",
-      "Abraão e Isaac, representando a aliança e o sacrifício",
-      "Davi e Salomão, figura do reinado messiânico e da sabedoria",
-      "Noé e Jó, modelos de justiça e de paciência"
-    ],
-    "answer": 0,
-    "explanation": "Moisés (mediador da Lei) e Elias (o principal dos Profetas) conversam sobre a 'saída' de Jesus em Jerusalém, mostrando que a Escritura inteira aponta para ele (Lc 9,30-31).",
-    "reference": "Lucas 9,30-31; Mateus 17,3"
   },
   {
     "id": 349,
@@ -351,32 +143,6 @@
     "reference": "Números 24,17"
   },
   {
-    "id": 350,
-    "question": "João cita 'olharão para aquele que traspassaram' ao narrar qual momento da paixão de Jesus?",
-    "options": [
-      "Quando um soldado abriu o lado de Jesus na cruz com a lança",
-      "Quando os guardas prenderam Jesus no Getsêmani",
-      "Quando as mulheres chegaram ao túmulo na manhã da ressurreição",
-      "Quando o sumo sacerdote rasgou as vestes durante o julgamento"
-    ],
-    "answer": 0,
-    "explanation": "O evangelista vê em Zacarias 12,10 a profecia do 'traspassado' e a aplica ao golpe de lança que abriu o lado de Jesus: 'olharão para aquele que traspassaram' (Jo 19,37).",
-    "reference": "Zacarias 12,10; João 19,37"
-  },
-  {
-    "id": 351,
-    "question": "Qual profecia os evangelistas citam quando Jesus, aclamado pelo povo, entra em Jerusalém montado num jumento?",
-    "options": [
-      "De Zacarias 9,9: 'teu rei vem a ti, justo e salvador, humilde, montado num jumento'",
-      "De Isaías 25: 'prepararei um banquete para todos os povos no monte Sião'",
-      "De Miqueias 5,1: 'de ti, Belém, sairá aquele que governará Israel'",
-      "De Malaquias 3,1: 'eis que envio o meu mensageiro diante da tua face'"
-    ],
-    "answer": 0,
-    "explanation": "Jesus entra em Jerusalém montado num jumentinho, cumprindo a profecia do rei humilde de Zacarias 9,9, citada em Mateus 21,4-5 e João 12,15.",
-    "reference": "Zacarias 9,9; Mateus 21,4-5"
-  },
-  {
     "id": 352,
     "question": "Isaías anuncia que 'sairá um renovo do tronco de Jessé' e que 'sobre ele repousará o Espírito do Senhor'. Como o cristianismo entende essa passagem?",
     "options": [
@@ -388,19 +154,6 @@
     "answer": 0,
     "explanation": "No oráculo, o 'renovo' de Jessé designa o herdeiro ideal de Davi; a tradição cristã o aplica a Jesus, plenamente ungido pelo Espírito Santo (Is 11,1-2).",
     "reference": "Isaías 11,1-2"
-  },
-  {
-    "id": 353,
-    "question": "Jesus afirma que João Batista é 'o Elias que havia de vir' (Mt 11,14). Que promessa do Antigo Testamento fundamenta essa identificação?",
-    "options": [
-      "A palavra de Malaquias que envia o profeta Elias 'antes do grande e terrível dia do Senhor'",
-      "A ordem dada a Elias de ungir Hazael como rei da Síria",
-      "O episódio em que Elias multiplica o azeite da viúva de Sarepta",
-      "A subida de Elias ao céu num carro de fogo"
-    ],
-    "answer": 0,
-    "explanation": "Malaquias 3,23-24 promete o envio de Elias antes do dia do Senhor; Jesus declara cumprida em João Batista essa missão de preparar o caminho do Messias.",
-    "reference": "Malaquias 3,23-24; Mateus 11,14"
   },
   {
     "id": 354,
@@ -440,19 +193,6 @@
     "answer": 0,
     "explanation": "Em Daniel 12,2, 'muitos dos que dormem no pó da terra despertarão', uns para a vida eterna e outros para a vergonha; é o texto AT mais claro a fundamentar o dogma da ressurreição.",
     "reference": "Daniel 12,2"
-  },
-  {
-    "id": 357,
-    "question": "Segundo João 10,22, Jesus esteve em Jerusalém na 'Festa da Dedicação'. Que festa judaica do período intertestamentário era essa?",
-    "options": [
-      "A Hanukkah, que celebrava a purificação e rededicação do Templo por Judas Macabeu",
-      "A festa das Semanas, que comemorava a entrega da Lei no Sinai",
-      "A festa dos Tabernáculos, das colheitas e das tendas do deserto",
-      "A festa dos Ázimos, ligada à saída do Egito"
-    ],
-    "answer": 0,
-    "explanation": "Após a profanação por Antíoco IV, os Macabeus purificaram o Templo; a Hanukkah (Festa da Dedicação), celebrada em dezembro, comemora essa rededicação.",
-    "reference": "1 Macabeus 4,36-59; João 10,22"
   },
   {
     "id": 358,
@@ -507,19 +247,6 @@
     "reference": "Jeremias 31:31-34; Hebreus 8:8-13"
   },
   {
-    "id": 362,
-    "question": "Segundo a Carta aos Hebreus, o que a arca da aliança continha?",
-    "options": [
-      "Somente as duas tábuas da Lei",
-      "Uma urna de ouro com o maná, a vara de Aarão e as tábuas da Lei",
-      "O cajado de Moisés e o manto de Aarão",
-      "A serpente de bronze e o maná"
-    ],
-    "answer": 1,
-    "explanation": "Hebreus 9:4 descreve a arca contendo a urna de ouro com o maná, a vara de Aarão que floresceu e as tábuas da aliança, realçando a superioridade do culto novo.",
-    "reference": "Hebreus 9:4; Êxodo 16:33-34; Números 17:10"
-  },
-  {
     "id": 363,
     "question": "Qual Salmo começa com o clamor 'Deus meu, Deus meu, por que me abandonaste?', proferido por Jesus na cruz, e descreve a repartição das vestes do sofredor?",
     "options": [
@@ -559,32 +286,6 @@
     "reference": "Salmo 2:7; Atos 13:33"
   },
   {
-    "id": 366,
-    "question": "Como São Paulo designa Cristo em 1 Coríntios 15, ao contrapô-lo a Adão, 'alma vivente', chamando-o de 'espírito vivificante'?",
-    "options": [
-      "Segundo Moisés",
-      "Primogênito de toda a criação",
-      "Último Adão",
-      "Cordeiro imolado"
-    ],
-    "answer": 2,
-    "explanation": "Paulo chama Cristo de 'último Adão', fonte de vida nova: assim como Adão trouxe a morte, Cristo ressuscitado comunica a ressurreição.",
-    "reference": "1 Coríntios 15:45-49"
-  },
-  {
-    "id": 367,
-    "question": "Na leitura tipológica, Mateus apresenta Jesus como o novo Moisés. Qual acontecimento de sua vida ecoa a entrega da Lei no monte Sinai?",
-    "options": [
-      "O batismo no Jordão",
-      "O Sermão da Montanha",
-      "A transfiguração",
-      "A entrada em Jerusalém"
-    ],
-    "answer": 1,
-    "explanation": "Assim como Moisés subiu ao monte para receber a Lei (Êxodo 19-20), Jesus sobe a montanha e proclama as bem-aventuranças (Mateus 5-7), interpretando a Lei com autoridade divina.",
-    "reference": "Mateus 5:1-2; Êxodo 19-20"
-  },
-  {
     "id": 368,
     "question": "Qual profeta anuncia que Deus mesmo será o pastor de Israel e suscitará 'um só pastor', o Messias, novo Davi?",
     "options": [
@@ -609,19 +310,6 @@
     "answer": 3,
     "explanation": "José, vendido pelos próprios irmãos por vinte moedas de prata (Gênesis 37:28), prefigura Jesus, traído e vendido, que depois salva os que o rejeitaram.",
     "reference": "Gênesis 37:28; 45:5"
-  },
-  {
-    "id": 370,
-    "question": "Qual 'sinal' Jesus prometeu à geração que exigia um milagre, segundo o Evangelho de Mateus?",
-    "options": [
-      "O sinal de Elias no monte Carmelo",
-      "O sinal da estrela de Belém",
-      "O sinal de Jonas, que permaneceu três dias no ventre do peixe",
-      "O sinal da sarça ardente"
-    ],
-    "answer": 2,
-    "explanation": "Jesus aponta o sinal de Jonas: assim como Jonas ficou três dias no peixe, o Filho do Homem ficaria três dias no coração da terra (Mateus 12:40).",
-    "reference": "Mateus 12:39-40; Jonas 2:1"
   },
   {
     "id": 372,
@@ -741,84 +429,6 @@
     "reference": "Abdias 1:1-4"
   },
   {
-    "id": 385,
-    "question": "A Carta de Judas, um dos poucos textos canônicos a fazê-lo, cita explicitamente qual obra extrabíblica?",
-    "options": [
-      "O Livro de Jubileus",
-      "O Salmo 151",
-      "O Livro de Enoc",
-      "As Odes de Salomão"
-    ],
-    "answer": 2,
-    "explanation": "Judas 1:14-15 cita textualmente a profecia de Enoc, mostrando o uso de literatura apocalíptica judaica no Novo Testamento.",
-    "reference": "Judas 1:14-15"
-  },
-  {
-    "id": 386,
-    "question": "Qual carta católica aplica aos cristãos os títulos de 'raça eleita, sacerdócio real, nação santa e povo adquirido'?",
-    "options": [
-      "2 Pedro",
-      "Tiago",
-      "Judas",
-      "1 Pedro"
-    ],
-    "answer": 3,
-    "explanation": "1 Pedro 2:9 transfere ao novo povo de Deus os títulos que o Êxodo reservava a Israel (Êxodo 19:5-6), fundando o sacerdócio comum dos fiéis.",
-    "reference": "1 Pedro 2:9; Êxodo 19:5-6"
-  },
-  {
-    "id": 387,
-    "question": "Qual carta católica contém a célebre afirmação 'Deus é amor' e 'quem não ama não conheceu a Deus'?",
-    "options": [
-      "2 João",
-      "1 Pedro",
-      "1 João",
-      "Tiago"
-    ],
-    "answer": 2,
-    "explanation": "1 João 4:8,16 proclama que Deus é amor, síntese da teologia joanina e núcleo da vida cristã.",
-    "reference": "1 João 4:8,16"
-  },
-  {
-    "id": 388,
-    "question": "As cartas do Apocalipse são endereçadas a sete igrejas localizadas em qual região do mundo antigo?",
-    "options": [
-      "Na Galileia",
-      "Na Ásia Menor",
-      "Na Macedônia",
-      "No Egito"
-    ],
-    "answer": 1,
-    "explanation": "João escreve às sete igrejas da Ásia Menor (Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadélfia e Laodiceia), listadas em Apocalipse 1:11.",
-    "reference": "Apocalipse 1:11"
-  },
-  {
-    "id": 389,
-    "question": "Em Apocalipse 12, a 'mulher vestida de sol, com a lua debaixo dos pés e uma coroa de doze estrelas', perseguida pelo dragão, é interpretada pela tradição católica como figura de:",
-    "options": [
-      "A sinagoga judaica",
-      "A Roma pagã",
-      "Maria e a Igreja",
-      "A Nova Jerusalém"
-    ],
-    "answer": 2,
-    "explanation": "A tradição vê na mulher do Apocalipse 12 a figura simultânea de Maria, mãe do Messias, e da Igreja, mãe dos fiéis perseguidos pelo maligno.",
-    "reference": "Apocalipse 12:1-5"
-  },
-  {
-    "id": 390,
-    "question": "Em Apocalipse 5, quem é proclamado digno de abrir o livro selado com sete selos e é adorado como 'o Leão da tribo de Judá'?",
-    "options": [
-      "João Batista",
-      "O arcanjo Miguel",
-      "O próprio ancião João",
-      "O Cordeiro imolado (Cristo)"
-    ],
-    "answer": 3,
-    "explanation": "O 'Leão de Judá' é o Cordeiro imolado e vitorioso (Apocalipse 5:5-6), único digno de revelar o plano da história.",
-    "reference": "Apocalipse 5:5-6"
-  },
-  {
     "id": 391,
     "question": "No livro de Jó, o patriarca proclama: 'Eu sei que o meu Redentor está vivo'. A qual instituição do Antigo Testamento remete o título hebraico 'go'el' aí usado?",
     "options": [
@@ -923,58 +533,6 @@
     "reference": "2 Crônicas 3:1"
   },
   {
-    "id": 399,
-    "question": "Além de Maria, quais mulheres de Israel são nomeadas na genealogia de Jesus apresentada por Mateus?",
-    "options": [
-      "Tamar, Raab e Rute, além da mulher de Urias",
-      "Sara, Rebeca e Raquel",
-      "Judite, Ester e Noemi",
-      "Lia, Bila e Zilpa"
-    ],
-    "answer": 0,
-    "explanation": "Mateus 1:3-6 cita Tamar, Raab, Rute e a 'mulher de Urias' (Bate-Seba), mulheres de histórias surpreendentes na linhagem do Messias, culminando em Maria, a Virgem Mãe (Mt 1:16).",
-    "reference": "Mateus 1:3-16"
-  },
-  {
-    "id": 400,
-    "question": "Enquanto Mateus remonta a linhagem de Jesus a Abraão, até qual figura chega a genealogia traçada no Evangelho de Lucas?",
-    "options": [
-      "A Adão, chamado 'filho de Deus'",
-      "A Noé",
-      "Ao rei Davi",
-      "A Sem, primogênito de Noé"
-    ],
-    "answer": 0,
-    "explanation": "Lucas 3:23-38 conduz a genealogia 'até Adão, filho de Deus' (Lc 3:38), sublinhando Jesus como Salvador de toda a humanidade, e não somente descendente de Abraão e Davi.",
-    "reference": "Lucas 3:38"
-  },
-  {
-    "id": 401,
-    "question": "O episódio dos 'magos do Oriente' que foram adorar o menino Jesus com ouro, incenso e mirra é narrado em qual evangelho?",
-    "options": [
-      "Somente em Mateus",
-      "Somente em Lucas",
-      "Em Mateus e Lucas",
-      "Nos três evangelhos sinóticos"
-    ],
-    "answer": 0,
-    "explanation": "Os magos aparecem apenas em Mateus 2:1-12, material próprio desse evangelho; Lucas, ao contrário, narra a adoração dos pastores de Belém (Lc 2:8-20).",
-    "reference": "Mateus 2:1-12"
-  },
-  {
-    "id": 402,
-    "question": "No 'último dia, o mais solene' de qual festa judaica Jesus exclamou: 'Se alguém tem sede, venha a mim e beba'?",
-    "options": [
-      "Festa dos Tabernáculos",
-      "Páscoa (Pessach)",
-      "Pentecostes (Shavu'ot)",
-      "Festa da Dedicatória (Hanukkah)"
-    ],
-    "answer": 0,
-    "explanation": "João 7:37 situa o clamor no último dia da Festa dos Tabernáculos (Jo 7:2), marcada pelas libações de água; Jesus se apresenta então como fonte da água viva que dá o Espírito.",
-    "reference": "João 7:37"
-  },
-  {
     "id": 403,
     "question": "Na liturgia do Dia da Expiação (Yom Kippur), o que se fazia com o segundo bode, o chamado 'bode emissário', segundo Levítico?",
     "options": [
@@ -999,31 +557,5 @@
     "answer": 0,
     "explanation": "Rute 4:13-17 narra o nascimento de Obed, pai de Jessé e avô do rei Davi, integrando a moabita Rute à linhagem messiânica que culmina em Jesus.",
     "reference": "Rute 4:13-17"
-  },
-  {
-    "id": 405,
-    "question": "Os que são reconciliados com Deus por meio de Cristo recebem, segundo São Paulo em 2 Coríntios 5:18-19, qual missão específica?",
-    "options": [
-      "O ministério da reconciliação",
-      "O sacerdócio levítico do Templo",
-      "O ofício profético de Elias",
-      "O serviço diaconal do altar"
-    ],
-    "answer": 0,
-    "explanation": "Paulo ensina que 'Deus estava em Cristo reconciliando consigo o mundo' e confiou aos cristãos 'o ministério da reconciliação', tornando-os embaixadores do perdão divino (2 Cor 5:19-20).",
-    "reference": "2 Coríntios 5:18-20"
-  },
-  {
-    "id": 406,
-    "question": "Na sinagoga de Nazaré, ao iniciar sua missão, qual texto do profeta Isaías Jesus leu diante da assembleia?",
-    "options": [
-      "O Espírito do Senhor está sobre mim, pois me ungiu para anunciar a boa nova aos pobres",
-      "Eis que uma virgem conceberá e dará à luz um filho",
-      "Preparai no deserto o caminho do Senhor, endireitai na estepe uma estrada para nosso Deus",
-      "O povo que andava nas trevas viu uma grande luz"
-    ],
-    "answer": 0,
-    "explanation": "Lucas 4:16-19 narra Jesus lendo Isaías 61:1-2 e então declarando que a profecia se cumpria naquele momento (Lc 4:21), apresentando o programa de sua missão aos pobres, cativos e cegos.",
-    "reference": "Lucas 4:16-21"
   }
 ]

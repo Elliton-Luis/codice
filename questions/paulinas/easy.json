@@ -1,0 +1,197 @@
+[
+  {
+    "id": 729,
+    "question": "Que nome judeu tinha São Paulo?",
+    "options": [
+      "Simão",
+      "Saulo",
+      "Silas",
+      "Samuel"
+    ],
+    "answer": 1,
+    "explanation": "Os Atos dos Apóstolos usam os dois nomes. Paulo era o nome romano, útil nas viagens entre os povos.",
+    "reference": "Atos 13,9"
+  },
+  {
+    "id": 730,
+    "question": "Em que cidade São Paulo nasceu?",
+    "options": [
+      "Tarso",
+      "Roma",
+      "Corinto",
+      "Belém"
+    ],
+    "answer": 0,
+    "explanation": "Tarso ficava na Cilícia, na atual Turquia. Ele estudou depois em Jerusalém, com o mestre Gamaliel.",
+    "reference": "Atos 22,3"
+  },
+  {
+    "id": 731,
+    "question": "Com que trabalho manual São Paulo se sustentava?",
+    "options": [
+      "Pescava no lago",
+      "Cobrava impostos",
+      "Cuidava de ovelhas",
+      "Fabricava tendas"
+    ],
+    "answer": 3,
+    "explanation": "Em Corinto, ele trabalhou com Áquila e Priscila, que tinham o mesmo ofício. Assim não era peso para ninguém.",
+    "reference": "Atos 18,3; 1 Tessalonicenses 2,9"
+  },
+  {
+    "id": 732,
+    "question": "Segundo São Paulo, a fé, a esperança e a caridade permanecem. Qual é a maior?",
+    "options": [
+      "A esperança",
+      "A fé",
+      "A caridade",
+      "As três são iguais"
+    ],
+    "answer": 2,
+    "explanation": "No fim do hino ao amor, Paulo ensina que sem a caridade nada vale.",
+    "reference": "1 Coríntios 13,13"
+  },
+  {
+    "id": 733,
+    "question": "Com que imagem São Paulo explica a união dos cristãos entre si?",
+    "options": [
+      "Um navio com muitos remos",
+      "Um corpo com muitos membros",
+      "Um rebanho com muitos cães",
+      "Uma torre com muitas janelas"
+    ],
+    "answer": 1,
+    "explanation": "Cada membro tem a sua função, e todos precisam uns dos outros. A cabeça desse corpo é Cristo.",
+    "reference": "1 Coríntios 12,12-27; Colossenses 1,18"
+  },
+  {
+    "id": 734,
+    "question": "A quem São Paulo pediu que recebesse o escravo Onésimo como um irmão?",
+    "options": [
+      "A Filêmon",
+      "A Timóteo",
+      "A Barnabé",
+      "A Apolo"
+    ],
+    "answer": 0,
+    "explanation": "Na carta mais curta de Paulo, ele pede que Onésimo seja recebido \"não mais como escravo, mas como irmão amado\".",
+    "reference": "Filêmon 1,16"
+  },
+  {
+    "id": 735,
+    "question": "\"Combati o bom combate, terminei a corrida, guardei a fé.\" A quem São Paulo escreveu isso?",
+    "options": [
+      "A Tito",
+      "A Pedro",
+      "A Lucas",
+      "A Timóteo"
+    ],
+    "answer": 3,
+    "explanation": "É quase uma despedida: Paulo sente que a morte está perto e anima o seu discípulo.",
+    "reference": "2 Timóteo 4,7"
+  },
+  {
+    "id": 736,
+    "question": "Onde São Paulo estava quando escreveu aos filipenses sobre a alegria?",
+    "options": [
+      "No deserto",
+      "No Templo",
+      "Na prisão",
+      "Num navio"
+    ],
+    "answer": 2,
+    "explanation": "Mesmo preso, ele escreve: \"Alegrai-vos sempre no Senhor\".",
+    "reference": "Filipenses 1,13; 4,4"
+  },
+  {
+    "id": 737,
+    "question": "Quais destas palavras abrem a lista do fruto do Espírito, na Carta aos Gálatas?",
+    "options": [
+      "Ouro, incenso e mirra",
+      "Amor, alegria e paz",
+      "Fé, coragem e força",
+      "Jejum, esmola e silêncio"
+    ],
+    "answer": 1,
+    "explanation": "Paulo opõe o fruto do Espírito às obras da carne, como a inveja e a discórdia.",
+    "reference": "Gálatas 5,22"
+  },
+  {
+    "id": 738,
+    "question": "O que São Paulo conta aos coríntios sobre a noite em que Jesus foi entregue?",
+    "options": [
+      "Que ele tomou o pão e disse: \"Isto é o meu corpo\"",
+      "Que ele lavou os pés de todos os sacerdotes",
+      "Que ele fugiu para o deserto com os doze",
+      "Que ele escreveu uma carta para cada discípulo"
+    ],
+    "answer": 0,
+    "explanation": "Paulo transmite o que recebeu. O texto é um dos relatos mais antigos da Última Ceia.",
+    "reference": "1 Coríntios 11,23-26"
+  },
+  {
+    "id": 739,
+    "question": "Segundo São Paulo, o que acontece com a nossa fé se Cristo não ressuscitou?",
+    "options": [
+      "Ela fica mais forte",
+      "Ela não muda em nada",
+      "Ela vale só para os judeus",
+      "Ela é vazia, sem sentido"
+    ],
+    "answer": 3,
+    "explanation": "A Ressurreição é o centro da pregação de Paulo: sem ela, ainda estaríamos nos nossos pecados.",
+    "reference": "1 Coríntios 15,14-17"
+  },
+  {
+    "id": 740,
+    "question": "Complete a frase de São Paulo: \"Já não sou eu que vivo, é ___ que vive em mim.\"",
+    "options": [
+      "Moisés",
+      "o mundo",
+      "Cristo",
+      "o medo"
+    ],
+    "answer": 2,
+    "explanation": "Paulo resume assim a vida cristã: viver unido a Cristo, que nos amou e se entregou por nós.",
+    "reference": "Gálatas 2,20"
+  },
+  {
+    "id": 741,
+    "question": "O que São Paulo quer dizer com \"não há judeu nem grego, escravo nem livre\"?",
+    "options": [
+      "Que os povos devem falar a mesma língua",
+      "Que todos os batizados são um só em Cristo",
+      "Que só os romanos podem entrar na Igreja",
+      "Que as nações vão deixar de existir"
+    ],
+    "answer": 1,
+    "explanation": "O Batismo une pessoas de todos os povos e condições, com a mesma dignidade.",
+    "reference": "Gálatas 3,27-28"
+  },
+  {
+    "id": 742,
+    "question": "Com que frequência São Paulo pede que os tessalonicenses rezem?",
+    "options": [
+      "Sem cessar",
+      "Só aos sábados",
+      "Três vezes por ano",
+      "Só antes das viagens"
+    ],
+    "answer": 0,
+    "explanation": "Ele une três conselhos: alegrai-vos sempre, orai sem cessar e dai graças em tudo.",
+    "reference": "1 Tessalonicenses 5,16-18"
+  },
+  {
+    "id": 743,
+    "question": "Na \"armadura de Deus\", descrita aos efésios, o que é o escudo do cristão?",
+    "options": [
+      "A riqueza",
+      "A espada",
+      "A fama",
+      "A fé"
+    ],
+    "answer": 3,
+    "explanation": "Paulo usa as armas do soldado romano como imagem. A espada, por exemplo, é a Palavra de Deus.",
+    "reference": "Efésios 6,16-17"
+  }
+]

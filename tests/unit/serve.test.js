@@ -37,7 +37,7 @@ describe('cuidados: Content-Type por extensão', () => {
         ['/styles/base.css', /^text\/css/],
         ['/fonts/alegreya-sans-400.woff2', /^font\/woff2/],
         ['/img/arch.svg', /^image\/svg\+xml/],
-        ['/questions/biblia/easy.json', /^application\/json/],
+        ['/questions/antigo/easy.json', /^application\/json/],
         ['/img/screenshots/tema.png', /^image\/png/],
         ['/img/cruz.jpg', /^image\/jpeg/],
         ['/tests/fixtures/sample.webmanifest', /^application\/manifest\+json/],

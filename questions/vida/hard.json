@@ -1,0 +1,132 @@
+[
+  {
+    "id": 97,
+    "question": "Qual dogma afirma que Maria foi preservada do pecado original desde a sua concepção?",
+    "options": [
+      "Imaculada Conceição",
+      "Assunção",
+      "Maternidade Divina",
+      "Virgindade Perpétua"
+    ],
+    "answer": 0,
+    "explanation": "A Imaculada Conceição foi definida em 1854 pelo Papa Pio IX.",
+    "reference": "Ineffabilis Deus"
+  },
+  {
+    "id": 98,
+    "question": "Qual dogma define que Maria foi elevada ao céu em corpo e alma?",
+    "options": [
+      "Assunção de Maria",
+      "Imaculada Conceição",
+      "Medianeira de todas as graças",
+      "Corredentora"
+    ],
+    "answer": 0,
+    "explanation": "O dogma da Assunção foi proclamado em 1950 por Pio XII.",
+    "reference": "Munificentissimus Deus"
+  },
+  {
+    "id": 110,
+    "question": "Qual expressão do Credo designa a descida de Cristo aos infernos?",
+    "options": [
+      "Descensus ad inferos",
+      "Ascensão aos céus",
+      "Ressurreição da carne",
+      "Comunhão dos santos"
+    ],
+    "answer": 0,
+    "explanation": "O Credo professa que Cristo desceu aos infernos para libertar os justos.",
+    "reference": "Credo Apostólico"
+  },
+  {
+    "id": 124,
+    "question": "Qual expressão latina indica que o Espírito Santo procede do Pai e do Filho?",
+    "options": [
+      "Filioque",
+      "Solo Scriptura",
+      "Ex opere operato",
+      "Sensus fidelium"
+    ],
+    "answer": 0,
+    "explanation": "O Filioque declara que o Espírito Santo procede também do Filho.",
+    "reference": "Símbolo Atanasiano"
+  },
+  {
+    "id": 291,
+    "question": "Qual é o papel do Papa em relação ao Magistério da Igreja?",
+    "options": [
+      "Guardar e ensinar a doutrina com autoridade",
+      "Apenas administrar os bens da Igreja",
+      "Somente celebrar a Missa",
+      "Representar a Igreja nos países"
+    ],
+    "answer": 0,
+    "explanation": "O Papa, com os bispos, exerce o Magistério, ensinando e guardando a fé.",
+    "reference": "Lumen Gentium 25"
+  },
+  {
+    "id": 292,
+    "question": "Quem possui o carisma da infalibilidade, segundo a doutrina católica?",
+    "options": [
+      "O Papa e o colégio dos bispos em comunhão com ele",
+      "Apenas os cardeais",
+      "Todos os fiéis",
+      "Os teólogos"
+    ],
+    "answer": 0,
+    "explanation": "A infalibilidade pertence ao Papa e ao colégio episcopal quando ensinam ex cathedra.",
+    "reference": "Lumen Gentium 25"
+  },
+  {
+    "id": 294,
+    "question": "O que era o catecumenato na Igreja antiga?",
+    "options": [
+      "O período de preparação dos adultos para o Batismo",
+      "O ensino das crianças na escola",
+      "A reunião dos bispos",
+      "O canto das igrejas"
+    ],
+    "answer": 0,
+    "explanation": "Os catecúmenos eram preparados por um caminho de formação antes do Batismo.",
+    "reference": "Catecismo 1247"
+  },
+  {
+    "id": 295,
+    "question": "Qual é a diferença entre o sacerdócio comum e o sacerdócio ministerial?",
+    "options": [
+      "O ministerial vem do sacramento da Ordem; o comum, do Batismo",
+      "O comum é superior ao ministerial",
+      "Não há diferença entre eles",
+      "O ministerial vem da família"
+    ],
+    "answer": 0,
+    "explanation": "Pelo Batismo há o sacerdócio comum; pela Ordem, o ministerial.",
+    "reference": "Lumen Gentium 10"
+  },
+  {
+    "id": 296,
+    "question": "O que significa o termo comunhão dos santos?",
+    "options": [
+      "A união espiritual de todos os membros da Igreja, vivos e falecidos",
+      "Uma festa religiosa",
+      "A reunião apenas dos santos do céu",
+      "Um sacramento da Igreja"
+    ],
+    "answer": 0,
+    "explanation": "A comunhão dos santos une a Igreja militante, purgante e triunfante.",
+    "reference": "Catecismo 946-948"
+  },
+  {
+    "id": 300,
+    "question": "O que significa consagrar algo na liturgia da Igreja?",
+    "options": [
+      "Separar e dedicar algo a Deus de modo sagrado",
+      "Rezar em voz alta",
+      "Abençoar a água",
+      "Consagrar o altar com óleo"
+    ],
+    "answer": 0,
+    "explanation": "Consagrar é dedicar a Deus, tornando algo sagrado para o culto.",
+    "reference": "Catecismo 1184"
+  }
+]

@@ -1,44 +1,5 @@
 [
   {
-    "id": 102,
-    "question": "Qual é a primeira Estação da Via-Sacra?",
-    "options": [
-      "Jesus é condenado à morte",
-      "Jesus recebe a cruz",
-      "Jesus cai pela primeira vez",
-      "Simão de Cirene ajuda Jesus"
-    ],
-    "answer": 0,
-    "explanation": "Na primeira estação, Pilatos condena Jesus à morte.",
-    "reference": "Via-Sacra"
-  },
-  {
-    "id": 120,
-    "question": "Qual mulher é saudada por Paulo como diaconisa da igreja de Cencréia?",
-    "options": [
-      "Febe",
-      "Priscila",
-      "Lídia",
-      "Júnia"
-    ],
-    "answer": 0,
-    "explanation": "Paulo saúda Febe, diaconisa da igreja de Cencréia, em Romanos.",
-    "reference": "Romanos 16:1-2"
-  },
-  {
-    "id": 126,
-    "question": "Qual palavra grega significa \"assembleia\" e deu origem ao nome Igreja?",
-    "options": [
-      "Ekklesia",
-      "Synagoga",
-      "Koinonia",
-      "Baptisma"
-    ],
-    "answer": 0,
-    "explanation": "Ekklesia, do grego, significa assembleia, origem do nome Igreja.",
-    "reference": "Grego do Novo Testamento"
-  },
-  {
     "id": 182,
     "question": "Qual é o sacramento que confere o sacerdócio ministerial?",
     "options": [
@@ -102,19 +63,6 @@
     "answer": 0,
     "explanation": "A celebração eucarística é confiada ao ministro ordenado, bispo ou presbítero.",
     "reference": "Catecismo 1411"
-  },
-  {
-    "id": 187,
-    "question": "Qual dia os cristãos celebram a Ressurreição de Cristo?",
-    "options": [
-      "Domingo",
-      "Sábado",
-      "Sexta-feira",
-      "Segunda-feira"
-    ],
-    "answer": 0,
-    "explanation": "O Domingo é o dia do Senhor, memorial da Ressurreição.",
-    "reference": "Dies Domini"
   },
   {
     "id": 188,
@@ -193,45 +141,6 @@
     "answer": 0,
     "explanation": "A Crisma aumenta e confirma a graça batismal com o selo do Espírito.",
     "reference": "Catecismo 1303"
-  },
-  {
-    "id": 286,
-    "question": "O que o Papa abre no início de um Ano Jubilar?",
-    "options": [
-      "A Porta Santa",
-      "A porta do Palácio",
-      "A cripta de São Pedro",
-      "O cofre do tesouro"
-    ],
-    "answer": 0,
-    "explanation": "No Ano Jubilar o Papa abre a Porta Santa, símbolo do perdão de Deus.",
-    "reference": "Bula de indição do jubileu"
-  },
-  {
-    "id": 287,
-    "question": "O que governa um bispo na Igreja Católica?",
-    "options": [
-      "Uma diocese",
-      "Uma paróquia",
-      "Uma ordem religiosa",
-      "Um seminário"
-    ],
-    "answer": 0,
-    "explanation": "O bispo é o pastor de uma diocese.",
-    "reference": "Catecismo 886"
-  },
-  {
-    "id": 288,
-    "question": "O que significa a palavra liturgia?",
-    "options": [
-      "Serviço público e culto de adoração a Deus",
-      "Estudo da Bíblia",
-      "Reunião dos fiéis em casa",
-      "Um canto gregoriano"
-    ],
-    "answer": 0,
-    "explanation": "Liturgia vem do grego leitourgia, o serviço público do povo de Deus.",
-    "reference": "Sacrosanctum Concilium 7"
   },
   {
     "id": 289,

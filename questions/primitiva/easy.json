@@ -1,0 +1,197 @@
+[
+  {
+    "id": 684,
+    "question": "Que desenho simples os primeiros cristãos usavam como sinal da fé em Jesus?",
+    "options": [
+      "Um leão",
+      "Uma estrela",
+      "Um peixe",
+      "Uma espada"
+    ],
+    "answer": 2,
+    "explanation": "Em grego, \"peixe\" é ICHTHYS. As letras formam a frase \"Jesus Cristo, Filho de Deus, Salvador\".",
+    "reference": "Tradição cristã; Tertuliano, Sobre o Batismo, 1"
+  },
+  {
+    "id": 685,
+    "question": "Para que serviam, antes de tudo, as catacumbas de Roma?",
+    "options": [
+      "Para guardar trigo e azeite",
+      "Para sepultar os mortos",
+      "Para treinar os soldados",
+      "Para prender os escravos"
+    ],
+    "answer": 1,
+    "explanation": "Eram cemitérios subterrâneos. Os cristãos rezavam ali junto dos túmulos dos mártires e pintavam cenas da Bíblia.",
+    "reference": "História das catacumbas romanas"
+  },
+  {
+    "id": 686,
+    "question": "Que imperador acusou os cristãos do grande incêndio de Roma, no ano 64?",
+    "options": [
+      "Nero",
+      "Augusto",
+      "Constantino",
+      "Trajano"
+    ],
+    "answer": 0,
+    "explanation": "O historiador romano Tácito conta que Nero culpou os cristãos para afastar de si as suspeitas.",
+    "reference": "Tácito, Anais, XV, 44"
+  },
+  {
+    "id": 687,
+    "question": "Que imperador deu liberdade aos cristãos em 313, junto com Licínio?",
+    "options": [
+      "Diocleciano",
+      "Nero",
+      "Juliano",
+      "Constantino"
+    ],
+    "answer": 3,
+    "explanation": "O acordo ficou conhecido como Édito de Milão. Os cristãos puderam rezar em público e recuperar os seus bens.",
+    "reference": "Édito de Milão (313)"
+  },
+  {
+    "id": 688,
+    "question": "Segundo os Atos, a que os primeiros cristãos eram fiéis?",
+    "options": [
+      "Aos sacrifícios de animais, aos jejuns, às vigílias e às viagens",
+      "Ao estudo da filosofia, às leis de Roma, aos jogos e às festas",
+      "Ao ensino dos apóstolos, à comunhão, à fração do pão e às orações",
+      "Ao silêncio, à vida no deserto, ao trabalho e à pobreza"
+    ],
+    "answer": 2,
+    "explanation": "Lucas resume assim a vida da comunidade de Jerusalém. A Igreja vive desses mesmos pilares até hoje.",
+    "reference": "Atos 2,42"
+  },
+  {
+    "id": 689,
+    "question": "O que era a \"fração do pão\" para os primeiros cristãos?",
+    "options": [
+      "A distribuição de comida aos soldados",
+      "A celebração da Eucaristia",
+      "O jejum da sexta-feira",
+      "A bênção das colheitas"
+    ],
+    "answer": 1,
+    "explanation": "O nome lembra o gesto de Jesus na Última Ceia. Os discípulos de Emaús o reconheceram ao partir do pão.",
+    "reference": "Atos 2,42; Catecismo da Igreja Católica, 1329"
+  },
+  {
+    "id": 690,
+    "question": "Por que os cristãos passaram a se reunir no domingo?",
+    "options": [
+      "Porque Jesus ressuscitou no primeiro dia da semana",
+      "Porque Roma proibia reuniões nos outros dias",
+      "Porque os apóstolos nasceram em um domingo",
+      "Porque era o dia de feira em Jerusalém"
+    ],
+    "answer": 0,
+    "explanation": "O domingo é o Dia do Senhor, a Páscoa de cada semana.",
+    "reference": "Catecismo da Igreja Católica, 2174-2177; Apocalipse 1,10"
+  },
+  {
+    "id": 691,
+    "question": "Onde os cristãos celebravam a fé antes de terem igrejas próprias?",
+    "options": [
+      "Nos templos romanos",
+      "Nos teatros da cidade",
+      "Nos quartéis do exército",
+      "Nas casas dos fiéis"
+    ],
+    "answer": 3,
+    "explanation": "São Paulo saúda várias vezes \"a Igreja que se reúne na casa\" de um casal ou de um fiel.",
+    "reference": "Romanos 16,5; Colossenses 4,15"
+  },
+  {
+    "id": 692,
+    "question": "O que quer dizer \"mártir\", no uso da Igreja?",
+    "options": [
+      "Quem morre em combate para defender o império",
+      "Quem vive sozinho no deserto para rezar",
+      "Quem dá a vida por testemunhar a fé em Cristo",
+      "Quem deixa uma grande herança para os pobres"
+    ],
+    "answer": 2,
+    "explanation": "O mártir não busca a morte: ele prefere perder a vida a negar Cristo.",
+    "reference": "Catecismo da Igreja Católica, 2473"
+  },
+  {
+    "id": 693,
+    "question": "Segundo a tradição, como São Pedro morreu em Roma?",
+    "options": [
+      "Decapitado fora dos muros",
+      "Crucificado de cabeça para baixo",
+      "Apedrejado diante do Sinédrio",
+      "Queimado em uma fogueira"
+    ],
+    "answer": 1,
+    "explanation": "A tradição conta que ele não se achou digno de morrer na mesma posição do Senhor.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, III, 1"
+  },
+  {
+    "id": 694,
+    "question": "Segundo a tradição, por que São Paulo foi decapitado, e não crucificado?",
+    "options": [
+      "Porque era cidadão romano",
+      "Porque era sacerdote judeu",
+      "Porque era soldado do império",
+      "Porque era parente do imperador"
+    ],
+    "answer": 0,
+    "explanation": "A lei romana poupava os seus cidadãos da cruz. Paulo cita a sua cidadania nos Atos.",
+    "reference": "Atos 22,25-28; Eusébio, História Eclesiástica, II, 25"
+  },
+  {
+    "id": 695,
+    "question": "O que os primeiros cristãos de Jerusalém faziam com os seus bens?",
+    "options": [
+      "Entregavam tudo ao governador romano",
+      "Escondiam nas catacumbas até a volta de Jesus",
+      "Vendiam para comprar armas de defesa",
+      "Punham em comum e ajudavam quem precisava"
+    ],
+    "answer": 3,
+    "explanation": "Lucas diz que \"não havia necessitados entre eles\". O amor aos pobres marcou a Igreja desde o começo.",
+    "reference": "Atos 2,44-45; Atos 4,32-35"
+  },
+  {
+    "id": 696,
+    "question": "Quem eram os catecúmenos?",
+    "options": [
+      "Cristãos que cavavam os túmulos nas catacumbas",
+      "Bispos que visitavam as comunidades distantes",
+      "Pessoas que se preparavam para receber o Batismo",
+      "Soldados que vigiavam os cristãos presos"
+    ],
+    "answer": 2,
+    "explanation": "A preparação podia durar anos. O Batismo acontecia, de preferência, na noite da Páscoa.",
+    "reference": "Catecismo da Igreja Católica, 1230 e 1247-1249"
+  },
+  {
+    "id": 697,
+    "question": "Por que os cristãos se recusavam a queimar incenso ao imperador?",
+    "options": [
+      "Porque o incenso custava caro",
+      "Porque só adoravam a Deus",
+      "Porque odiavam todos os romanos",
+      "Porque a fumaça lhes fazia mal"
+    ],
+    "answer": 1,
+    "explanation": "Eles rezavam pelo imperador e pagavam impostos, mas não podiam tratá-lo como um deus.",
+    "reference": "Tertuliano, Apologético, 30-33"
+  },
+  {
+    "id": 698,
+    "question": "Como a tradição chama os grandes mestres dos primeiros séculos, como Santo Agostinho e São Basílio?",
+    "options": [
+      "Padres da Igreja",
+      "Juízes de Israel",
+      "Profetas menores",
+      "Cavaleiros do Templo"
+    ],
+    "answer": 0,
+    "explanation": "Os Padres da Igreja uniram santidade, doutrina segura e antiguidade. Eles explicaram a fé que receberam dos apóstolos.",
+    "reference": "Catecismo da Igreja Católica, 688"
+  }
+]

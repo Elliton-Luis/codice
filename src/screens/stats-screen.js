@@ -6,7 +6,7 @@ import { showScreen } from './screen-switch.js';
 import { exportStats } from './stats-export.js';
 
 export function createStatsScreen({ progress, onBack }) {
-    fillCategoryFilters(document.getElementById('category-filters'));
+    fillCategoryFilters(document.getElementById('category-filters'), progress.stats());
     const filters = document.querySelectorAll('.filter-category, .filter-difficulty');
 
     const render = () => {
@@ -47,17 +47,19 @@ function selectedTotals(progress) {
 }
 
 function renderStats({ rows, totalAnswered, totalCorrect, totalRate, maxRecord }) {
-    document.getElementById('stats-table-body').replaceChildren(...rows.map(createTableRow));
+    document.getElementById('stats-table-body').replaceChildren(...rows.filter(row => row.answered > 0).map(createTableRow));
     document.getElementById('stats-total-answered').textContent = totalAnswered;
     document.getElementById('stats-total-correct').textContent = totalCorrect;
     document.getElementById('stats-hit-rate').textContent = `Aproveitamento: ${totalRate}%`;
     document.getElementById('stats-max-streak').textContent = maxRecord;
 }
 
-function fillCategoryFilters(container) {
+function fillCategoryFilters(container, stats) {
     for (const [key, { label, levels }] of Object.entries(CATEGORIES)) {
         // As respostas de um tema "toda" contam nos temas que ele inclui.
-        if (!levels) continue;
+        // Ele só aparece se tiver respostas antigas, de antes da divisão em temas.
+        const hasOldAnswers = Object.keys(stats).some(saved => saved.startsWith(`${key}|`));
+        if (!levels && !hasOldAnswers) continue;
         const input = document.createElement('input');
         input.type = 'checkbox';
         input.className = 'filter-category';

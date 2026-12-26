@@ -1,24 +1,24 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { CATEGORIES, COLLECTIONS, MODES, availableModes } from '../../src/game/catalog.js';
+import { SYMBOLS } from '../../src/ornaments/symbols.js';
 import { validateCatalog } from '../../src/game/validate-catalog.js';
 
 const ALL_LEVELS = ['easy', 'medium', 'hard'];
 
-test('comp. 38: CATEGORIES tem os temas, na ordem, com textos e cores atuais', () => {
-    assert.deepEqual(Object.keys(CATEGORIES), ['biblia', 'santos', 'concilios', 'heresias', 'historia_toda', 'igreja']);
-    const expected = {
-        biblia: ['Bíblia', 'Livros, personagens e passagens', '#B07A22'],
-        santos: ['Santos', 'Vidas, virtudes e martírios', '#2C6491'],
-        concilios: ['Concílios', 'Definições e decisões da Igreja', '#98263A'],
-        igreja: ['Igreja', 'Missa, sacramentos e estrutura', '#357351'],
-    };
-    for (const [key, [label, description, color]] of Object.entries(expected)) {
-        const category = CATEGORIES[key];
-        assert.equal(category.label, label);
-        assert.equal(category.description, description);
-        assert.equal(category.color.toUpperCase(), color);
-        assert.deepEqual(category.levels, ALL_LEVELS);
+test('comp. 38: cada janela começa pelo tema "toda" e mostra os outros', () => {
+    assert.deepEqual(Object.keys(COLLECTIONS), ['biblia', 'santos', 'historia', 'igreja']);
+    for (const { categories: [whole, ...others] } of Object.values(COLLECTIONS)) {
+        assert.ok(CATEGORIES[whole].includes, whole);
+        assert.ok(others.length >= 2, whole);
+    }
+});
+
+test('comp. 38: cada tema tem textos, cor e símbolo existente', () => {
+    for (const [id, theme] of [...Object.entries(CATEGORIES), ...Object.entries(COLLECTIONS)]) {
+        assert.ok(theme.label && theme.description, id);
+        assert.match(theme.color, /^#[0-9A-F]{6}$/, id);
+        assert.ok(SYMBOLS[theme.symbol], id);
     }
 });
 

@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { useBrowser, openGame, assertText, text, visible, stored } from './support.js';
+import { TEST_CATALOG, useBrowser, useCatalog, openGame, assertText, text, visible, stored } from './support.js';
 
 useBrowser();
 
@@ -22,7 +22,7 @@ const uncheckAll = async (page, selector) => {
 
 test('comp. 32: totais e Maior Recorde usam o melhor recorde dos filtros', async (t) => {
     const { page } = await openStats(t);
-    assert.equal(await page.locator('#stats-table-body tr').count(), 25);
+    assert.equal(await page.locator('#stats-table-body tr').count(), 2);
     await assertText(page, '#stats-total-answered', '14');
     await assertText(page, '#stats-total-correct', '9');
     await assertText(page, '.stats-max-streak', 'Maior Recorde: 12');
@@ -137,13 +137,9 @@ test('comp. 37: a ajuda explica etiqueta, recorde por tempo e total de acertos',
 });
 
 describe('comp. 38 e 39: um tema novo entra só pelo catálogo', () => {
-    const addTheme = (page) => page.route('**/src/game/catalog.js', async (route) => {
-        const response = await route.fetch();
-        const body = `${await response.text()}
+    const addTheme = (page) => useCatalog(page, `${TEST_CATALOG}
 CATEGORIES.teste = { label: 'Tema de Teste', description: 'Só para o teste', color: '#102030', symbol: 'cross', levels: ['easy'] };
-COLLECTIONS.teste = { label: 'Tema de Teste', description: 'Só para o teste', color: '#102030', symbol: 'cross', categories: ['teste'] };`;
-        await route.fulfill({ response, body });
-    });
+COLLECTIONS.teste = { label: 'Tema de Teste', description: 'Só para o teste', color: '#102030', symbol: 'cross', categories: ['teste'] };`);
 
     test('comp. 38: botão, filtro, linhas e ajuda saem de CATEGORIES, com a cor do tema', async (t) => {
         const { page } = await openGame(t, { setup: addTheme });
@@ -156,7 +152,7 @@ COLLECTIONS.teste = { label: 'Tema de Teste', description: 'Só para o teste', c
         await page.click('#help-back-btn');
         await page.click('#stats-btn');
         assert.equal(await page.locator('.filter-category[value="teste"]').count(), 1);
-        assert.equal(await page.locator('#stats-table-body tr').count(), 27);
+        assert.equal(await page.locator('#stats-table-body tr').count(), 0);
     });
 
     test('comp. 39: a tela de dificuldade esconde os modos sem nível e o lite baixa só o declarado', async (t) => {
@@ -185,13 +181,9 @@ test('comp. 25: Zerar Tudo apaga as três chaves e a tela', async (t) => {
 });
 
 test('janela com vários temas: "toda" vem junto, e a estatística conta no tema de origem', async (t) => {
-    const setup = (page) => page.route('**/src/game/catalog.js', async (route) => {
-        const response = await route.fetch();
-        const body = `${await response.text()}
+    const setup = (page) => useCatalog(page, `${TEST_CATALOG}
 CATEGORIES.tudo = { label: 'Tudo', description: '', color: '#102030', symbol: 'cross', includes: ['santos', 'igreja'] };
-COLLECTIONS.santos.categories = ['tudo', 'santos', 'igreja'];`;
-        await route.fulfill({ response, body });
-    });
+COLLECTIONS.santos.categories = ['tudo', 'santos', 'igreja'];`);
     const { page, bankRequests } = await openGame(t, { setup });
     await page.click('.collection-btn[data-collection="santos"]');
     assert.equal(await page.locator('#topic-windows .category-btn').count(), 3);
@@ -203,4 +195,12 @@ COLLECTIONS.santos.categories = ['tudo', 'santos', 'igreja'];`;
     assert.equal(bankRequests.length, 6);
     const [key] = Object.keys(await stored(page, 'quizStats'));
     assert.match(key, /^(santos|igreja)\|lite$/);
+});
+
+test('respostas antigas de um tema dividido continuam nas estatísticas', async (t) => {
+    const { page } = await openStats(t, { realCatalog: true });
+    assert.equal(await page.locator('.filter-category[value="biblia"]').count(), 1);
+    assert.equal(await page.locator('.filter-category[value="igreja"]').count(), 0);
+    await assertText(page, '#stats-total-answered', '14');
+    await assertText(page, '#stats-max-streak', '12');
 });

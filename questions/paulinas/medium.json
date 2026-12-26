@@ -1,0 +1,197 @@
+[
+  {
+    "id": 7,
+    "question": "Em qual capítulo da Primeira Carta aos Coríntios São Paulo escreve o famoso \"Hino ao Amor\" (ou Caridade), dizendo que sem ele seríamos como o metal que soa?",
+    "options": [
+      "1 Coríntios 11",
+      "1 Coríntios 12",
+      "1 Coríntios 13",
+      "1 Coríntios 15"
+    ],
+    "answer": 2,
+    "explanation": "No capítulo 13, Paulo descreve que sem o amor, de nada valem os profecias, a fé que move montanhas ou as línguas dos anjos, pois o amor é o dom supremo.",
+    "reference": "1 Coríntios 13:1-13"
+  },
+  {
+    "id": 13,
+    "question": "Qual grandioso capítulo da Carta aos Romanos começa afirmando que \"nenhuma condenação há para os que estão em Cristo Jesus\" e termina declarando que \"nada nos separará do amor de Deus\"?",
+    "options": [
+      "Romanos 3",
+      "Romanos 6",
+      "Romanos 8",
+      "Romanos 12"
+    ],
+    "answer": 2,
+    "explanation": "Romanos 8 é considerado um dos capítulos mais profundos do Novo Testamento, tratando da vida no Espírito, da filiação divina e da segurança inabalável do crente.",
+    "reference": "Romanos 8:1-39"
+  },
+  {
+    "id": 88,
+    "question": "O que significa a palavra aramaica \"Maranata\"?",
+    "options": [
+      "Vem, Senhor!",
+      "Senhor é Deus",
+      "Deus é amor",
+      "Salve o Rei"
+    ],
+    "answer": 0,
+    "explanation": "Maranata significa \"Vem, Senhor!\" e encerra a primeira carta aos Coríntios.",
+    "reference": "1 Coríntios 16:22"
+  },
+  {
+    "id": 89,
+    "question": "Quantas cartas do Novo Testamento trazem o nome de São Paulo como autor?",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Treze cartas trazem o nome de Paulo, de Romanos a Filêmon. A Carta aos Hebreus, que a tradição ligou a ele, não traz o nome do autor.",
+    "reference": "Índice do Novo Testamento"
+  },
+  {
+    "id": 122,
+    "question": "Qual discípulo de Paulo recebeu duas cartas pastorais?",
+    "options": [
+      "Timóteo",
+      "Tito",
+      "Silas",
+      "Marcos"
+    ],
+    "answer": 0,
+    "explanation": "Paulo escreveu duas cartas a Timóteo e uma a Tito.",
+    "reference": "1 Timóteo 1:2"
+  },
+  {
+    "id": 421,
+    "question": "De quem é a afirmação: \"Para mim, o viver é Cristo e o morrer é lucro\"?",
+    "options": [
+      "São Paulo",
+      "São Pedro",
+      "São João",
+      "Santo Estêvão"
+    ],
+    "answer": 0,
+    "explanation": "São Paulo escreve aos filipenses, preso, que sua vida é Cristo e que a morte seria um ganho por unir-se a Ele.",
+    "reference": "Filipenses 1:21"
+  },
+  {
+    "id": 422,
+    "question": "Em qual carta de São Paulo se encontra a frase: \"Tudo posso naquele que me fortalece\"?",
+    "options": [
+      "Filipenses",
+      "Romanos",
+      "Gálatas",
+      "Efésios"
+    ],
+    "answer": 0,
+    "explanation": "Encerrando a carta aos Filipenses, Paulo declara estar contente em toda situação porque tudo pode naquele que o fortalece.",
+    "reference": "Filipenses 4:13"
+  },
+  {
+    "id": 433,
+    "question": "Em qual carta de São Paulo encontramos: \"Maridos, amai as vossas esposas, como Cristo amou a Igreja\"?",
+    "options": [
+      "Efésios",
+      "1 Coríntios",
+      "Colossenses",
+      "1 Tessalonicenses"
+    ],
+    "answer": 0,
+    "explanation": "Na carta aos Efésios, Paulo compara o amor do marido ao de Cristo pela Igreja, dom que Ele mesmo entregou por ela.",
+    "reference": "Efésios 5:25"
+  },
+  {
+    "id": 744,
+    "question": "Qual é a carta mais longa de São Paulo?",
+    "options": [
+      "Gálatas",
+      "Romanos",
+      "Efésios",
+      "Colossenses"
+    ],
+    "answer": 1,
+    "explanation": "Nela Paulo explica o pecado, a graça e a justificação. Por ser a maior, ela abre a lista das suas cartas na Bíblia.",
+    "reference": "Carta aos Romanos"
+  },
+  {
+    "id": 745,
+    "question": "Em que ilha São Paulo deixou Tito para organizar a Igreja?",
+    "options": [
+      "Creta",
+      "Chipre",
+      "Malta",
+      "Patmos"
+    ],
+    "answer": 0,
+    "explanation": "Tito devia nomear presbíteros em cada cidade e completar a organização da comunidade.",
+    "reference": "Tito 1,5"
+  },
+  {
+    "id": 746,
+    "question": "São Paulo pediu três vezes que Deus tirasse o seu \"espinho na carne\". Que resposta recebeu?",
+    "options": [
+      "\"A tua fé te salvou\"",
+      "\"Vai e não peques mais\"",
+      "\"Hoje estarás comigo no Paraíso\"",
+      "\"Basta-te a minha graça\""
+    ],
+    "answer": 3,
+    "explanation": "O Senhor completa: \"a minha força se manifesta na fraqueza\". Não sabemos com certeza o que era o espinho.",
+    "reference": "2 Coríntios 12,7-9"
+  },
+  {
+    "id": 747,
+    "question": "O que São Paulo escreveu aos tessalonicenses que viviam sem trabalhar?",
+    "options": [
+      "\"Quem semeia pouco, também colhe pouco\"",
+      "\"Quem se gloria, glorie-se no Senhor\"",
+      "\"Quem não quer trabalhar, também não coma\"",
+      "\"Quem está de pé, cuide para não cair\""
+    ],
+    "answer": 2,
+    "explanation": "Paulo corrige quem vivia à toa e dá o próprio exemplo: ele trabalhou noite e dia.",
+    "reference": "2 Tessalonicenses 3,10"
+  },
+  {
+    "id": 748,
+    "question": "A quem São Paulo corrigiu em Antioquia, porque deixou de comer com os cristãos vindos do paganismo?",
+    "options": [
+      "A Tiago",
+      "A Pedro",
+      "A João",
+      "A Timóteo"
+    ],
+    "answer": 1,
+    "explanation": "Paulo o corrigiu de frente, porque o gesto confundia os fiéis. Os dois morreram mártires em Roma.",
+    "reference": "Gálatas 2,11-14"
+  },
+  {
+    "id": 749,
+    "question": "Que cartas a tradição chama de \"cartas do cativeiro\"?",
+    "options": [
+      "Efésios, Filipenses, Colossenses e Filêmon",
+      "Romanos, Gálatas e as duas aos Coríntios",
+      "As duas a Timóteo, com a carta a Tito",
+      "As duas aos Tessalonicenses e a dos Hebreus"
+    ],
+    "answer": 0,
+    "explanation": "Nelas Paulo se apresenta como prisioneiro por causa de Cristo.",
+    "reference": "Efésios 3,1; Filipenses 1,13; Colossenses 4,3; Filêmon 1,1"
+  },
+  {
+    "id": 750,
+    "question": "\"Eu sou de Paulo\", \"eu sou de Apolo\". Em que comunidade havia essa divisão?",
+    "options": [
+      "Filipos",
+      "Colossas",
+      "Tessalônica",
+      "Corinto"
+    ],
+    "answer": 3,
+    "explanation": "Paulo responde: \"Acaso Cristo está dividido?\". Um planta, outro rega, mas é Deus quem faz crescer.",
+    "reference": "1 Coríntios 1,12-13; 3,6"
+  }
+]

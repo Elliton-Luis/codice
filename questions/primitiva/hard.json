@@ -1,0 +1,197 @@
+[
+  {
+    "id": 714,
+    "question": "\"Sem o domingo não podemos viver.\" Que mártires disseram essa frase diante do juiz, em 304?",
+    "options": [
+      "Os mártires de Lião",
+      "Os mártires de Sebaste",
+      "Os mártires de Abitínia",
+      "Os mártires de Cítia"
+    ],
+    "answer": 2,
+    "explanation": "Eles foram presos no norte da África por se reunirem para a Eucaristia, contra a ordem de Diocleciano.",
+    "reference": "Atas dos mártires de Abitínia"
+  },
+  {
+    "id": 715,
+    "question": "O que Plínio, o Jovem, contou ao imperador Trajano sobre as reuniões dos cristãos?",
+    "options": [
+      "Que juntavam armas para tomar o palácio do governador",
+      "Que cantavam a Cristo como a um deus, antes do amanhecer",
+      "Que ofereciam animais em sacrifício no alto dos montes",
+      "Que liam em voz alta as leis do Império Romano"
+    ],
+    "answer": 1,
+    "explanation": "Plínio governava a Bitínia, por volta de 112. A carta é um testemunho pagão de que os cristãos já adoravam Cristo.",
+    "reference": "Plínio, o Jovem, Cartas, X, 96"
+  },
+  {
+    "id": 716,
+    "question": "\"O que a alma é no corpo, isso são os cristãos no mundo.\" De que texto é a frase?",
+    "options": [
+      "Da Carta a Diogneto",
+      "Do Pastor de Hermas",
+      "Da Carta de Barnabé",
+      "Da Didaqué"
+    ],
+    "answer": 0,
+    "explanation": "O autor, desconhecido, explica a um pagão que os cristãos vivem em toda parte, mas são cidadãos do céu.",
+    "reference": "Carta a Diogneto, 5-6; Catecismo da Igreja Católica, 2240"
+  },
+  {
+    "id": 717,
+    "question": "Que santo escreveu que \"não pode ter Deus por Pai quem não tem a Igreja por mãe\"?",
+    "options": [
+      "São Clemente de Roma",
+      "São Basílio Magno",
+      "São Gregório de Nissa",
+      "São Cipriano de Cartago"
+    ],
+    "answer": 3,
+    "explanation": "Cipriano escreveu sobre a unidade da Igreja em um tempo de divisões e morreu mártir em 258.",
+    "reference": "São Cipriano, Sobre a Unidade da Igreja, 6; Catecismo da Igreja Católica, 181"
+  },
+  {
+    "id": 718,
+    "question": "O que o imperador Décio exigiu de todos os habitantes do Império, por volta do ano 250?",
+    "options": [
+      "Um imposto pago só pelas famílias cristãs",
+      "Uma viagem ao templo de Jerusalém",
+      "Um sacrifício aos deuses, com certificado",
+      "Um juramento sobre o livro dos Evangelhos"
+    ],
+    "answer": 2,
+    "explanation": "Quem sacrificava recebia um \"libelo\". Houve cristãos que compraram o certificado sem sacrificar.",
+    "reference": "São Cipriano, Sobre os Lapsos"
+  },
+  {
+    "id": 719,
+    "question": "Em que documento antigo aparece, pela primeira vez, a lista exata dos 27 livros do Novo Testamento?",
+    "options": [
+      "No Édito de Milão, em 313",
+      "Na carta de Páscoa de Santo Atanásio, em 367",
+      "Na Primeira Apologia de São Justino, em 155",
+      "Na regra de São Bento, no século VI"
+    ],
+    "answer": 1,
+    "explanation": "A lista confirmou os livros que a Igreja já lia na liturgia. Os sínodos do norte da África a repetiram logo depois.",
+    "reference": "Santo Atanásio, Carta Festal 39"
+  },
+  {
+    "id": 720,
+    "question": "O que é o Fragmento Muratoriano?",
+    "options": [
+      "A mais antiga lista conhecida de livros do Novo Testamento",
+      "O mais antigo retrato de Jesus pintado em Roma",
+      "Um pedaço da cruz guardado por Santa Helena",
+      "Uma parte perdida das cartas de São Pedro"
+    ],
+    "answer": 0,
+    "explanation": "Muitos estudiosos datam o texto original do fim do século II. Ele já cita Lucas, João, os Atos e as cartas de Paulo.",
+    "reference": "Fragmento Muratoriano"
+  },
+  {
+    "id": 721,
+    "question": "O que se discutia na controvérsia pascal do século II, no tempo do papa São Vítor?",
+    "options": [
+      "O uso de pão sem fermento na Missa",
+      "A idade mínima para receber o Batismo",
+      "O número de leituras da Vigília Pascal",
+      "A data em que se devia celebrar a Páscoa"
+    ],
+    "answer": 3,
+    "explanation": "Na Ásia, celebrava-se no dia 14 de Nisã; em Roma, no domingo. Santo Irineu pediu paz entre as Igrejas.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, V, 23-25"
+  },
+  {
+    "id": 722,
+    "question": "Que escrava cristã de Lião, no ano 177, fortaleceu os companheiros na arena até morrer por último?",
+    "options": [
+      "Santa Felicidade",
+      "Santa Águeda",
+      "Santa Blandina",
+      "Santa Luzia"
+    ],
+    "answer": 2,
+    "explanation": "A carta das Igrejas de Lião e Viena conta que ela repetia: \"Sou cristã, e entre nós não se faz nada de mau\".",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, V, 1"
+  },
+  {
+    "id": 723,
+    "question": "O que os arqueólogos acharam em Dura Europos, na Síria?",
+    "options": [
+      "O túmulo do apóstolo João com o seu Evangelho",
+      "Uma casa do século III adaptada para o culto cristão",
+      "A sala onde os bispos escreveram o Credo",
+      "O palácio onde Constantino recebeu o Batismo"
+    ],
+    "answer": 1,
+    "explanation": "A casa tinha um batistério com pinturas do Bom Pastor e de milagres de Jesus. É uma das igrejas mais antigas que se conhecem.",
+    "reference": "Escavações de Dura Europos (décadas de 1920 e 1930)"
+  },
+  {
+    "id": 724,
+    "question": "Que mestre de Alexandria compôs a Hexapla, com versões do Antigo Testamento lado a lado?",
+    "options": [
+      "Orígenes",
+      "São Panteno",
+      "Dídimo, o Cego",
+      "São Cirilo"
+    ],
+    "answer": 0,
+    "explanation": "A obra punha em colunas o texto hebraico e as traduções gregas, para comparar as palavras.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, VI, 16"
+  },
+  {
+    "id": 725,
+    "question": "O que São Justino queria dizer com as \"sementes do Verbo\"?",
+    "options": [
+      "Que só os filósofos podem entender o Evangelho",
+      "Que o trigo da Missa vinha da Terra Santa",
+      "Que os apóstolos deixaram livros secretos",
+      "Que há sinais da verdade de Cristo até entre os pagãos"
+    ],
+    "answer": 3,
+    "explanation": "Para ele, tudo o que os filósofos disseram de verdadeiro vem do Verbo, que se fez homem em Jesus.",
+    "reference": "São Justino, Segunda Apologia, 8 e 13"
+  },
+  {
+    "id": 726,
+    "question": "Que imperador tentou trazer de volta o culto pagão depois de Constantino?",
+    "options": [
+      "Teodósio, o Grande",
+      "Graciano",
+      "Juliano, o Apóstata",
+      "Honório"
+    ],
+    "answer": 2,
+    "explanation": "Ele governou de 361 a 363. Criado como cristão, abandonou a fé e quis até copiar a caridade da Igreja nos templos pagãos.",
+    "reference": "Sozomeno, História Eclesiástica, V"
+  },
+  {
+    "id": 727,
+    "question": "Que imperador publicou, em 311, o édito que reconheceu o fracasso da perseguição e tolerou os cristãos?",
+    "options": [
+      "Maximiano",
+      "Galério",
+      "Décio",
+      "Valeriano"
+    ],
+    "answer": 1,
+    "explanation": "Doente e perto da morte, ele até pediu que os cristãos rezassem por ele. O acordo de Milão veio dois anos depois.",
+    "reference": "Lactâncio, A Morte dos Perseguidores, 34"
+  },
+  {
+    "id": 728,
+    "question": "Que oração da Missa atual se inspira na antiga \"Tradição Apostólica\", atribuída a Santo Hipólito?",
+    "options": [
+      "A Oração Eucarística II",
+      "A Oração Eucarística I",
+      "O Glória a Deus nas alturas",
+      "O Confesso a Deus todo-poderoso"
+    ],
+    "answer": 0,
+    "explanation": "O texto antigo já traz o diálogo \"Corações ao alto\". A reforma da liturgia o usou como base depois do Vaticano II.",
+    "reference": "Tradição Apostólica, 4; Missal Romano"
+  }
+]

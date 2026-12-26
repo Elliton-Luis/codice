@@ -18,12 +18,13 @@
     --title-font: 'Cormorant Garamond', Georgia, serif;
     --text-font: 'Alegreya Sans', Calibri, sans-serif;
     /* O rem muda com a tela (fit-to-screen.js); estes mínimos mantêm a leitura. */
-    --smallest-text: 12px;
-    --smallest-button: 32px;
+    --floor: 1;
+    --smallest-text: calc(12px * var(--floor));
+    --smallest-button: calc(32px * var(--floor));
 }
 
 @media (min-width: 360px) and (min-height: 640px) {
-    :root { --smallest-text: 14px; --smallest-button: 40px; }
+    :root { --smallest-text: calc(14px * var(--floor)); --smallest-button: calc(40px * var(--floor)); }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -33,6 +34,8 @@ h1, h2, h3, p { margin: 0; }
 svg { display: block; flex: none; }
 .hidden, .off-page { display: none !important; }
 
+/* A página nunca rola: fit-to-screen.js faz cada tela caber. */
+html, body { position: fixed; inset: 0; overflow: hidden; overscroll-behavior: none; }
 html { background: var(--background); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 
 body {
@@ -68,9 +71,6 @@ main { flex: 1; min-height: 0; display: flex; justify-content: center; }
     gap: 0.9rem;
     text-align: center;
 }
-
-/* Só vale quando nem o menor tamanho cabe: aí a página volta a rolar. */
-.scrolls .frame { height: auto; min-height: 100dvh; }
 
 .title, h1, .big-title { font: 700 2.6rem/1 var(--title-font); color: var(--gold-light); }
 .prompt { font: 600 max(var(--smallest-text), 1.55rem)/1.15 var(--title-font); }
@@ -109,7 +109,7 @@ main { flex: 1; min-height: 0; display: flex; justify-content: center; }
 .actions-stacked { flex-direction: column; max-width: 23rem; }
 
 .pager { display: flex; align-items: center; gap: 1rem; }
-.pager .button { min-width: max(var(--smallest-button), 3rem); padding: 0; font-size: max(18px, 1.5rem); }
+.pager .button { min-width: max(var(--smallest-button), 3rem); padding: 0; font-size: max(calc(18px * var(--floor)), 1.5rem); }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }

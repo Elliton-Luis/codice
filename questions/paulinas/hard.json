@@ -1,0 +1,197 @@
+[
+  {
+    "id": 12,
+    "question": "O que significa o conceito teológico de \"Kenosis\" (esvaziamento), descrito por Paulo no famoso hino cristológico da Carta aos Filipenses capítulo 2?",
+    "options": [
+      "A perda definitiva da natureza divina de Cristo ao nascer em Belém",
+      "O ato de Jesus esvaziar-se de sua glória para assumir a forma de servo e natureza humana",
+      "O esvaziamento do Espírito Santo sobre os apóstolos no Pentecostes",
+      "A ordem para que os cristãos doem todos os seus bens materiais aos pobres"
+    ],
+    "answer": 1,
+    "explanation": "Filipenses 2:7 fala sobre como Cristo, sendo igual a Deus, esvaziou-se a si mesmo (Kenosis), assumindo a condição de servo e tornando-se obediente até a morte de cruz.",
+    "reference": "Filipenses 2:5-8"
+  },
+  {
+    "id": 105,
+    "question": "Qual é o significado teológico de \"Parusia\"?",
+    "options": [
+      "A segunda vinda gloriosa de Cristo",
+      "O dom do Espírito Santo",
+      "A transfiguração no monte",
+      "A ressurreição final"
+    ],
+    "answer": 0,
+    "explanation": "Parusia é a vinda gloriosa de Cristo no fim dos tempos.",
+    "reference": "1 Tessalonicenses 4:15-17"
+  },
+  {
+    "id": 108,
+    "question": "Em qual epístola Paulo descreve as obras da carne e o fruto do Espírito?",
+    "options": [
+      "Gálatas",
+      "Efésios",
+      "Romanos",
+      "Colossenses"
+    ],
+    "answer": 0,
+    "explanation": "Em Gálatas 5, Paulo contrasta as obras da carne com o fruto do Espírito.",
+    "reference": "Gálatas 5:19-23"
+  },
+  {
+    "id": 197,
+    "question": "Em qual passagem São Paulo ensina que o corpo do cristão é templo do Espírito Santo?",
+    "options": [
+      "1 Coríntios 6:19",
+      "Romanos 12:1",
+      "Efésios 5:18",
+      "Gálatas 5:16"
+    ],
+    "answer": 0,
+    "explanation": "Paulo exorta a fugir da imoralidade porque o corpo do fiel é templo do Espírito Santo.",
+    "reference": "1 Coríntios 6:19"
+  },
+  {
+    "id": 344,
+    "question": "Que afirmação Paulo faz ao escrever que 'Cristo, nossa páscoa, foi imolado' (1 Cor 5,7)?",
+    "options": [
+      "Que o cordeiro pascal sacrificado no Êxodo é figura de Cristo, cujo sangue liberta da morte",
+      "Que a páscoa comemorava apenas a colheita das primícias no Templo",
+      "Que o cordeiro só podia ser oferecido no Dia da Expiação, uma vez por ano",
+      "Que os pães ázimos eram oferta paga pela falta cometida no deserto"
+    ],
+    "answer": 0,
+    "explanation": "A páscoa recordava o cordeiro imolado cujo sangue marcou as casas dos hebreus no Egito; Paulo aplica essa imagem a Cristo, imolado para a nossa libertação.",
+    "reference": "Êxodo 12,5-13; 1 Coríntios 5,7"
+  },
+  {
+    "id": 345,
+    "question": "Em Romanos 5,14, Paulo chama Adão de 'figura daquele que havia de vir'. Que termo grego da teologia exegética corresponde a essa palavra traduzida por 'figura'?",
+    "options": [
+      "'Týpos', indicando Adão como 'tipo' (prefiguração) de Cristo, base da chamada tipologia bíblica",
+      "'Parákletos', referindo-se ao Espírito que animava o primeiro homem",
+      "'Kenosis', o esvaziamento de Adão diante da serpente no paraíso",
+      "'Lex', a lei que condenava o pecado de Adão à morte"
+    ],
+    "answer": 0,
+    "explanation": "O grego 'typos' (figura, modelo) funda o conceito de tipologia: Adão é o tipo antigo cujo oposto, Cristo, traz justiça e vida para todos (Rm 5,15-19).",
+    "reference": "Romanos 5,14"
+  },
+  {
+    "id": 366,
+    "question": "Como São Paulo designa Cristo em 1 Coríntios 15, ao contrapô-lo a Adão, 'alma vivente', chamando-o de 'espírito vivificante'?",
+    "options": [
+      "Segundo Moisés",
+      "Primogênito de toda a criação",
+      "Último Adão",
+      "Cordeiro imolado"
+    ],
+    "answer": 2,
+    "explanation": "Paulo chama Cristo de 'último Adão', fonte de vida nova: assim como Adão trouxe a morte, Cristo ressuscitado comunica a ressurreição.",
+    "reference": "1 Coríntios 15:45-49"
+  },
+  {
+    "id": 405,
+    "question": "Os que são reconciliados com Deus por meio de Cristo recebem, segundo São Paulo em 2 Coríntios 5:18-19, qual missão específica?",
+    "options": [
+      "O ministério da reconciliação",
+      "O sacerdócio levítico do Templo",
+      "O ofício profético de Elias",
+      "O serviço diaconal do altar"
+    ],
+    "answer": 0,
+    "explanation": "Paulo ensina que 'Deus estava em Cristo reconciliando consigo o mundo' e confiou aos cristãos 'o ministério da reconciliação', tornando-os embaixadores do perdão divino (2 Cor 5:19-20).",
+    "reference": "2 Coríntios 5:18-20"
+  },
+  {
+    "id": 751,
+    "question": "Quem escreveu, sob ditado de São Paulo, a Carta aos Romanos?",
+    "options": [
+      "Silvano",
+      "Tércio",
+      "Epafrodito",
+      "Tíquico"
+    ],
+    "answer": 1,
+    "explanation": "No fim da carta, ele mesmo manda a sua saudação: \"Eu, Tércio, que escrevi esta carta\".",
+    "reference": "Romanos 16,22"
+  },
+  {
+    "id": 752,
+    "question": "Que carta a maioria dos estudiosos considera a mais antiga de São Paulo?",
+    "options": [
+      "A Primeira aos Tessalonicenses",
+      "A Carta aos Romanos",
+      "A Segunda a Timóteo",
+      "A Carta aos Efésios"
+    ],
+    "answer": 0,
+    "explanation": "Os estudiosos a datam por volta do ano 50. É, para muitos, o texto mais antigo do Novo Testamento.",
+    "reference": "1 Tessalonicenses 1,1"
+  },
+  {
+    "id": 753,
+    "question": "Que carta traz o hino que chama Cristo de \"imagem do Deus invisível, primogênito de toda criatura\"?",
+    "options": [
+      "Filipenses",
+      "Gálatas",
+      "Tito",
+      "Colossenses"
+    ],
+    "answer": 3,
+    "explanation": "\"Primogênito\" indica a primazia de Cristo, pois \"nele foram criadas todas as coisas\". Ário leu mal essa palavra.",
+    "reference": "Colossenses 1,15-20"
+  },
+  {
+    "id": 754,
+    "question": "Na imagem da oliveira, em Romanos 11, quem são os ramos de oliveira selvagem enxertados?",
+    "options": [
+      "Os profetas do reino do Norte",
+      "Os anjos que guardam a Igreja",
+      "Os cristãos vindos dos povos pagãos",
+      "Os sacerdotes do Templo de Jerusalém"
+    ],
+    "answer": 2,
+    "explanation": "A raiz santa é Israel. Paulo pede que os novos ramos não se orgulhem diante dos antigos.",
+    "reference": "Romanos 11,17-24"
+  },
+  {
+    "id": 755,
+    "question": "O que Agar e Sara representam na alegoria da Carta aos Gálatas?",
+    "options": [
+      "Duas virtudes: a da paciência e a da coragem",
+      "Duas alianças: a da escravidão e a da liberdade",
+      "Dois sacramentos: o do Batismo e o da Ordem",
+      "Dois reinos: o de Judá e o de Israel"
+    ],
+    "answer": 1,
+    "explanation": "Paulo mostra que os que creem são filhos da promessa, como Isaac.",
+    "reference": "Gálatas 4,21-31"
+  },
+  {
+    "id": 756,
+    "question": "Que argumento São Paulo tira da história de Abraão, em Romanos 4?",
+    "options": [
+      "Que ele foi justificado pela fé antes de ser circuncidado",
+      "Que ele foi justificado por ter oferecido muitos animais",
+      "Que ele recebeu de Moisés as tábuas da Lei no deserto",
+      "Que ele só creu depois de ver a terra prometida"
+    ],
+    "answer": 0,
+    "explanation": "Por isso Abraão é pai de todos os que creem, circuncidados ou não.",
+    "reference": "Romanos 4,9-12; Gênesis 15,6"
+  },
+  {
+    "id": 757,
+    "question": "O que São Paulo quer dizer quando chama o Espírito Santo de \"penhor da nossa herança\"?",
+    "options": [
+      "Que ele é uma dívida que devemos pagar com obras",
+      "Que ele é um dom que perdemos na hora da morte",
+      "Que ele é o prêmio dado só aos apóstolos",
+      "Que ele é a garantia do que vamos receber por inteiro"
+    ],
+    "answer": 3,
+    "explanation": "O penhor é a primeira parte de um pagamento. O Espírito já começa em nós a vida do céu.",
+    "reference": "Efésios 1,13-14; 2 Coríntios 1,22"
+  }
+]

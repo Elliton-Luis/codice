@@ -1,0 +1,418 @@
+[
+  {
+    "id": 18,
+    "question": "Em qual rio Jesus foi batizado por João Batista?",
+    "options": [
+      "Nilo",
+      "Jordão",
+      "Eufrates",
+      "Tigre"
+    ],
+    "answer": 1,
+    "explanation": "Jesus foi batizado por João Batista no rio Jordão, onde o Espírito Santo desceu sobre Ele.",
+    "reference": "Mateus 3:13-17"
+  },
+  {
+    "id": 21,
+    "question": "Qual discípulo de Jesus era cobrador de impostos antes de segui-lo?",
+    "options": [
+      "Pedro",
+      "Mateus",
+      "Tiago",
+      "André"
+    ],
+    "answer": 1,
+    "explanation": "Mateus, também chamado Levi, era cobrador de impostos quando Jesus o chamou para segui-lo.",
+    "reference": "Mateus 9:9"
+  },
+  {
+    "id": 23,
+    "question": "Quem anunciou aos pastores de Belém o nascimento de Jesus?",
+    "options": [
+      "Um anjo do Senhor",
+      "Maria",
+      "Os três reis magos",
+      "João Batista"
+    ],
+    "answer": 0,
+    "explanation": "Um anjo do Senhor apareceu aos pastores e anunciou o nascimento do Salvador.",
+    "reference": "Lucas 2:8-12"
+  },
+  {
+    "id": 26,
+    "question": "Quantos dias e noites Jesus jejuou no deserto antes de ser tentado pelo demônio?",
+    "options": [
+      "7",
+      "40",
+      "12",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "Jesus jejuou por quarenta dias e quarenta noites no deserto antes de ser tentado.",
+    "reference": "Mateus 4:2"
+  },
+  {
+    "id": 30,
+    "question": "Qual é o primeiro livro do Novo Testamento?",
+    "options": [
+      "Mateus",
+      "Gênesis",
+      "Marcos",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "O Evangelho de Mateus abre o Novo Testamento.",
+    "reference": "Mateus 1:1"
+  },
+  {
+    "id": 33,
+    "question": "Em qual cidade Jesus celebrou a Última Ceia com os apóstolos?",
+    "options": [
+      "Jerusalém",
+      "Belém",
+      "Nazaré",
+      "Cafarnaum"
+    ],
+    "answer": 0,
+    "explanation": "Jesus celebrou a Última Ceia em Jerusalém, na sala da Páscoa.",
+    "reference": "Lucas 22:7-13"
+  },
+  {
+    "id": 37,
+    "question": "Qual apóstolo era irmão de Pedro?",
+    "options": [
+      "André",
+      "Tiago",
+      "João",
+      "Filipe"
+    ],
+    "answer": 0,
+    "explanation": "André, irmão de Simão Pedro, foi o primeiro a seguir Jesus.",
+    "reference": "Mateus 4:18"
+  },
+  {
+    "id": 39,
+    "question": "Quantos livros possui o Novo Testamento?",
+    "options": [
+      "27",
+      "39",
+      "66",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "O Novo Testamento possui 27 livros.",
+    "reference": "Índice do Novo Testamento"
+  },
+  {
+    "id": 42,
+    "question": "Qual amigo de Jesus foi ressuscitado quatro dias após sua morte?",
+    "options": [
+      "Lázaro",
+      "Nicodemos",
+      "Bartimeu",
+      "Jairo"
+    ],
+    "answer": 0,
+    "explanation": "Jesus ressuscitou Lázaro de Betânia, seu amigo.",
+    "reference": "João 11:43-44"
+  },
+  {
+    "id": 45,
+    "question": "Quem foi o pai adotivo de Jesus?",
+    "options": [
+      "José",
+      "Zacarias",
+      "Joaquim",
+      "Simeão"
+    ],
+    "answer": 0,
+    "explanation": "José, o carpinteiro de Nazaré, foi o pai adotivo de Jesus.",
+    "reference": "Mateus 1:19-21"
+  },
+  {
+    "id": 47,
+    "question": "Qual era a cidade onde moravam José e Maria?",
+    "options": [
+      "Nazaré",
+      "Belém",
+      "Jerusalém",
+      "Jericó"
+    ],
+    "answer": 0,
+    "explanation": "José e Maria moravam em Nazaré, na Galileia.",
+    "reference": "Lucas 2:39"
+  },
+  {
+    "id": 49,
+    "question": "Quantos dias Jesus permaneceu no sepulcro?",
+    "options": [
+      "Três dias",
+      "Dois dias",
+      "Quarenta dias",
+      "Um dia"
+    ],
+    "answer": 0,
+    "explanation": "Jesus esteve no sepulcro de sexta-feira à noite até o domingo de manhã.",
+    "reference": "Mateus 27:63"
+  },
+  {
+    "id": 55,
+    "question": "Quem foi a mãe de João Batista?",
+    "options": [
+      "Isabel",
+      "Ana",
+      "Maria",
+      "Marta"
+    ],
+    "answer": 0,
+    "explanation": "Isabel, prima de Maria, foi a mãe de João Batista.",
+    "reference": "Lucas 1:36"
+  },
+  {
+    "id": 56,
+    "question": "Qual discípulo traiu Jesus por trinta moedas de prata?",
+    "options": [
+      "Judas Iscariotes",
+      "Judas Tadeu",
+      "Tomé",
+      "Pedro"
+    ],
+    "answer": 0,
+    "explanation": "Judas Iscariotes entregou Jesus por trinta moedas de prata.",
+    "reference": "Mateus 26:15"
+  },
+  {
+    "id": 60,
+    "question": "Em qual jardim Jesus foi preso após orar?",
+    "options": [
+      "Getsêmani",
+      "Éden",
+      "Golgota",
+      "Siloé"
+    ],
+    "answer": 0,
+    "explanation": "Jesus foi preso no Jardim do Getsêmani, após sua agonia.",
+    "reference": "Mateus 26:36"
+  },
+  {
+    "id": 62,
+    "question": "Qual era a profissão de Pedro, André, Tiago e João?",
+    "options": [
+      "Pescadores",
+      "Carpinteiros",
+      "Pastores",
+      "Comerciantes"
+    ],
+    "answer": 0,
+    "explanation": "Eles eram pescadores no mar da Galileia quando Jesus os chamou.",
+    "reference": "Mateus 4:18-22"
+  },
+  {
+    "id": 319,
+    "question": "Qual anjo anunciou a Maria, em Nazaré, que ela conceberia o Salvador pelo poder do Espírito Santo?",
+    "options": [
+      "Miguel",
+      "Rafael",
+      "Uriel",
+      "Gabriel"
+    ],
+    "answer": 3,
+    "explanation": "O anjo Gabriel foi enviado por Deus a Maria para anunciar o nascimento de Jesus, o Filho do Altíssimo.",
+    "reference": "Lucas 1:26-28"
+  },
+  {
+    "id": 320,
+    "question": "Onde o menino Jesus foi deitado, segundo o Evangelho, pois não havia lugar para a Sagrada Família na hospedaria?",
+    "options": [
+      "Num cesto no rio",
+      "Num berço de ouro",
+      "Numa rede de pescadores",
+      "Numa manjedoura"
+    ],
+    "answer": 3,
+    "explanation": "Maria 'deu à luz o seu filho primogênito, enrolou-o em faixas e o deitou numa manjedoura'.",
+    "reference": "Lucas 2:7"
+  },
+  {
+    "id": 321,
+    "question": "O que os Magos vindos do Oriente ofereceram ao menino Jesus quando o adoraram em Belém?",
+    "options": [
+      "Pão, vinho e azeite",
+      "Ouro, incenso e mirra",
+      "Prata, mel e especiarias",
+      "Linho, cobre e marfim"
+    ],
+    "answer": 1,
+    "explanation": "Os Magos abriram seus tesouros e ofereceram a Jesus ouro, incenso e mirra, presentes que revelam seu rei, seu Deus e sua humanidade.",
+    "reference": "Mateus 2:11"
+  },
+  {
+    "id": 322,
+    "question": "Para onde José levou Maria e o menino Jesus, avisado por um anjo em sonho, para escapar da fúria do rei Herodes?",
+    "options": [
+      "Ao Egito",
+      "À Galileia",
+      "À Babilônia",
+      "À Síria"
+    ],
+    "answer": 0,
+    "explanation": "José fugiu para o Egito com Maria e o menino, permanecendo lá até a morte de Herodes, cumprindo a profecia.",
+    "reference": "Mateus 2:13-15"
+  },
+  {
+    "id": 323,
+    "question": "Que milagre Jesus realizou no lago da Galileia quando estava no barco com os discípulos durante uma forte tempestade?",
+    "options": [
+      "Acalmou o vento e o mar",
+      "Multiplicou os peixes da rede",
+      "Andou até a outra margem",
+      "Virou a água em vinho"
+    ],
+    "answer": 0,
+    "explanation": "Diante do pavor dos discípulos, Jesus repreendeu o vento e disse ao mar: 'Silêncio! Cala-te!', e tudo ficou calmo.",
+    "reference": "Marcos 4:39"
+  },
+  {
+    "id": 324,
+    "question": "Em qual cidade da Galileia Jesus realizou o seu primeiro milagre, transformando água em vinho numa festa de casamento?",
+    "options": [
+      "Jericó",
+      "Nazaré",
+      "Caná da Galileia",
+      "Cafarnaum"
+    ],
+    "answer": 2,
+    "explanation": "Foi em Caná da Galileia que Jesus, a pedido de sua mãe, transformou a água das talhas em vinho, seu primeiro sinal.",
+    "reference": "João 2:1-11"
+  },
+  {
+    "id": 325,
+    "question": "A quem Jesus pediu água no poço de Jacó, iniciando um longo diálogo sobre a 'água viva', apesar das diferenças religiosas e étnicas?",
+    "options": [
+      "À filha de Jairo",
+      "À esposa de Pilatos",
+      "À mãe de Tiago",
+      "À mulher samaritana"
+    ],
+    "answer": 3,
+    "explanation": "Junto ao poço de Sicar, Jesus conversou com a mulher samaritana, que o reconheceu como o Messias e anunciou isso na cidade.",
+    "reference": "João 4:7-26"
+  },
+  {
+    "id": 326,
+    "question": "Com quantos pães e peixes, trazidos por um menino, Jesus multiplicou a refeição e saciou mais de cinco mil pessoas?",
+    "options": [
+      "Dez pães e um peixe",
+      "Sete pães e três peixes",
+      "Cinco pães e dois peixes",
+      "Dois pães e cinco peixes"
+    ],
+    "answer": 2,
+    "explanation": "André apresentou a Jesus cinco pães e dois peixes de um menino, e após a bênção todos comeram até se fartar.",
+    "reference": "João 6:9"
+  },
+  {
+    "id": 327,
+    "question": "Frente a Pedro, Tiago e João, em que acontecimento o rosto de Jesus resplandeceu como o sol e ele apareceu conversando com Moisés e Elias?",
+    "options": [
+      "A Transfiguração",
+      "O Batismo de Jesus",
+      "A Entrada em Jerusalém",
+      "A Crucificação"
+    ],
+    "answer": 0,
+    "explanation": "No alto do monte, Jesus se transfigurou diante dos três apóstolos, e Moisés e Elias apareceram conversando com ele.",
+    "reference": "Mateus 17:1-8"
+  },
+  {
+    "id": 328,
+    "question": "Montado em que animal Jesus entrou solenemente em Jerusalém, sendo aclamado pelo povo com ramos no Domingo de Ramos?",
+    "options": [
+      "Num camelo",
+      "Num cavalo de guerra",
+      "Numa biga",
+      "Num jumentinho"
+    ],
+    "answer": 3,
+    "explanation": "Jesus entrou em Jerusalém montado num jumentinho, cumprindo a profecia de Zacarias sobre o rei manso que viria.",
+    "reference": "Mateus 21:7"
+  },
+  {
+    "id": 329,
+    "question": "Na parábola do Filho Pródigo, como o pai recebeu o filho que voltou arrependido depois de desperdiçar a herança?",
+    "options": [
+      "Mandou-o de volta à antiga vida",
+      "Exigiu a devolução do dinheiro gasto",
+      "Fechou a porta da casa para ele",
+      "Correu ao seu encontro, abraçou-o e promoveu uma festa"
+    ],
+    "answer": 3,
+    "explanation": "O pai, vendo o filho de longe, 'correu, lançou-se-lhe ao pescoço e o cobriu de beijos', mandando preparar uma grande festa.",
+    "reference": "Lucas 15:20"
+  },
+  {
+    "id": 330,
+    "question": "Como é chamado o lugar, fora dos muros de Jerusalém, onde Jesus foi crucificado?",
+    "options": [
+      "Tabor",
+      "Sinai",
+      "Gólgota",
+      "Carmelo"
+    ],
+    "answer": 2,
+    "explanation": "O Evangelho narra que Jesus foi levado ao 'lugar chamado Gólgota', que traduzido significa 'lugar do crânio', o Calvário.",
+    "reference": "Marcos 15:22"
+  },
+  {
+    "id": 331,
+    "question": "Quem o povo, influenciado pelos chefes, pediu a Pilatos que soltasse no lugar de Jesus na Páscoa?",
+    "options": [
+      "José de Arimateia",
+      "Simão Cireneu",
+      "Barrabás",
+      "Caifás"
+    ],
+    "answer": 2,
+    "explanation": "A multidão pediu a libertação de Barrabás, um preso rebelde, e exigiu a condenação de Jesus, que foi entregue à cruz.",
+    "reference": "Mateus 27:20-26"
+  },
+  {
+    "id": 332,
+    "question": "Em qual dia os discípulos e as mulheres, entre elas Maria Madalena, encontraram aberto e vazio o túmulo de Jesus?",
+    "options": [
+      "No sábado",
+      "Na sexta-feira",
+      "No primeiro dia da semana, o domingo",
+      "Na quarta-feira"
+    ],
+    "answer": 2,
+    "explanation": "Na madrugada do primeiro dia da semana, o domingo, as mulheres foram ao sepulcro e encontraram a pedra removida e o túmulo vazio.",
+    "reference": "Marcos 16:1-2"
+  },
+  {
+    "id": 336,
+    "question": "Sobre qual apóstolo Jesus disse que edificaria a sua Igreja, ao mudar o nome dele?",
+    "options": [
+      "A João",
+      "A André",
+      "A Tiago",
+      "A Pedro"
+    ],
+    "answer": 3,
+    "explanation": "Ao confessar que Jesus é o Filho de Deus, Pedro recebeu o nome de Pedro, rocha, sobre a qual Cristo edificaria a sua Igreja.",
+    "reference": "Mateus 16:18"
+  },
+  {
+    "id": 340,
+    "question": "Como Jesus se apresenta na passagem: '...dá a sua vida pelas ovelhas', falando do cuidado de Deus pelo seu povo?",
+    "options": [
+      "O Bom Samaritano",
+      "O Rei de Israel",
+      "O Mestre da Lei",
+      "O Bom Pastor"
+    ],
+    "answer": 3,
+    "explanation": "Jesus se declara o Bom Pastor, que conhece suas ovelhas e dá a própria vida por elas, diferentemente do mercenário.",
+    "reference": "João 10:11"
+  }
+]

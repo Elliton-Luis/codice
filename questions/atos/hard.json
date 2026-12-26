@@ -1,0 +1,145 @@
+[
+  {
+    "id": 2,
+    "question": "O que significou a visão de Pedro sobre os animais que a lei judaica considerava impuros em Atos 10?",
+    "options": [
+      "Que a lei alimentar havia mudado estritamente para a saúde",
+      "Que Deus não faz acepção de pessoas e a salvação é para todos os povos gentios",
+      "Que ele deveria abrir mão da pregação e focar nos judeus",
+      "Que o fim do mundo estava muito próximo"
+    ],
+    "answer": 1,
+    "explanation": "A visão revelou a Pedro que Deus purificou os gentios, abrindo a porta da salvação e da Igreja para todos os povos, quebrando a barreira da separação.",
+    "reference": "Atos 10:34-35"
+  },
+  {
+    "id": 104,
+    "question": "A quem a tradição antiga atribuiu a Carta aos Hebreus, embora o texto não diga quem é o autor?",
+    "options": [
+      "A São Paulo",
+      "A São Pedro",
+      "A São Tiago",
+      "A São Judas"
+    ],
+    "answer": 0,
+    "explanation": "A tradição antiga ligou a carta a São Paulo, mas o texto não traz o nome do autor, e a maioria dos estudiosos de hoje pensa em outro escritor.",
+    "reference": "Carta aos Hebreus"
+  },
+  {
+    "id": 113,
+    "question": "Qual grupo religioso judaico negava a ressurreição?",
+    "options": [
+      "Saduceus",
+      "Fariseus",
+      "Zelotes",
+      "Essênios"
+    ],
+    "answer": 0,
+    "explanation": "Os saduceus negavam a ressurreição, os anjos e os espíritos.",
+    "reference": "Atos 23:8"
+  },
+  {
+    "id": 346,
+    "question": "Pedro, diante do sinédrio, cita a 'pedra que foi rejeitada pelos construtores e tornou-se a pedra angular' (Sl 118,22). A quem ele aplica essa imagem?",
+    "options": [
+      "A Jesus Cristo, rejeitado pelas autoridades de Israel, mas feito pedra fundamental da salvação",
+      "A si mesmo, Pedro, primeira pedra sobre a qual Jesus edificou a sua Igreja",
+      "A Estêvão, primeiro mártir, degrau do colégio apostólico",
+      "A Paulo, perseguidor que se tornou apóstolo dos gentios"
+    ],
+    "answer": 0,
+    "explanation": "Condenado por seus juízes, Jesus é a pedra angular: rejeitado pelos construtores do antigo povo, tornou-se fundamento da nova casa de Deus (At 4,10-11).",
+    "reference": "Salmos 118,22; Atos 4,11"
+  },
+  {
+    "id": 362,
+    "question": "Segundo a Carta aos Hebreus, o que a arca da aliança continha?",
+    "options": [
+      "Somente as duas tábuas da Lei",
+      "Uma urna de ouro com o maná, a vara de Aarão e as tábuas da Lei",
+      "O cajado de Moisés e o manto de Aarão",
+      "A serpente de bronze e o maná"
+    ],
+    "answer": 1,
+    "explanation": "Hebreus 9:4 descreve a arca contendo a urna de ouro com o maná, a vara de Aarão que floresceu e as tábuas da aliança, realçando a superioridade do culto novo.",
+    "reference": "Hebreus 9:4; Êxodo 16:33-34; Números 17:10"
+  },
+  {
+    "id": 385,
+    "question": "A Carta de Judas, um dos poucos textos canônicos a fazê-lo, cita explicitamente qual obra extrabíblica?",
+    "options": [
+      "O Livro de Jubileus",
+      "O Salmo 151",
+      "O Livro de Enoc",
+      "As Odes de Salomão"
+    ],
+    "answer": 2,
+    "explanation": "Judas 1:14-15 cita textualmente a profecia de Enoc, mostrando o uso de literatura apocalíptica judaica no Novo Testamento.",
+    "reference": "Judas 1:14-15"
+  },
+  {
+    "id": 386,
+    "question": "Qual carta católica aplica aos cristãos os títulos de 'raça eleita, sacerdócio real, nação santa e povo adquirido'?",
+    "options": [
+      "2 Pedro",
+      "Tiago",
+      "Judas",
+      "1 Pedro"
+    ],
+    "answer": 3,
+    "explanation": "1 Pedro 2:9 transfere ao novo povo de Deus os títulos que o Êxodo reservava a Israel (Êxodo 19:5-6), fundando o sacerdócio comum dos fiéis.",
+    "reference": "1 Pedro 2:9; Êxodo 19:5-6"
+  },
+  {
+    "id": 387,
+    "question": "Qual carta católica contém a célebre afirmação 'Deus é amor' e 'quem não ama não conheceu a Deus'?",
+    "options": [
+      "2 João",
+      "1 Pedro",
+      "1 João",
+      "Tiago"
+    ],
+    "answer": 2,
+    "explanation": "1 João 4:8,16 proclama que Deus é amor, síntese da teologia joanina e núcleo da vida cristã.",
+    "reference": "1 João 4:8,16"
+  },
+  {
+    "id": 388,
+    "question": "As cartas do Apocalipse são endereçadas a sete igrejas localizadas em qual região do mundo antigo?",
+    "options": [
+      "Na Galileia",
+      "Na Ásia Menor",
+      "Na Macedônia",
+      "No Egito"
+    ],
+    "answer": 1,
+    "explanation": "João escreve às sete igrejas da Ásia Menor (Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadélfia e Laodiceia), listadas em Apocalipse 1:11.",
+    "reference": "Apocalipse 1:11"
+  },
+  {
+    "id": 389,
+    "question": "Em Apocalipse 12, a 'mulher vestida de sol, com a lua debaixo dos pés e uma coroa de doze estrelas', perseguida pelo dragão, é interpretada pela tradição católica como figura de:",
+    "options": [
+      "A sinagoga judaica",
+      "A Roma pagã",
+      "Maria e a Igreja",
+      "A Nova Jerusalém"
+    ],
+    "answer": 2,
+    "explanation": "A tradição vê na mulher do Apocalipse 12 a figura simultânea de Maria, mãe do Messias, e da Igreja, mãe dos fiéis perseguidos pelo maligno.",
+    "reference": "Apocalipse 12:1-5"
+  },
+  {
+    "id": 390,
+    "question": "Em Apocalipse 5, quem é proclamado digno de abrir o livro selado com sete selos e é adorado como 'o Leão da tribo de Judá'?",
+    "options": [
+      "João Batista",
+      "O arcanjo Miguel",
+      "O próprio ancião João",
+      "O Cordeiro imolado (Cristo)"
+    ],
+    "answer": 3,
+    "explanation": "O 'Leão de Judá' é o Cordeiro imolado e vitorioso (Apocalipse 5:5-6), único digno de revelar o plano da história.",
+    "reference": "Apocalipse 5:5-6"
+  }
+]

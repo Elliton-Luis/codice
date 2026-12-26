@@ -1,0 +1,509 @@
+[
+  {
+    "id": 3,
+    "question": "Em qual capítulo o profeta Ezequiel tem a visão do vale de ossos secos que voltam à vida por meio do sopro do Espírito?",
+    "options": [
+      "Ezequiel 1",
+      "Ezequiel 18",
+      "Ezequiel 37",
+      "Ezequiel 47"
+    ],
+    "answer": 2,
+    "explanation": "A visão do vale de ossos secos em Ezequiel 37 é uma profecia poderosa sobre a restauração nacional e espiritual do povo de Israel.",
+    "reference": "Ezequiel 37:1-14"
+  },
+  {
+    "id": 6,
+    "question": "Qual Salmo foi escrito pelo Rei Davi como uma oração de profundo arrependimento após o profeta Natã confrontá-lo sobre seu pecado com Bate-Seba?",
+    "options": [
+      "Salmo 23",
+      "Salmo 51",
+      "Salmo 91",
+      "Salmo 119"
+    ],
+    "answer": 1,
+    "explanation": "O Salmo 51, que começa com \"Tem misericórdia de mim, ó Deus\", é o modelo bíblico de confissão e pedido de purificação de um coração quebrantado.",
+    "reference": "Salmos 51"
+  },
+  {
+    "id": 24,
+    "question": "Qual era o nome da irmã de Moisés que liderou as mulheres de Israel em cânticos de louvor?",
+    "options": [
+      "Miriã",
+      "Débora",
+      "Ana",
+      "Isabel"
+    ],
+    "answer": 0,
+    "explanation": "Miriã, irmã de Moisés e Arão, conduziu as mulheres em cânticos de louvor após a travessia do Mar Vermelho.",
+    "reference": "Êxodo 15:20-21"
+  },
+  {
+    "id": 31,
+    "question": "Quem foi o pai do rei Davi?",
+    "options": [
+      "Jessé",
+      "Saul",
+      "Abraão",
+      "Noé"
+    ],
+    "answer": 0,
+    "explanation": "Jessé, o bete-lemita, era o pai do rei Davi.",
+    "reference": "1 Samuel 16:1"
+  },
+  {
+    "id": 52,
+    "question": "Qual era o nome da mãe de Moisés?",
+    "options": [
+      "Joquebede",
+      "Miriã",
+      "Séfora",
+      "Zípora"
+    ],
+    "answer": 0,
+    "explanation": "Joquebede escondeu o bebê Moisés no cesto às margens do Nilo.",
+    "reference": "Êxodo 2:2-3"
+  },
+  {
+    "id": 57,
+    "question": "Qual livro do Antigo Testamento é atribuído a Jeremias e contém cânticos fúnebres?",
+    "options": [
+      "Lamentações",
+      "Miqueias",
+      "Sofonias",
+      "Ageu"
+    ],
+    "answer": 0,
+    "explanation": "O livro das Lamentações lamenta a destruição de Jerusalém.",
+    "reference": "Lamentações 1"
+  },
+  {
+    "id": 64,
+    "question": "Quantos livros possui o Antigo Testamento na Bíblia Católica?",
+    "options": [
+      "46",
+      "39",
+      "27",
+      "45"
+    ],
+    "answer": 0,
+    "explanation": "A Bíblia Católica possui 46 livros no Antigo Testamento.",
+    "reference": "Concílio de Trento"
+  },
+  {
+    "id": 65,
+    "question": "Qual profeta anunciou que o Messias nasceria em Belém?",
+    "options": [
+      "Miqueias",
+      "Amós",
+      "Oséias",
+      "Joel"
+    ],
+    "answer": 0,
+    "explanation": "Miqueias profetizou que de Belém sairia o governante de Israel.",
+    "reference": "Miqueias 5:2"
+  },
+  {
+    "id": 78,
+    "question": "Qual filho de Davi e Bate-Seba sucedeu o pai no trono?",
+    "options": [
+      "Salomão",
+      "Absalão",
+      "Adonias",
+      "Amnom"
+    ],
+    "answer": 0,
+    "explanation": "Salomão, filho de Davi e Bate-Seba, reinou após o pai.",
+    "reference": "1 Reis 1:30"
+  },
+  {
+    "id": 79,
+    "question": "Qual profeta foi chamado por Deus ainda no ventre materno?",
+    "options": [
+      "Jeremias",
+      "Isaías",
+      "Ezequiel",
+      "Daniel"
+    ],
+    "answer": 0,
+    "explanation": "Deus disse a Jeremias que o havia conhecido antes de formá-lo no ventre.",
+    "reference": "Jeremias 1:5"
+  },
+  {
+    "id": 80,
+    "question": "Qual profeta teve a visão dos serafins cantando \"Santo, Santo, Santo\"?",
+    "options": [
+      "Isaías",
+      "Ezequiel",
+      "Daniel",
+      "Amós"
+    ],
+    "answer": 0,
+    "explanation": "Em Isaías 6, o profeta vê o Senhor e ouve os serafins.",
+    "reference": "Isaías 6:1-3"
+  },
+  {
+    "id": 84,
+    "question": "Qual profeta é conhecido como o \"profeta chorão\"?",
+    "options": [
+      "Jeremias",
+      "Oséias",
+      "Joel",
+      "Zacarias"
+    ],
+    "answer": 0,
+    "explanation": "Jeremias, autor das Lamentações, é chamado de profeta chorão.",
+    "reference": "Livro das Lamentações"
+  },
+  {
+    "id": 92,
+    "question": "Qual rei de Judá encontrou o Livro da Lei no Templo e promoveu uma reforma?",
+    "options": [
+      "Josias",
+      "Ezequias",
+      "Manassés",
+      "Acaz"
+    ],
+    "answer": 0,
+    "explanation": "O rei Josias promoveu uma grande reforma após achar o Livro da Lei.",
+    "reference": "2 Reis 22"
+  },
+  {
+    "id": 93,
+    "question": "Qual profeta casou-se com Gômer como sinal do amor fiel de Deus?",
+    "options": [
+      "Oséias",
+      "Amós",
+      "Miqueias",
+      "Naum"
+    ],
+    "answer": 0,
+    "explanation": "Oséias casou-se com Gômer para simbolizar a fidelidade de Deus a Israel.",
+    "reference": "Oséias 1:2"
+  },
+  {
+    "id": 111,
+    "question": "Qual rei viu uma mão escrever na parede durante um banquete, interpretada por Daniel?",
+    "options": [
+      "Belsazar",
+      "Nabucodonosor",
+      "Dario",
+      "Ciro"
+    ],
+    "answer": 0,
+    "explanation": "Belsazar viu a mão que escrevia; Daniel interpretou a escrita.",
+    "reference": "Daniel 5"
+  },
+  {
+    "id": 115,
+    "question": "Qual rei persa permitiu que os judeus retornassem do exílio?",
+    "options": [
+      "Ciro",
+      "Dario",
+      "Xerxes",
+      "Artaxerxes"
+    ],
+    "answer": 0,
+    "explanation": "O rei Ciro autorizou o retorno dos judeus e a reconstrução do Templo.",
+    "reference": "Esdras 1:1-4"
+  },
+  {
+    "id": 117,
+    "question": "Qual é o significado do nome \"Betel\"?",
+    "options": [
+      "Casa de Deus",
+      "Poço do juramento",
+      "Monte de Deus",
+      "Cidade da paz"
+    ],
+    "answer": 0,
+    "explanation": "Betel significa \"casa de Deus\", nome dado por Jacó após o sonho da escada.",
+    "reference": "Gênesis 28:19"
+  },
+  {
+    "id": 118,
+    "question": "Em qual montanha Moisés viu a sarça ardente?",
+    "options": [
+      "Monte Horeb",
+      "Monte Sinai",
+      "Monte Nebo",
+      "Monte Carmelo"
+    ],
+    "answer": 0,
+    "explanation": "Moisés viu a sarça ardente no Monte Horeb, o monte de Deus.",
+    "reference": "Êxodo 3:1-2"
+  },
+  {
+    "id": 121,
+    "question": "Qual profeta se zangou com a misericórdia de Deus sobre a cidade de Nínive?",
+    "options": [
+      "Jonas",
+      "Naum",
+      "Obadias",
+      "Amós"
+    ],
+    "answer": 0,
+    "explanation": "Jonas ficou irritado porque Deus perdoou o povo de Nínive.",
+    "reference": "Jonas 4"
+  },
+  {
+    "id": 127,
+    "question": "Qual rei de Judá queimou o rolo das profecias de Jeremias?",
+    "options": [
+      "Jeoaquim",
+      "Manassés",
+      "Josias",
+      "Sedecias"
+    ],
+    "answer": 0,
+    "explanation": "O rei Jeoaquim cortou e queimou o rolo das profecias de Jeremias.",
+    "reference": "Jeremias 36:23"
+  },
+  {
+    "id": 407,
+    "question": "O que significa o nome \"Israel\", dado por Deus a Jacó após a luta no vau de Jaboc?",
+    "options": [
+      "Aquele que luta com Deus",
+      "Príncipe de Deus",
+      "Deus é a minha luz",
+      "Pai de muitas nações"
+    ],
+    "answer": 0,
+    "explanation": "Deus mudou o nome de Jacó para Israel, explicando que ele lutou com Deus e com os homens e venceu.",
+    "reference": "Gênesis 32:28"
+  },
+  {
+    "id": 408,
+    "question": "O que significa a palavra hebraica \"maná\", nome do alimento que Deus enviou aos israelitas no deserto?",
+    "options": [
+      "Que é isto?",
+      "Pão do céu",
+      "Doçura do Senhor",
+      "Manjar sagrado"
+    ],
+    "answer": 0,
+    "explanation": "Ao ver o alimento caído, os israelitas perguntaram \"Man hu?\", ou seja \"que é isto?\", e por isso o chamaram de maná.",
+    "reference": "Êxodo 16:15"
+  },
+  {
+    "id": 409,
+    "question": "Qual anjo acompanhou o jovem Tobias em sua viagem e só se revelou no final do livro?",
+    "options": [
+      "Rafael",
+      "Gabriel",
+      "Miguel",
+      "Uriel"
+    ],
+    "answer": 0,
+    "explanation": "Disfarçado de companheiro de viagem, o anjo se revela dizendo: \"Eu sou o anjo Rafael, um dos sete que estão diante da glória do Senhor\".",
+    "reference": "Tobias 12:15"
+  },
+  {
+    "id": 411,
+    "question": "Em qual livro deuterocanônico a Sabedoria é apresentada como \"reflexo da luz eterna\" e \"imagem da bondade de Deus\"?",
+    "options": [
+      "Sabedoria",
+      "Eclesiástico",
+      "Baruc",
+      "Tobias"
+    ],
+    "answer": 0,
+    "explanation": "O livro da Sabedoria descreve a Sabedoria divina em termos sublimes, chamando-a de reflexo da luz eterna e imagem da bondade de Deus.",
+    "reference": "Sabedoria 7:26"
+  },
+  {
+    "id": 412,
+    "question": "A qual autor é atribuído o livro deuterocanônico do Eclesiástico (ou Sirácida)?",
+    "options": [
+      "Jesus, filho de Sirac",
+      "Salomão",
+      "Baruc",
+      "Judas Macabeu"
+    ],
+    "answer": 0,
+    "explanation": "O Eclesiástico é atribuído a Jesus, filho de Sirac, como indica o próprio prólogo do livro, e por isso recebe também o nome de Sirácida.",
+    "reference": "Eclesiástico (Prólogo)"
+  },
+  {
+    "id": 413,
+    "question": "Quem foi Baruc, autor do livro deuterocanônico que leva seu nome?",
+    "options": [
+      "Secretário do profeta Jeremias",
+      "Sumo sacerdote de Jerusalém",
+      "Rei de Judá",
+      "Profeta do reino do norte"
+    ],
+    "answer": 0,
+    "explanation": "Baruc, filho de Nerias, era escriba e colaborador íntimo do profeta Jeremias, tendo escrito seu livro na Babilônia durante o exílio.",
+    "reference": "Baruc 1:1"
+  },
+  {
+    "id": 414,
+    "question": "Em qual livro bíblico é narrado o martírio dos sete irmãos e de sua mãe, que preferiram morrer a transgredir a Lei de Deus?",
+    "options": [
+      "2 Macabeus",
+      "1 Macabeus",
+      "Tobias",
+      "Judite"
+    ],
+    "answer": 0,
+    "explanation": "O segundo livro dos Macabeus narra o exemplo heroico dos sete irmãos e de sua mãe, que deram a vida pela fé sob o rei Antíoco Epífanes.",
+    "reference": "2 Macabeus 7:1"
+  },
+  {
+    "id": 415,
+    "question": "Em qual livro bíblico encontramos a base do costume de orar e oferecer sacrifícios pelos mortos?",
+    "options": [
+      "2 Macabeus",
+      "Tobias",
+      "Sabedoria",
+      "Eclesiástico"
+    ],
+    "answer": 0,
+    "explanation": "Judas Macabeu mandou oferecer sacrifícios de expiação pelos soldados falecidos, julgando \"santo e salutar pensamento orar pelos mortos\".",
+    "reference": "2 Macabeus 12:46"
+  },
+  {
+    "id": 418,
+    "question": "O que significa a palavra hebraica \"Aleluia\"?",
+    "options": [
+      "Louvai ao Senhor",
+      "O Senhor é bom",
+      "Deus conosco",
+      "Dai graças ao Senhor"
+    ],
+    "answer": 0,
+    "explanation": "\"Aleluia\" vem do hebraico \"hallelu Yáh\", que significa \"louvai ao Senhor\", expressão muito presente nos Salmos e na liturgia.",
+    "reference": "Salmos 113:1"
+  },
+  {
+    "id": 419,
+    "question": "Qual profeta anunciou a entrada do Messias em Jerusalém \"montado num jumento, num jumentinho, filho de uma jumenta\"?",
+    "options": [
+      "Zacarias",
+      "Ageu",
+      "Malaquias",
+      "Joel"
+    ],
+    "answer": 0,
+    "explanation": "Zacarias profetizou que o rei justo e salvador viria manso, montado num jumentinho, cumprido na entrada triunfal de Jesus em Jerusalém.",
+    "reference": "Zacarias 9:9"
+  },
+  {
+    "id": 424,
+    "question": "Em qual livro bíblico encontramos o elogio da \"mulher virtuosa\", cujo valor supera o das pérolas?",
+    "options": [
+      "Provérbios",
+      "Eclesiastes",
+      "Cântico dos Cânticos",
+      "Sabedoria"
+    ],
+    "answer": 0,
+    "explanation": "O livro dos Provérbios termina com o célebre poema acróstico em louvor da mulher virtuosa e trabalhadora.",
+    "reference": "Provérbios 31:10"
+  },
+  {
+    "id": 425,
+    "question": "De qual livro bíblico é a afirmação: \"Não há nada de novo debaixo do sol\"?",
+    "options": [
+      "Eclesiastes",
+      "Jó",
+      "Salmos",
+      "Provérbios"
+    ],
+    "answer": 0,
+    "explanation": "Na reflexão sobre a vaidade das coisas humanas, o Eclesiastes (Coélet) observa que nada há de novo debaixo do sol.",
+    "reference": "Eclesiastes 1:9"
+  },
+  {
+    "id": 429,
+    "question": "Em qual monte Moisés contemplou a Terra Prometida antes de morrer?",
+    "options": [
+      "Nebo",
+      "Sinai",
+      "Carmelo",
+      "Sion"
+    ],
+    "answer": 0,
+    "explanation": "Moisés subiu ao monte Nebo, de onde o Senhor lhe mostrou toda a Terra Prometida, e ali morreu sem nela entrar.",
+    "reference": "Deuteronômio 34:1"
+  },
+  {
+    "id": 430,
+    "question": "Quem era o pai de Jônatas, o amigo fiel do rei Davi?",
+    "options": [
+      "Rei Saul",
+      "O profeta Samuel",
+      "Abner",
+      "Jessé"
+    ],
+    "answer": 0,
+    "explanation": "Jônatas era filho do rei Saul, o primeiro rei de Israel, e tornou-se grande amigo de Davi apesar da oposição do pai.",
+    "reference": "1 Samuel 14:49"
+  },
+  {
+    "id": 432,
+    "question": "Em qual livro da Bíblia católica está a história de Susana, inocente salva pelo profeta Daniel?",
+    "options": [
+      "Daniel",
+      "Ester",
+      "Judite",
+      "Tobias"
+    ],
+    "answer": 0,
+    "explanation": "O episódio de Susana, caluniada por dois anciãos e salva pelo jovem Daniel, está nos capítulos finais do livro de Daniel.",
+    "reference": "Daniel 13:1"
+  },
+  {
+    "id": 435,
+    "question": "Na expressão \"Senhor dos Exércitos\", o que significa a palavra hebraica \"Sabaoth\"?",
+    "options": [
+      "Exércitos",
+      "Altíssimo",
+      "Eterno",
+      "Rochedo"
+    ],
+    "answer": 0,
+    "explanation": "\"Sabaoth\" significa \"exércitos\"; o título \"Senhor dos Exércitos\" designa Deus como soberano dos exércitos celestes e de Israel.",
+    "reference": "Romanos 9:29"
+  },
+  {
+    "id": 436,
+    "question": "Qual ave voltou à arca de Noé trazendo no bico uma folha verde de oliveira, sinal de que o dilúvio havia passado?",
+    "options": [
+      "A pomba",
+      "O corvo",
+      "A andorinha",
+      "A águia"
+    ],
+    "answer": 0,
+    "explanation": "Depois do corvo, Noé soltou a pomba, que voltou trazendo no bico uma folha de oliveira, prova de que as águas tinham diminuído.",
+    "reference": "Gênesis 8:11"
+  },
+  {
+    "id": 438,
+    "question": "O que significa o nome \"Salomão\", filho de Davi e Bate-Seba?",
+    "options": [
+      "Pacífico",
+      "Sábio",
+      "Amado de Deus",
+      "Príncipe da paz"
+    ],
+    "answer": 0,
+    "explanation": "Deus anunciou a Davi que seu filho Seria chamado Salomão, pois em seus dias reinaria a paz em Israel.",
+    "reference": "1 Crônicas 22:9"
+  },
+  {
+    "id": 101,
+    "question": "Qual é o nome da tradução latina da Bíblia feita por São Jerônimo?",
+    "options": [
+      "Vulgata",
+      "Septuaginta",
+      "Peshitta",
+      "Targum"
+    ],
+    "answer": 0,
+    "explanation": "São Jerônimo traduziu a Bíblia para o latim: a Vulgata.",
+    "reference": "Vulgata Latina"
+  }
+]

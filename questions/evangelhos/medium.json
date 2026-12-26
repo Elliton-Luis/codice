@@ -1,0 +1,379 @@
+[
+  {
+    "id": 8,
+    "question": "Em qual capítulo do Evangelho de João ocorre o diálogo noturno entre Jesus e o fariseu Nicodemos sobre a necessidade de \"nascer de novo\"?",
+    "options": [
+      "João 1",
+      "João 3",
+      "João 4",
+      "João 6"
+    ],
+    "answer": 1,
+    "explanation": "Jesus explica a Nicodemos em João 3 que para ver o Reino de Deus é necessário nascer da água e do Espírito, capítulo que também traz João 3:16.",
+    "reference": "João 3:1-21"
+  },
+  {
+    "id": 59,
+    "question": "Qual apóstolo era chamado de Dídimo, que significa gêmeo?",
+    "options": [
+      "Tomé",
+      "Filipe",
+      "Bartolomeu",
+      "Mateus"
+    ],
+    "answer": 0,
+    "explanation": "Tomé era chamado Dídimo, palavra grega que significa gêmeo.",
+    "reference": "João 20:24"
+  },
+  {
+    "id": 63,
+    "question": "O que significa o nome Emanuel, citado pelo profeta Isaías?",
+    "options": [
+      "Deus conosco",
+      "Deus salva",
+      "Deus é grande",
+      "Príncipe da paz"
+    ],
+    "answer": 0,
+    "explanation": "Emanuel significa \"Deus conosco\", cumprido no nascimento de Jesus.",
+    "reference": "Mateus 1:23"
+  },
+  {
+    "id": 66,
+    "question": "Em qual evangelho encontramos a parábola do Bom Samaritano?",
+    "options": [
+      "Lucas",
+      "Mateus",
+      "Marcos",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "A parábola do Bom Samaritano está somente no Evangelho de Lucas.",
+    "reference": "Lucas 10:30-37"
+  },
+  {
+    "id": 67,
+    "question": "Qual sumo sacerdote presidiu o julgamento de Jesus?",
+    "options": [
+      "Caifás",
+      "Anás",
+      "Zaqueu",
+      "Gamaliel"
+    ],
+    "answer": 0,
+    "explanation": "Caifás, sumo sacerdote, presidiu o tribunal que condenou Jesus.",
+    "reference": "Mateus 26:57-65"
+  },
+  {
+    "id": 69,
+    "question": "Qual oficial romano pediu a Jesus a cura de seu servo?",
+    "options": [
+      "O centurião de Cafarnaum",
+      "Cornélio",
+      "Lísias",
+      "Félix"
+    ],
+    "answer": 0,
+    "explanation": "Um centurião de Cafarnaum pediu a Jesus que curasse seu servo.",
+    "reference": "Mateus 8:5-13"
+  },
+  {
+    "id": 70,
+    "question": "Qual irmã de Lázaro escolheu sentar-se para ouvir o Senhor?",
+    "options": [
+      "Maria de Betânia",
+      "Marta",
+      "Maria Madalena",
+      "Salomé"
+    ],
+    "answer": 0,
+    "explanation": "Maria de Betânia ouviu Jesus, enquanto Marta se preocupava com os afazeres.",
+    "reference": "Lucas 10:38-42"
+  },
+  {
+    "id": 72,
+    "question": "Com quantos dias de vida Jesus foi apresentado no Templo?",
+    "options": [
+      "Quarenta dias",
+      "Oito dias",
+      "Um ano",
+      "Doze anos"
+    ],
+    "answer": 0,
+    "explanation": "Maria e José apresentaram Jesus ao Senhor aos quarenta dias.",
+    "reference": "Lucas 2:22"
+  },
+  {
+    "id": 73,
+    "question": "Qual apóstolo é tradicionalmente considerado o autor do primeiro Evangelho?",
+    "options": [
+      "Mateus",
+      "Marcos",
+      "Lucas",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "O Evangelho de Mateus é atribuído ao apóstolo e cobrador de impostos.",
+    "reference": "Mateus 9:9"
+  },
+  {
+    "id": 74,
+    "question": "Qual palavra aramaica Jesus disse à filha de Jairo para ressuscitá-la?",
+    "options": [
+      "Talita cum",
+      "Efata",
+      "Abba",
+      "Rabboni"
+    ],
+    "answer": 0,
+    "explanation": "Jesus disse \"Talita cum\", que significa \"menina, levanta-te\".",
+    "reference": "Marcos 5:41"
+  },
+  {
+    "id": 81,
+    "question": "Qual é a primeira bem-aventurança do Sermão da Montanha?",
+    "options": [
+      "Bem-aventurados os pobres em espírito",
+      "Bem-aventurados os mansos",
+      "Bem-aventurados os puros de coração",
+      "Bem-aventurados os que têm fome"
+    ],
+    "answer": 0,
+    "explanation": "A primeira bem-aventurança promete o Reino dos Céus aos pobres em espírito.",
+    "reference": "Mateus 5:3"
+  },
+  {
+    "id": 85,
+    "question": "Qual dos quatro evangelistas é tradicionalmente simbolizado pelo leão?",
+    "options": [
+      "Marcos",
+      "Mateus",
+      "Lucas",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "São Marcos é simbolizado pelo leão.",
+    "reference": "Ezequiel 1:10"
+  },
+  {
+    "id": 86,
+    "question": "Qual dos quatro evangelistas é tradicionalmente simbolizado pelo touro?",
+    "options": [
+      "Lucas",
+      "Marcos",
+      "Mateus",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "São Lucas é simbolizado pelo touro, ligado ao sacrifício.",
+    "reference": "Ezequiel 1:10"
+  },
+  {
+    "id": 90,
+    "question": "Qual era o nome do pai de João Batista?",
+    "options": [
+      "Zacarias",
+      "Simeão",
+      "Joaquim",
+      "José"
+    ],
+    "answer": 0,
+    "explanation": "Zacarias, sacerdote, foi o pai de João Batista.",
+    "reference": "Lucas 1:13"
+  },
+  {
+    "id": 94,
+    "question": "Em qual evangelho Jesus é apresentado como o Verbo que se fez carne?",
+    "options": [
+      "João",
+      "Mateus",
+      "Marcos",
+      "Lucas"
+    ],
+    "answer": 0,
+    "explanation": "João apresenta Jesus como o Verbo eterno que se fez carne.",
+    "reference": "João 1:14"
+  },
+  {
+    "id": 95,
+    "question": "Qual mulher foi curada ao tocar na orla do manto de Jesus?",
+    "options": [
+      "A mulher com hemorragia",
+      "Marta",
+      "Maria Madalena",
+      "A sogra de Pedro"
+    ],
+    "answer": 0,
+    "explanation": "Uma mulher com hemorragia tocou o manto de Jesus e foi curada.",
+    "reference": "Marcos 5:25-34"
+  },
+  {
+    "id": 112,
+    "question": "Qual tetrarca governava a Galileia no tempo da pregação de Jesus?",
+    "options": [
+      "Herodes Antipas",
+      "Herodes, o Grande",
+      "Filipe",
+      "Arquelau"
+    ],
+    "answer": 0,
+    "explanation": "Herodes Antipas governava a Galileia quando Jesus pregou.",
+    "reference": "Lucas 3:1"
+  },
+  {
+    "id": 123,
+    "question": "Qual é o significado do nome \"Jesus\"?",
+    "options": [
+      "Deus salva",
+      "Deus conosco",
+      "Unção de Deus",
+      "Filho de Deus"
+    ],
+    "answer": 0,
+    "explanation": "Jesus, do hebraico Yeshua, significa \"Deus salva\".",
+    "reference": "Mateus 1:21"
+  },
+  {
+    "id": 129,
+    "question": "Qual cego de Jericó foi curado por Jesus?",
+    "options": [
+      "Bartimeu",
+      "Zaqueu",
+      "Jairo",
+      "Nicodemos"
+    ],
+    "answer": 0,
+    "explanation": "Bartimeu, o cego de Jericó, recuperou a vista ao chamar por Jesus.",
+    "reference": "Marcos 10:46-52"
+  },
+  {
+    "id": 416,
+    "question": "O que significa o nome aramaico \"Cefas\", dado por Jesus a Simão?",
+    "options": [
+      "Pedra",
+      "Leão",
+      "Pastor",
+      "Servo"
+    ],
+    "answer": 0,
+    "explanation": "Jesus chamou Simão de Cefas, que quer dizer \"pedra\" ou \"rochedo\", anúncio do papel que Pedro exerceria sobre a Igreja.",
+    "reference": "João 1:42"
+  },
+  {
+    "id": 417,
+    "question": "Segundo o Evangelho de Marcos, quais palavras Jesus exclamou na cruz citando o Salmo 22?",
+    "options": [
+      "Eloí, Eloí, lamá sabactani?",
+      "Está consumado",
+      "Em tuas mãos entrego meu espírito",
+      "Pai, perdoa-lhes, pois não sabem o que fazem"
+    ],
+    "answer": 0,
+    "explanation": "Marcos registra o grito aramaico de Jesus: \"Eloí, Eloí, lamá sabactani?\", que significa \"Deus meu, Deus meu, por que me abandonaste?\".",
+    "reference": "Marcos 15:34"
+  },
+  {
+    "id": 420,
+    "question": "Em qual passagem Jesus afirma: \"Conhecereis a verdade, e a verdade vos libertará\"?",
+    "options": [
+      "João 8",
+      "Mateus 5",
+      "Lucas 12",
+      "Marcos 13"
+    ],
+    "answer": 0,
+    "explanation": "No diálogo sobre a libertação do pecado, Jesus ensina aos judeus que a verdade que vem dele liberta o homem.",
+    "reference": "João 8:32"
+  },
+  {
+    "id": 423,
+    "question": "Em qual passagem Jesus se apresenta como \"o bom pastor\", que dá a vida pelas ovelhas?",
+    "options": [
+      "João 10",
+      "Mateus 18",
+      "Lucas 15",
+      "Marcos 6"
+    ],
+    "answer": 0,
+    "explanation": "No capítulo dez de João, Jesus revela: \"Eu sou o bom pastor; o bom pastor dá a vida pelas ovelhas\".",
+    "reference": "João 10:11"
+  },
+  {
+    "id": 426,
+    "question": "Em qual piscina Jesus mandou que o cego de nascença se lavasse para recuperar a vista?",
+    "options": [
+      "Siloé",
+      "Betesda",
+      "Gibon",
+      "Tanque de Ezequias"
+    ],
+    "answer": 0,
+    "explanation": "Jesus mandou o cego lavar-se na piscina de Siloé, palavra que significa \"enviado\", e ele voltou enxergando.",
+    "reference": "João 9:7"
+  },
+  {
+    "id": 427,
+    "question": "Em qual evangelho Jesus conta a parábola do filho pródigo?",
+    "options": [
+      "Lucas",
+      "Mateus",
+      "Marcos",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "A parábola do pai misericordioso e do filho pródigo é exclusiva do Evangelho de Lucas, no capítulo das parábolas da misericórdia.",
+    "reference": "Lucas 15:11"
+  },
+  {
+    "id": 428,
+    "question": "O que Jesus respondeu quando lhe perguntaram se era lícito pagar imposto a César?",
+    "options": [
+      "Dai a César o que é de César e a Deus o que é de Deus",
+      "Tudo pertence a Deus, não pagueis impostos",
+      "Pagai somente a Deus",
+      "O Reino não é deste mundo, não vos preocupeis"
+    ],
+    "answer": 0,
+    "explanation": "Diante da moeda com a imagem de César, Jesus respondeu: \"Dai a César o que é de César e a Deus o que é de Deus\", silenciando os que o queriam apanhar.",
+    "reference": "Marcos 12:17"
+  },
+  {
+    "id": 431,
+    "question": "Quem apresentou Jesus ao povo como \"o Cordeiro de Deus, que tira o pecado do mundo\"?",
+    "options": [
+      "João Batista",
+      "Simeão",
+      "André",
+      "Isabel"
+    ],
+    "answer": 0,
+    "explanation": "Vendo Jesus aproximar-se às margens do Jordão, João Batista o indicou com estas palavras: \"Eis o Cordeiro de Deus que tira o pecado do mundo\".",
+    "reference": "João 1:29"
+  },
+  {
+    "id": 434,
+    "question": "Onde está a promessa de Jesus: \"Onde dois ou três estiverem reunidos em meu nome, aí estou eu no meio deles\"?",
+    "options": [
+      "Mateus 18",
+      "Mateus 6",
+      "João 14",
+      "Lucas 11"
+    ],
+    "answer": 0,
+    "explanation": "Falando sobre a correção fraterna e a oração em comum, Jesus promete estar presente onde dois ou três se reunirem em seu nome.",
+    "reference": "Mateus 18:20"
+  },
+  {
+    "id": 199,
+    "question": "Em qual evangelho Jesus afirma: Eu sou a videira, vós os ramos?",
+    "options": [
+      "João",
+      "Mateus",
+      "Marcos",
+      "Lucas"
+    ],
+    "answer": 0,
+    "explanation": "Em João 15, Jesus usa a imagem da videira para ensinar sobre a união com Ele.",
+    "reference": "João 15:1-5"
+  }
+]

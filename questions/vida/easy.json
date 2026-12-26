@@ -1,31 +1,5 @@
 [
   {
-    "id": 174,
-    "question": "Qual sacramento é a porta de entrada para a vida cristã?",
-    "options": [
-      "Batismo",
-      "Crisma",
-      "Eucaristia",
-      "Penitência"
-    ],
-    "answer": 0,
-    "explanation": "O Batismo inicia a vida cristã, perdoando o pecado original.",
-    "reference": "Catecismo da Igreja Católica 1213"
-  },
-  {
-    "id": 175,
-    "question": "Qual é a fonte e o ápice de toda a vida cristã?",
-    "options": [
-      "A Eucaristia",
-      "O Batismo",
-      "O Matrimônio",
-      "A Confirmação"
-    ],
-    "answer": 0,
-    "explanation": "A Eucaristia é a fonte e o ápice de toda a vida cristã.",
-    "reference": "Lumen Gentium 11"
-  },
-  {
     "id": 176,
     "question": "Quem é o sucessor de São Pedro à frente da Igreja Católica?",
     "options": [
@@ -37,45 +11,6 @@
     "answer": 0,
     "explanation": "O Papa, bispo de Roma, é o sucessor de Pedro e chefe visível da Igreja.",
     "reference": "Lumen Gentium 18"
-  },
-  {
-    "id": 177,
-    "question": "Quantos sacramentos existem na Igreja Católica?",
-    "options": [
-      "Sete",
-      "Cinco",
-      "Dez",
-      "Três"
-    ],
-    "answer": 0,
-    "explanation": "A Igreja tem sete sacramentos: Batismo, Crisma, Eucaristia, Penitência, Unção, Ordem e Matrimônio.",
-    "reference": "Catecismo 1210"
-  },
-  {
-    "id": 178,
-    "question": "Qual parte da Missa traz as leituras, o salmo e o Evangelho?",
-    "options": [
-      "Liturgia da Palavra",
-      "Liturgia Eucarística",
-      "Ritos Iniciais",
-      "Ritos Finais"
-    ],
-    "answer": 0,
-    "explanation": "Na Liturgia da Palavra se proclamam as leituras e o Evangelho.",
-    "reference": "Sacrosanctum Concilium 56"
-  },
-  {
-    "id": 179,
-    "question": "Em que momento da Missa o pão e o vinho se tornam o Corpo e o Sangue de Cristo?",
-    "options": [
-      "Na consagração",
-      "Na apresentação dos dons",
-      "Na comunhão",
-      "No ato penitencial"
-    ],
-    "answer": 0,
-    "explanation": "Na consagração ocorre a transubstanciação, pela força do Espírito Santo e das palavras de Cristo.",
-    "reference": "Catecismo 1333"
   },
   {
     "id": 180,
@@ -104,19 +39,6 @@
     "reference": "Lucas 11:1-4; Mateus 6:9-13"
   },
   {
-    "id": 270,
-    "question": "O que é o cibório, usado na liturgia católica?",
-    "options": [
-      "O vaso que guarda as hóstias consagradas",
-      "O livro das leituras",
-      "A veste do sacerdote",
-      "O sino da Missa"
-    ],
-    "answer": 0,
-    "explanation": "O cibório é o recipiente que guarda o Corpo de Cristo na Eucaristia.",
-    "reference": "Paramentos e objetos litúrgicos"
-  },
-  {
     "id": 271,
     "question": "O que o sinal da cruz recorda ao cristão?",
     "options": [
@@ -128,19 +50,6 @@
     "answer": 0,
     "explanation": "Fazer o sinal da cruz é professar a fé na Trindade e na cruz de Cristo.",
     "reference": "Catecismo da Igreja Católica 2157"
-  },
-  {
-    "id": 272,
-    "question": "Qual sacramento celebra a aliança de amor entre um homem e uma mulher, segundo a Igreja?",
-    "options": [
-      "O Matrimônio",
-      "O Batismo",
-      "A Crisma",
-      "A Ordem"
-    ],
-    "answer": 0,
-    "explanation": "O Matrimônio é o sacramento que une o homem e a mulher em aliança.",
-    "reference": "Catecismo 1601"
   },
   {
     "id": 273,
@@ -182,32 +91,6 @@
     "reference": "Catecismo 2856"
   },
   {
-    "id": 276,
-    "question": "Em que momento da Missa os fiéis rezam o Pai-Nosso?",
-    "options": [
-      "Pouco antes da Comunhão",
-      "No início da Missa",
-      "Após o Evangelho",
-      "No final da celebração"
-    ],
-    "answer": 0,
-    "explanation": "O Pai-Nosso é rezado antes da Comunhão, preparando o rito da paz.",
-    "reference": "Ordinário da Missa"
-  },
-  {
-    "id": 277,
-    "question": "Em caso de emergência, quem pode administrar o Batismo?",
-    "options": [
-      "Qualquer pessoa, mesmo não batizada, com a intenção da Igreja",
-      "Apenas um padre ou um bispo",
-      "Apenas um católico já crismado",
-      "Apenas um diácono autorizado pelo bispo"
-    ],
-    "answer": 0,
-    "explanation": "Em caso de necessidade, qualquer pessoa pode batizar, mesmo que não seja batizada. Ela precisa querer fazer o que a Igreja faz, usar água e dizer a fórmula da Trindade.",
-    "reference": "Catecismo 1256"
-  },
-  {
     "id": 278,
     "question": "Qual é a função principal do diácono na Igreja?",
     "options": [
@@ -221,19 +104,6 @@
     "reference": "Catecismo 1570"
   },
   {
-    "id": 279,
-    "question": "O que é a homilia, feita na Missa?",
-    "options": [
-      "A explicação da Palavra de Deus pelo sacerdote",
-      "O canto de entrada",
-      "A leitura do Evangelho",
-      "A oração dos fiéis"
-    ],
-    "answer": 0,
-    "explanation": "A homilia explica as leituras e aplica a Palavra à vida dos fiéis.",
-    "reference": "Sacrosanctum Concilium 52"
-  },
-  {
     "id": 280,
     "question": "Qual anjo acompanha e protege cada pessoa, segundo a tradição cristã?",
     "options": [
@@ -245,32 +115,6 @@
     "answer": 0,
     "explanation": "Cada fiel tem um anjo da guarda que o acompanha.",
     "reference": "Catecismo 336"
-  },
-  {
-    "id": 281,
-    "question": "Por que os fiéis se ajoelham diante do Santíssimo Sacramento?",
-    "options": [
-      "Para adorar a Cristo realmente presente",
-      "Para descansar durante a Missa",
-      "Para pedir uma bênção especial",
-      "Para imitar os apóstolos"
-    ],
-    "answer": 0,
-    "explanation": "A genuflexão diante do Santíssimo é sinal de adoração a Cristo presente.",
-    "reference": "Catecismo 1378"
-  },
-  {
-    "id": 483,
-    "question": "Quais são os três sacramentos da iniciação cristã?",
-    "options": [
-      "Batismo, Crisma e Eucaristia",
-      "Batismo, Matrimônio e Ordem",
-      "Eucaristia, Penitência e Unção dos Enfermos",
-      "Batismo, Penitência e Crisma"
-    ],
-    "answer": 0,
-    "explanation": "A iniciação cristã é realizada por três sacramentos: Batismo, Crisma (Confirmação) e Eucaristia, que lançam os fundamentos de toda a vida cristã. Matrimônio e Ordem são sacramentos de vocação/serviço, e Penitência e Unção são sacramentos de cura.",
-    "reference": "Catecismo da Igreja Católica §1212"
   },
   {
     "id": 484,
@@ -297,32 +141,6 @@
     "answer": 0,
     "explanation": "Pentecostes, no término das sete semanas pascais, celebra a Páscoa de Cristo completada pela efusão do Espírito Santo, que se comunica como Pessoa divina e fortalece os apóstolos.",
     "reference": "Catecismo da Igreja Católica §731"
-  },
-  {
-    "id": 486,
-    "question": "Onde é guardado, na igreja, o Santíssimo Sacramento destinado à adoração e à comunhão dos fiéis?",
-    "options": [
-      "No tabernáculo",
-      "Na sacristia",
-      "No ambão",
-      "Na pia batismal"
-    ],
-    "answer": 0,
-    "explanation": "O tabernáculo (ou sacrário) deve ocupar, na igreja, um dos lugares mais dignos, pois guarda o Senhor realmente presente no Santíssimo Sacramento e favorece a sua adoração.",
-    "reference": "Catecismo da Igreja Católica §1183"
-  },
-  {
-    "id": 487,
-    "question": "Na liturgia, o altar é considerado o lugar onde...",
-    "options": [
-      "se torna presente o sacrifício de Cristo, a mesa do Senhor",
-      "se guardam o pão e o vinho para a semana",
-      "o sacerdote coloca as vestes litúrgicas",
-      "se proclama a Palavra de Deus nas leituras"
-    ],
-    "answer": 0,
-    "explanation": "Sobre o altar, centro da igreja, torna-se presente o sacrifício da cruz sob os sinais sacramentais; por isso ele é também chamado a mesa do Senhor para a qual o povo de Deus é convidado.",
-    "reference": "Catecismo da Igreja Católica §1182"
   },
   {
     "id": 488,
@@ -388,19 +206,6 @@
     "answer": 0,
     "explanation": "A Lumen Gentium descreve a Igreja como Povo de Deus, a assembleia que Deus reúne no mundo inteiro, peregrina em direção à pátria celeste. Cúria, cardeais e sínodo são órgãos de serviço e não essa denominação da Igreja.",
     "reference": "Lumen Gentium 9; Catecismo da Igreja Católica §781"
-  },
-  {
-    "id": 493,
-    "question": "Qual é a fórmula pronunciada pelo ministro ao conferir o sacramento do Batismo?",
-    "options": [
-      "N., eu te batizo em nome do Pai e do Filho e do Espírito Santo",
-      "Recebe o Espírito Santo e permanece em paz",
-      "Eu te selo com o sinal da cruz que nos salva",
-      "Eu te unjo com o óleo da santa crisma"
-    ],
-    "answer": 0,
-    "explanation": "Na Igreja latina, o Batismo é conferido com as palavras \"N., eu te batizo em nome do Pai e do Filho e do Espírito Santo\", acompanhadas da tríplice infusão da água.",
-    "reference": "Catecismo da Igreja Católica §1240"
   },
   {
     "id": 494,
@@ -531,44 +336,5 @@
     "answer": 0,
     "explanation": "Na Vigília Pascal é abençoado e aceso o Círio Pascal, que representa Cristo ressuscitado, Luz que ilumina as trevas; ao longo da Páscoa ele permanece aceso junto ao altar e é usado no Batismo.",
     "reference": "Missal Romano, Vigília Pascal na Noite Santa (Exultet)"
-  },
-  {
-    "id": 504,
-    "question": "Quando o sacerdote saúda a assembleia com \"O Senhor esteja convosco\", o que o povo responde?",
-    "options": [
-      "Ele está no meio de nós",
-      "Graças a Deus",
-      "Amém",
-      "E também convosco"
-    ],
-    "answer": 0,
-    "explanation": "Nos ritos iniciais da Missa, após a saudação do sacerdote \"O Senhor esteja convosco\", o povo responde \"Ele está no meio de nós\", saudação que se repete antes do Evangelho e no prefácio.",
-    "reference": "Missal Romano, Ritos Iniciais"
-  },
-  {
-    "id": 191,
-    "question": "Por qual sacramento o fiel recebe o perdão dos pecados cometidos depois do Batismo?",
-    "options": [
-      "Penitência (Reconciliação)",
-      "Unção dos Enfermos",
-      "Confirmação (Crisma)",
-      "Ordem"
-    ],
-    "answer": 0,
-    "explanation": "Na Penitência, também chamada de Reconciliação ou Confissão, o fiel recebe de Deus o perdão pelo ministério do sacerdote.",
-    "reference": "Catecismo 1422"
-  },
-  {
-    "id": 195,
-    "question": "Qual sacramento fortalece os enfermos e moribundos?",
-    "options": [
-      "A Unção dos Enfermos",
-      "A Penitência",
-      "O Batismo",
-      "A Ordem"
-    ],
-    "answer": 0,
-    "explanation": "A Unção dos Enfermos conforta e fortalece os doentes graves.",
-    "reference": "Catecismo 1520"
   }
 ]

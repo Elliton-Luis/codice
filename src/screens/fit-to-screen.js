@@ -1,5 +1,7 @@
 const BASE_ROOT = 16;
-const MIN_ROOT = 5;
+const MIN_ROOT = 4;
+// Só telas muito baixas ou estreitas usam os valores abaixo de 1.
+const TEXT_FLOORS = [1, 0.9, 0.8, 0.7, 0.6, 0.5];
 const MAX_ROOT = 30;
 const SEARCH_STEPS = 7;
 const REFERENCE = { portrait: [390, 740], landscape: [1080, 640] };
@@ -12,15 +14,13 @@ let scheduled = false;
 export function fitScreen(screen = current) {
     if (!screen) return;
     current = screen;
-    document.documentElement.classList.remove('scrolls');
     const base = baseRoot();
     const items = pageItems(screen);
-    if (items.length === 0) {
-        shrinkUntilFits(screen, base, MIN_ROOT);
-    } else {
-        fitPages(screen, items, base);
+    for (const floor of TEXT_FLOORS) {
+        document.documentElement.style.setProperty('--floor', floor);
+        const allFits = items.length === 0 ? shrinkUntilFits(screen, base, MIN_ROOT) : fitPages(screen, items, base);
+        if (allFits) return;
     }
-    document.documentElement.classList.toggle('scrolls', !fits(screen));
 }
 
 export function watchWindow() {
@@ -84,7 +84,7 @@ function fitPages(screen, items, base) {
     const smallestReadable = base * Number(screen.dataset.fitFloor);
     pager.classList.add('hidden');
     showItems(screen, items, items);
-    if (shrinkUntilFits(screen, base, smallestReadable)) return;
+    if (shrinkUntilFits(screen, base, smallestReadable)) return true;
     pager.classList.remove('hidden');
     let root = smallestReadable;
     let pages = splitPages(screen, items, root);
@@ -93,6 +93,7 @@ function fitPages(screen, items, base) {
         pages = splitPages(screen, items, root);
     }
     showPage(screen, items, pages ?? items.map(item => [item]));
+    return pages !== null;
 }
 
 // Devolve null se um item sozinho não cabe neste tamanho.

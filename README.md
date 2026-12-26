@@ -27,8 +27,8 @@ Um quiz bíblico e teológico interativo, com perguntas de diferentes níveis de
 - [x] Exportar resultados
 - [x] PWA
 - [x] Temas em dois níveis, sempre com a opção "toda"
-- [x] Tema Heresias, na janela História
-- [ ] Temas novos: Antigo e Novo Testamento, Cartas Paulinas e Igreja Primitiva
+- [x] Temas Igreja Primitiva e Heresias, na janela História
+- [x] Bíblia, Santos e Igreja divididos em temas
 - [ ] Sistema de pontuação com multiplicadores
 
 ## 🛠️ Como executar
@@ -87,20 +87,17 @@ A Vercel publica a raiz do repositório como arquivos estáticos. O projeto não
 
 ## 🧩 Como acrescentar um tema
 
-1. Em `src/game/catalog.js`, acrescente um registro em `CATEGORIES` e ponha o tema numa janela de `COLLECTIONS`:
+1. Em `src/game/catalog.js`, acrescente um registro em `CATEGORIES`:
 
 ```js
-paulinas: { label: 'Cartas Paulinas', description: 'As cartas de São Paulo', color: '#5B4A8C', symbol: 'scroll', levels: ['easy', 'medium', 'hard'] }
+papas: { label: 'Papas', description: 'Os sucessores de Pedro', color: '#5B4A8C', symbol: 'mitre', levels: ['easy', 'medium', 'hard'] }
 ```
 
-2. Crie a pasta `questions/paulinas/`.
-3. Crie um arquivo para cada nível de `levels`, com no mínimo uma pergunta.
-4. Execute `npm run check:questions`.
+2. Ponha o tema na lista `categories` de uma janela de `COLLECTIONS`.
+3. Ponha o tema em `includes` do tema "toda" dessa janela, por exemplo `santos`.
+4. Crie a pasta `questions/papas/`, com um arquivo para cada nível de `levels`.
+5. Execute `npm run check:questions`. O comando avisa se faltar um arquivo ou se o tema ficar fora de uma janela.
 
-Os símbolos ficam em `src/ornaments/symbols.js`. Quando uma janela tiver dois ou mais temas, o primeiro deve ser o tema "toda", com `includes`:
-
-```js
-biblia_toda: { label: 'Bíblia toda', description: 'Todos os temas', color: '#B07A22', symbol: 'book', includes: ['antigo', 'novo'] }
-```
+Os símbolos ficam em `src/ornaments/symbols.js`.
 
 O botão, os filtros das estatísticas e a ajuda aparecem sozinhos. Se o tema não declarar um nível, o jogo esconde os modos que dependem dele.

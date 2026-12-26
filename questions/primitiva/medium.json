@@ -1,0 +1,197 @@
+[
+  {
+    "id": 699,
+    "question": "O que é a Didaqué?",
+    "options": [
+      "Um evangelho escrito pelo apóstolo Tomé",
+      "Uma lista dos imperadores que perseguiram a Igreja",
+      "Um manual antigo de vida cristã, liturgia e disciplina",
+      "Uma carta de Pôncio Pilatos ao imperador"
+    ],
+    "answer": 2,
+    "explanation": "O nome quer dizer \"ensino\". O texto é do fim do século I ou começo do II e fala do Batismo, do jejum e da Eucaristia.",
+    "reference": "Didaqué, 7-10"
+  },
+  {
+    "id": 700,
+    "question": "Como começa a Didaqué?",
+    "options": [
+      "Com a genealogia de Jesus desde Abraão",
+      "Com os dois caminhos: o da vida e o da morte",
+      "Com a história do incêndio de Roma",
+      "Com a lista dos doze apóstolos e as suas viagens"
+    ],
+    "answer": 1,
+    "explanation": "O texto abre com uma escolha moral, na linha de Moisés e de Jesus. O caminho da vida é amar a Deus e ao próximo.",
+    "reference": "Didaqué, 1; Catecismo da Igreja Católica, 1696"
+  },
+  {
+    "id": 701,
+    "question": "Que santo filósofo descreveu ao imperador como os cristãos celebravam a Missa, por volta do ano 155?",
+    "options": [
+      "São Justino",
+      "São Jerônimo",
+      "Santo Ambrósio",
+      "São Bento"
+    ],
+    "answer": 0,
+    "explanation": "Ele fala das leituras, da homilia, das preces, do pão e do vinho e da ajuda aos pobres. A estrutura é a mesma da Missa atual.",
+    "reference": "São Justino, Primeira Apologia, 65-67; Catecismo da Igreja Católica, 1345"
+  },
+  {
+    "id": 702,
+    "question": "Em que texto aparece pela primeira vez a expressão \"Igreja católica\"?",
+    "options": [
+      "Em um decreto do imperador Constantino",
+      "Em um sermão de Santo Agostinho",
+      "No livro dos Atos dos Apóstolos",
+      "Em uma carta de Santo Inácio de Antioquia"
+    ],
+    "answer": 3,
+    "explanation": "Inácio escreveu aos cristãos de Esmirna, por volta de 110: \"Onde está Cristo Jesus, está a Igreja católica\".",
+    "reference": "Santo Inácio, Carta aos Esmirnenses, 8; Catecismo da Igreja Católica, 830"
+  },
+  {
+    "id": 703,
+    "question": "Que papa do século I escreveu aos coríntios para acabar com uma divisão na comunidade?",
+    "options": [
+      "São Lino",
+      "São Calisto",
+      "São Clemente",
+      "São Silvestre"
+    ],
+    "answer": 2,
+    "explanation": "A carta mostra a Igreja de Roma preocupada com outra comunidade, ainda no fim do século I.",
+    "reference": "São Clemente de Roma, Carta aos Coríntios"
+  },
+  {
+    "id": 704,
+    "question": "\"O sangue dos cristãos é semente.\" Quem escreveu essa ideia?",
+    "options": [
+      "Tácito",
+      "Tertuliano",
+      "Eusébio de Cesareia",
+      "São João Crisóstomo"
+    ],
+    "answer": 1,
+    "explanation": "Ele dizia aos governantes que a perseguição fazia a Igreja crescer.",
+    "reference": "Tertuliano, Apologético, 50; Catecismo da Igreja Católica, 852"
+  },
+  {
+    "id": 705,
+    "question": "Que imperador começou, em 303, a maior perseguição do Império aos cristãos?",
+    "options": [
+      "Diocleciano",
+      "Marco Aurélio",
+      "Vespasiano",
+      "Teodósio"
+    ],
+    "answer": 0,
+    "explanation": "Os éditos mandavam destruir igrejas, queimar os livros sagrados e obrigar os cristãos a sacrificar aos deuses.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, VIII"
+  },
+  {
+    "id": 706,
+    "question": "O que o Édito de Tessalônica, de 380, decidiu?",
+    "options": [
+      "Deu pela primeira vez liberdade aos cristãos",
+      "Proibiu a leitura dos Evangelhos em público",
+      "Mudou a capital do Império para Constantinopla",
+      "Fez da fé de Niceia a religião oficial do Império"
+    ],
+    "answer": 3,
+    "explanation": "O imperador Teodósio assinou o texto. Não confunda com 313, quando os cristãos receberam a liberdade de culto.",
+    "reference": "Édito de Tessalônica (380)"
+  },
+  {
+    "id": 707,
+    "question": "Quem foi o primeiro dos doze apóstolos a morrer mártir?",
+    "options": [
+      "Pedro, filho de Jonas",
+      "André, irmão de Pedro",
+      "Tiago, filho de Zebedeu",
+      "Tomé, chamado Dídimo"
+    ],
+    "answer": 2,
+    "explanation": "O rei Herodes Agripa mandou matá-lo à espada. Estêvão morreu antes, mas não era um dos Doze.",
+    "reference": "Atos 12,1-2"
+  },
+  {
+    "id": 708,
+    "question": "Por que os apóstolos escolheram sete homens, entre eles Estêvão e Filipe?",
+    "options": [
+      "Para governar a cidade de Jerusalém",
+      "Para cuidar da ajuda diária às viúvas",
+      "Para escrever os quatro Evangelhos",
+      "Para defender os cristãos com armas"
+    ],
+    "answer": 1,
+    "explanation": "Assim os apóstolos puderam se dedicar à oração e à Palavra. A tradição vê nesse gesto a origem do diaconato.",
+    "reference": "Atos 6,1-6"
+  },
+  {
+    "id": 709,
+    "question": "Quem escreveu a primeira grande \"História Eclesiástica\"?",
+    "options": [
+      "Eusébio de Cesareia",
+      "Flávio Josefo",
+      "São Lucas",
+      "São Beda"
+    ],
+    "answer": 0,
+    "explanation": "Bispo no século IV, ele copiou documentos antigos que hoje só conhecemos pela sua obra.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica"
+  },
+  {
+    "id": 710,
+    "question": "Que monograma une as duas primeiras letras gregas da palavra \"Cristo\"?",
+    "options": [
+      "O Alfa e Ômega",
+      "O Tau",
+      "O INRI",
+      "O Qui-Rô"
+    ],
+    "answer": 3,
+    "explanation": "As letras X e P, uma sobre a outra, aparecem em túmulos antigos e no estandarte de Constantino.",
+    "reference": "Iconografia cristã antiga; Lactâncio, A Morte dos Perseguidores, 44"
+  },
+  {
+    "id": 711,
+    "question": "Quem eram os \"lapsi\", no século III?",
+    "options": [
+      "Cristãos que copiavam os livros da Bíblia",
+      "Pagãos que protegiam os cristãos presos",
+      "Cristãos que cederam na perseguição e negaram a fé",
+      "Monges que viviam no alto de colunas"
+    ],
+    "answer": 2,
+    "explanation": "A palavra quer dizer \"caídos\". A Igreja decidiu recebê-los de volta depois da penitência.",
+    "reference": "São Cipriano, Sobre os Lapsos"
+  },
+  {
+    "id": 712,
+    "question": "O que Tertuliano diz que os pagãos comentavam sobre os cristãos?",
+    "options": [
+      "\"Vede como eles são ricos!\"",
+      "\"Vede como eles se amam!\"",
+      "\"Vede como eles lutam!\"",
+      "\"Vede como eles se escondem!\""
+    ],
+    "answer": 1,
+    "explanation": "O amor entre os fiéis chamava a atenção. Eles sustentavam pobres, órfãos, idosos e presos.",
+    "reference": "Tertuliano, Apologético, 39"
+  },
+  {
+    "id": 713,
+    "question": "Que escrava foi martirizada em Cartago junto com Santa Perpétua, pouco depois de dar à luz?",
+    "options": [
+      "Santa Felicidade",
+      "Santa Blandina",
+      "Santa Inês",
+      "Santa Cecília"
+    ],
+    "answer": 0,
+    "explanation": "As duas morreram na arena em 203. O nome delas está na Oração Eucarística I da Missa.",
+    "reference": "Paixão de Perpétua e Felicidade"
+  }
+]

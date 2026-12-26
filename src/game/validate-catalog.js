@@ -1,3 +1,5 @@
+import { sourceCategories } from './catalog.js';
+
 // Devolve a lista de erros do catálogo; lista vazia quer dizer catálogo certo.
 export function validateCatalog(categories, collections) {
     const errors = [];
@@ -23,6 +25,7 @@ function checkCollection(id, { categories: members }, categories) {
     if (members.length === 0) return [`janela ${id}: sem temas`];
     if (members.length === 1) return [];
     const [whole, ...others] = members;
-    const missing = others.filter(member => !categories[whole].includes?.includes(member));
+    const covered = sourceCategories(whole, categories);
+    const missing = others.filter(member => !sourceCategories(member, categories).every(source => covered.includes(source)));
     return missing.length > 0 ? [`janela ${id}: o primeiro tema deve incluir ${missing.join(', ')}`] : [];
 }

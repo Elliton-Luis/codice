@@ -1,6 +1,6 @@
 .hud { display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 59rem; margin-inline: auto; font-weight: 700; }
 .hud:not(:has(> :not(.hidden))) { display: none; }
-.timer { display: flex; align-items: center; gap: 0.6rem; font: 700 max(18px, 2.2rem)/1 var(--title-font); color: var(--gold-light); }
+.timer { display: flex; align-items: center; gap: 0.6rem; font: 700 max(calc(18px * var(--floor)), 2.2rem)/1 var(--title-font); color: var(--gold-light); }
 .timer.warning { color: #FF9D8A; }
 .candle { width: 1.2rem; height: 2.4rem; }
 .time-bonus { color: #7FD3A3; animation: rise 1s ease-out both; }

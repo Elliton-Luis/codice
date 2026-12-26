@@ -1,0 +1,132 @@
+[
+  {
+    "id": 136,
+    "question": "Qual santa é conhecida como a Pequena Flor e Doutora da Igreja?",
+    "options": [
+      "Santa Teresinha do Menino Jesus",
+      "Santa Rita de Cássia",
+      "Santa Mônica",
+      "Santa Inês"
+    ],
+    "answer": 0,
+    "explanation": "Santa Teresinha de Lisieux, a Pequena Flor, é Doutora da Igreja por sua doutrina do caminho da infância espiritual.",
+    "reference": "História de uma Alma"
+  },
+  {
+    "id": 137,
+    "question": "Qual santo, bispo de Hipona, escreveu as Confissões?",
+    "options": [
+      "Santo Agostinho",
+      "Santo Ambrósio",
+      "São Jerônimo",
+      "São Gregório Magno"
+    ],
+    "answer": 0,
+    "explanation": "Santo Agostinho, bispo de Hipona, é um dos maiores Doutores da Igreja.",
+    "reference": "Confissões de Santo Agostinho"
+  },
+  {
+    "id": 204,
+    "question": "Qual papa do século XX, nascido na Polônia, é chamado de Papa da Família?",
+    "options": [
+      "São João Paulo II",
+      "São João XXIII",
+      "São Pio X",
+      "São Paulo VI"
+    ],
+    "answer": 0,
+    "explanation": "São João Paulo II dedicou grande parte de seu pontificado à defesa da família.",
+    "reference": "Familiaris Consortio"
+  },
+  {
+    "id": 547,
+    "question": "Antes de ser aclamado bispo de Milão, Santo Ambrósio exercia qual cargo no Império Romano?",
+    "options": [
+      "Centurião",
+      "Senador",
+      "Tribuno",
+      "Governador"
+    ],
+    "answer": 3,
+    "explanation": "Ambrósio era governador da região, ainda não batizado, quando foi aclamado bispo de Milão pelo povo, tornando-se depois Doutor da Igreja.",
+    "reference": "Vida de Santo Ambrósio"
+  },
+  {
+    "id": 548,
+    "question": "Segundo a tradição, São Jerônimo é frequentemente representado com um leão porque teria feito o quê?",
+    "options": [
+      "Domado um leão feroz em Roma",
+      "Retirado um espinho de sua pata",
+      "Cavalgado um leão até Belém",
+      "Sido alimentado por leões no deserto"
+    ],
+    "answer": 1,
+    "explanation": "A tradição narra que Jerônimo retirou um espinho da pata de um leão, que desde então o acompanhou no mosteiro de Belém.",
+    "reference": "Tradição da Igreja"
+  },
+  {
+    "id": 553,
+    "question": "Qual Doutor da Igreja, chamado de Doutor Universal, foi mestre de São Tomás de Aquino?",
+    "options": [
+      "São Boaventura",
+      "Santo Anselmo",
+      "Santo Alberto Magno",
+      "São Bernardo de Claraval"
+    ],
+    "answer": 2,
+    "explanation": "Santo Alberto Magno, dominicano alemão, foi mestre de São Tomás de Aquino e, pela vastidão de sua erudição, recebeu o título de Doutor Universal.",
+    "reference": "Vida de Santo Alberto Magno"
+  },
+  {
+    "id": 564,
+    "question": "Qual santo, no jardim, ouviu uma voz de criança que dizia 'Toma e lê' (tolle, lege) e, ao abrir a Bíblia, decidiu converter-se?",
+    "options": [
+      "São Justino",
+      "São Cipriano",
+      "Santo Agostinho",
+      "Santo Ambrósio"
+    ],
+    "answer": 2,
+    "explanation": "Nas Confissões, Agostinho relata que a voz 'tolle, lege' (toma e lê) o levou a abrir a Bíblia em Romanos, convertendo-se definitivamente à fé católica.",
+    "reference": "Confissões de Santo Agostinho, livro VIII, cap. 12"
+  },
+  {
+    "id": 565,
+    "question": "Qual santo, Doutor da Igreja e autor da Suma Teológica, foi proclamado padroeiro dos estudantes e das universidades católicas?",
+    "options": [
+      "Santo Anselmo",
+      "São Boaventura",
+      "Santo Alberto Magno",
+      "São Tomás de Aquino"
+    ],
+    "answer": 3,
+    "explanation": "São Tomás de Aquino foi proclamado padroeiro das escolas e universidades católicas, e o papa Leão XIII recomendou seu pensamento como modelo de estudo na Encíclica Aeterni Patris.",
+    "reference": "Encíclica Aeterni Patris (Leão XIII)"
+  },
+  {
+    "id": 566,
+    "question": "Qual santa carmelita, que nunca saiu do mosteiro de Lisieux, foi proclamada padroeira das missões junto com São Francisco Xavier?",
+    "options": [
+      "Santa Teresa de Ávila",
+      "Santa Teresa de Calcutá",
+      "Santa Teresinha do Menino Jesus",
+      "Santa Bernadete"
+    ],
+    "answer": 2,
+    "explanation": "Santa Teresinha do Menino Jesus, embora enclausurada, ofereceu sua vida pelas missões e por isso o papa Pio XI a declarou padroeira das missões, ao lado de São Francisco Xavier.",
+    "reference": "Decreto de Pio XI (1927)"
+  },
+  {
+    "id": 567,
+    "question": "Qual santa italiana, Doutora da Igreja, foi declarada copadroeira da Europa em 1999, junto com Santa Brígida da Suécia e Santa Teresa Benedita da Cruz?",
+    "options": [
+      "Santa Rosa de Lima",
+      "Santa Teresa de Ávila",
+      "Santa Teresinha do Menino Jesus",
+      "Santa Catarina de Sena"
+    ],
+    "answer": 3,
+    "explanation": "São João Paulo II declarou Santa Catarina de Sena copadroeira da Europa em 1999, ao lado de Santa Brígida da Suécia e de Santa Teresa Benedita da Cruz.",
+    "reference": "Carta apostólica de João Paulo II (1999)"
+  }
+]

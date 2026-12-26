@@ -1,0 +1,106 @@
+[
+  {
+    "id": 215,
+    "question": "Qual santo, chamado de Doutor da Graça, é o autor da obra A Cidade de Deus?",
+    "options": [
+      "Santo Agostinho",
+      "São Jerônimo",
+      "São Tomás de Aquino",
+      "Santo Ambrósio"
+    ],
+    "answer": 0,
+    "explanation": "Santo Agostinho escreveu A Cidade de Deus e as Confissões.",
+    "reference": "A Cidade de Deus"
+  },
+  {
+    "id": 222,
+    "question": "Qual santo, abade de Claraval, é chamado de Doutor Melífluo por sua doce pregação?",
+    "options": [
+      "São Bernardo de Claraval",
+      "Santo Anselmo",
+      "São Pedro Damião",
+      "São Bruno"
+    ],
+    "answer": 0,
+    "explanation": "São Bernardo, grande pregador medieval, foi proclamado Doutor da Igreja.",
+    "reference": "Vida de São Bernardo"
+  },
+  {
+    "id": 600,
+    "question": "Qual bispo de Genebra, Doutor da Igreja, escreveu a Filoteia (Introdução à Vida Devota), guia clássico de espiritualidade para os leigos?",
+    "options": [
+      "São Francisco de Sales",
+      "São Francisco de Assis",
+      "São Francisco Xavier",
+      "Santo Afonso de Ligório"
+    ],
+    "answer": 0,
+    "explanation": "São Francisco de Sales escreveu a Filoteia, obra que ensina a santidade na vida cotidiana, e é Doutor da Igreja.",
+    "reference": "Filoteia, Introdução à Vida Devota"
+  },
+  {
+    "id": 601,
+    "question": "Qual bispo de Alexandria, grande defensor da fé nicena contra o arianismo, escreveu a Vida de Santo Antão, obra que difundiu o ideal monástico?",
+    "options": [
+      "São Basílio Magno",
+      "São Gregório de Nazianzo",
+      "Santo Atanásio",
+      "São Cirilo de Alexandria"
+    ],
+    "answer": 2,
+    "explanation": "Santo Atanásio, bispo de Alexandria e defensor do Concílio de Niceia, escreveu a Vida de Santo Antão, fundamental para o monaquismo.",
+    "reference": "Vida de Santo Antão (Santo Atanásio)"
+  },
+  {
+    "id": 604,
+    "question": "Qual monge beneditino inglês, chamado de Venerável, escreveu a História Eclesiástica do Povo Inglês e é considerado Doutor da Igreja?",
+    "options": [
+      "São Bento",
+      "São Beda",
+      "Santo Anselmo",
+      "São Bonifácio"
+    ],
+    "answer": 1,
+    "explanation": "São Beda, o Venerável, monge de Jarrow, escreveu a História Eclesiástica do Povo Inglês e foi declarado Doutor da Igreja.",
+    "reference": "História Eclesiástica do Povo Inglês (São Beda)"
+  },
+  {
+    "id": 605,
+    "question": "Qual monge sírio, Doutor da Igreja, defendeu a veneração das imagens sagradas contra os iconoclastas em sua obra Sobre as Imagens Sagradas?",
+    "options": [
+      "São João Crisóstomo",
+      "São João Clímaco",
+      "São João Damasceno",
+      "São João da Cruz"
+    ],
+    "answer": 2,
+    "explanation": "São João Damasceno, monge do mosteiro de São Sabas, escreveu tratados em defesa da veneração das imagens na controvérsia iconoclasta.",
+    "reference": "Sobre as Imagens Sagradas (São João Damasceno)"
+  },
+  {
+    "id": 629,
+    "question": "Qual cardeal-arcebispo de Milão tornou-se o grande executor da reforma do Concílio de Trento, fundando seminários e convocando sínodos diocesanos?",
+    "options": [
+      "São Carlos Borromeu",
+      "São Roberto Belarmino",
+      "São Filipe Néri",
+      "São Pedro Canísio"
+    ],
+    "answer": 0,
+    "explanation": "Quando Trento mandou criar seminários para o clero, Borromeu, sobrinho de Pio IV, foi modelo de bispo reformador em Milão, visitou a diocese, fez catecismos e reorganizou a vida pastoral no fim do século XVI.",
+    "reference": "Concílio de Trento, Sessão XXIII (decreto sobre os seminários)"
+  },
+  {
+    "id": 634,
+    "question": "Qual bispo da Capadócia, Doutor da Igreja, escreveu regras de vida monástica que serviram de base ao monaquismo oriental e fundou um grande hospital junto à sua catedral?",
+    "options": [
+      "São Basílio Magno",
+      "São Gregório de Nissa",
+      "São João Crisóstomo",
+      "São Gregório Nazianzeno"
+    ],
+    "answer": 0,
+    "explanation": "Bispo de Cesareia, Basílio Magno redigiu as Grandes e as Pequenas Regras monásticas, defendeu a divindade do Espírito Santo e organizou a Basiliada, complexo de hospitais e abrigos que marcou a caridade da Igreja.",
+    "reference": "Grandes Regras de São Basílio Magno"
+  }
+]

@@ -1,0 +1,197 @@
+[
+  {
+    "id": 119,
+    "question": "Qual palavra grega, que significa testemunha, deu origem à palavra mártir?",
+    "options": [
+      "Mártys",
+      "Diákonos",
+      "Apóstolos",
+      "Epískopos"
+    ],
+    "answer": 0,
+    "explanation": "Mártir vem do grego \"mártys\", que significa testemunha: o mártir dá testemunho de Cristo com a própria vida.",
+    "reference": "Grego do Novo Testamento"
+  },
+  {
+    "id": 587,
+    "question": "Antes do martírio em Auschwitz, qual frei franciscano fundou em Roma, em 1917, a Milícia da Imaculada e depois publicou o jornal Cavaleiro da Imaculada?",
+    "options": [
+      "São Maximiliano Maria Kolbe",
+      "São Pio de Pietrelcina (Padre Pio)",
+      "São Leopoldo Mandić",
+      "São Félix de Cantalice"
+    ],
+    "answer": 0,
+    "explanation": "Kolbe, franciscano conventual, fundou a Milícia da Imaculada para consagrar as pessoas a Nossa Senhora e propagou essa espiritualidade pelo jornal Cavaleiro da Imaculada, antes de morrer mártir em 1941.",
+    "reference": "Escritos de São Maximiliano Maria Kolbe — fundação da Milícia da Imaculada (1917)"
+  },
+  {
+    "id": 588,
+    "question": "Qual carmelita, de origem judaica, filósofa e convertida ao catolicismo, foi declarada copadroeira da Europa em 1999, ao lado de Santa Brígida e Santa Catarina?",
+    "options": [
+      "Santa Teresa Benedita da Cruz (Edith Stein)",
+      "Santa Teresa de Ávila",
+      "Santa Teresinha do Menino Jesus",
+      "Santa Faustina Kowalska"
+    ],
+    "answer": 0,
+    "explanation": "Edith Stein, religiosa carmelita sob o nome de Teresa Benedita da Cruz, foi morta em Auschwitz em 1942; o Papa João Paulo II a elevou a copadroeira da Europa pela carta apostólica Spes aedificandi (1999).",
+    "reference": "São João Paulo II, carta apostólica Spes aedificandi (1999)"
+  },
+  {
+    "id": 589,
+    "question": "Qual sacerdote espanhol, fundador da Instituição Teresiana para a educação, foi fuzilado em Madrid em julho de 1936 durante a perseguição religiosa da guerra civil espanhola e canonizado em 2003?",
+    "options": [
+      "São Pedro Poveda",
+      "São Josemaría Escrivá",
+      "Beato Álvaro del Portillo",
+      "Santo Toríbio Romo"
+    ],
+    "answer": 0,
+    "explanation": "Pedro Poveda, criador da Instituição Teresiana, foi martirizado nos primeiros dias do terror revolucionário em Madrid (1936) e canonizado por São João Paulo II em maio de 2003, exemplo entre os mártires da guerra civil espanhola.",
+    "reference": "Vida de São Pedro Poveda; canonização (04/05/2003)"
+  },
+  {
+    "id": 592,
+    "question": "Qual monge inglês, de nome de batismo Winfrid, foi assassinado por pagãos na Frísia, em Dokkum, em 754, enquanto lia, depois de ter evangelizado a Germânia?",
+    "options": [
+      "São Bonifácio",
+      "Santo Ansgário",
+      "São Suitberto",
+      "São Patrício"
+    ],
+    "answer": 0,
+    "explanation": "Winfrid, que recebeu do Papa Gregório II o nome de Bonifácio, foi morto com companheiros por pagãos na Frísia em 754; sua vida é narrada na biografia escrita pelo monge Willibaldo ainda no século VIII.",
+    "reference": "Willibaldo, Vita Bonifatii (séc. VIII); Martirológio Romano, 5 de junho"
+  },
+  {
+    "id": 758,
+    "question": "Que santo catequista morreu queimado em Uganda, em 1886, com jovens da corte do rei Mwanga?",
+    "options": [
+      "São Damião de Molokai",
+      "São Carlos Lwanga",
+      "Santo Agostinho Zhao",
+      "São Frumêncio"
+    ],
+    "answer": 1,
+    "explanation": "Ele protegia os pajens dos abusos do rei e os preparou para o Batismo. São Paulo VI canonizou o grupo em 1964.",
+    "reference": "Martirológio Romano, 3 de junho"
+  },
+  {
+    "id": 759,
+    "question": "Quem foi o primeiro sacerdote nascido na Coreia, morto por causa da fé em 1846?",
+    "options": [
+      "Santo André Kim Taegon",
+      "São Paulo Miki",
+      "São Francisco Xavier",
+      "São Lourenço Ruiz"
+    ],
+    "answer": 0,
+    "explanation": "A Igreja coreana nasceu com leigos que conheceram a fé pelos livros. João Paulo II canonizou 103 mártires coreanos em 1984.",
+    "reference": "Martirológio Romano, 20 de setembro"
+  },
+  {
+    "id": 760,
+    "question": "Que arcebispo de Cantuária foi morto dentro da sua catedral, em 1170, por defender a liberdade da Igreja?",
+    "options": [
+      "Santo Anselmo",
+      "Santo Agostinho de Cantuária",
+      "São Dunstano",
+      "São Tomás Becket"
+    ],
+    "answer": 3,
+    "explanation": "Ele tinha sido amigo e chanceler do rei Henrique II. Quatro cavaleiros do rei o mataram diante do altar.",
+    "reference": "Martirológio Romano, 29 de dezembro"
+  },
+  {
+    "id": 761,
+    "question": "Que bispo e cardeal inglês morreu em 1535, poucos dias antes de São Tomás More, pela mesma razão?",
+    "options": [
+      "São Edmundo Campion",
+      "São Roberto Southwell",
+      "São João Fisher",
+      "São Cutberto Mayne"
+    ],
+    "answer": 2,
+    "explanation": "Ele não reconheceu o rei Henrique VIII como chefe da Igreja na Inglaterra. A Igreja celebra os dois juntos em 22 de junho.",
+    "reference": "Martirológio Romano, 22 de junho"
+  },
+  {
+    "id": 762,
+    "question": "Que bispo de Cartago, ao ouvir a sentença de morte em 258, respondeu \"Graças a Deus\"?",
+    "options": [
+      "Santo Agostinho",
+      "São Cipriano",
+      "Santo Optato",
+      "São Fulgêncio"
+    ],
+    "answer": 1,
+    "explanation": "Ele morreu na perseguição do imperador Valeriano. As atas do seu julgamento chegaram até nós.",
+    "reference": "Atas Proconsulares de São Cipriano"
+  },
+  {
+    "id": 763,
+    "question": "Que adolescente mexicano morreu em 1928, na perseguição religiosa, com vivas a Cristo Rei?",
+    "options": [
+      "São José Sánchez del Río",
+      "São Domingos Sávio",
+      "São João Diego",
+      "São Cristóbal Magallanes"
+    ],
+    "answer": 0,
+    "explanation": "Ele tinha 14 anos e se recusou a negar a fé. O papa Francisco o canonizou em 2016.",
+    "reference": "Martirológio Romano, 10 de fevereiro"
+  },
+  {
+    "id": 764,
+    "question": "Em que atual estado do Brasil morreram os santos mártires de Cunhaú e Uruaçu, em 1645?",
+    "options": [
+      "Pernambuco",
+      "Bahia",
+      "Maranhão",
+      "Rio Grande do Norte"
+    ],
+    "answer": 3,
+    "explanation": "Santo André de Soveral foi morto durante a Missa, com os fiéis. O papa Francisco canonizou os 30 mártires em 2017.",
+    "reference": "Canonização de 15 de outubro de 2017"
+  },
+  {
+    "id": 765,
+    "question": "Que bispo de Cracóvia foi morto em 1079, depois de repreender o rei Boleslau II?",
+    "options": [
+      "Santo Adalberto",
+      "São Casimiro",
+      "Santo Estanislau",
+      "São João Câncio"
+    ],
+    "answer": 2,
+    "explanation": "Ele é um dos padroeiros da Polônia. João Paulo II, também arcebispo de Cracóvia, falava muito dele.",
+    "reference": "Martirológio Romano, 11 de abril"
+  },
+  {
+    "id": 766,
+    "question": "Que arcebispo de rito bizantino morreu em Vitebsk, em 1623, por trabalhar pela unidade com Roma?",
+    "options": [
+      "São Vladimir",
+      "São Josafá",
+      "São Cirilo",
+      "Santo André Bobola"
+    ],
+    "answer": 1,
+    "explanation": "Pio XI dedicou a ele a encíclica \"Ecclesiam Dei\", nos 300 anos do seu martírio.",
+    "reference": "Pio XI, Ecclesiam Dei (1923)"
+  },
+  {
+    "id": 767,
+    "question": "O que as carmelitas de Compiègne faziam ao caminhar para a guilhotina, em 1794?",
+    "options": [
+      "Cantavam hinos",
+      "Jogavam flores",
+      "Liam a sentença",
+      "Guardavam silêncio"
+    ],
+    "answer": 0,
+    "explanation": "As dezesseis tinham oferecido a vida pela paz na França. O Terror terminou poucos dias depois.",
+    "reference": "Martirológio Romano, 17 de julho"
+  }
+]

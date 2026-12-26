@@ -1,0 +1,158 @@
+[
+  {
+    "id": 102,
+    "question": "Qual é a primeira Estação da Via-Sacra?",
+    "options": [
+      "Jesus é condenado à morte",
+      "Jesus recebe a cruz",
+      "Jesus cai pela primeira vez",
+      "Simão de Cirene ajuda Jesus"
+    ],
+    "answer": 0,
+    "explanation": "Na primeira estação, Pilatos condena Jesus à morte.",
+    "reference": "Via-Sacra"
+  },
+  {
+    "id": 120,
+    "question": "Qual mulher é saudada por Paulo como diaconisa da igreja de Cencréia?",
+    "options": [
+      "Febe",
+      "Priscila",
+      "Lídia",
+      "Júnia"
+    ],
+    "answer": 0,
+    "explanation": "Paulo saúda Febe, diaconisa da igreja de Cencréia, em Romanos.",
+    "reference": "Romanos 16:1-2"
+  },
+  {
+    "id": 126,
+    "question": "Qual palavra grega significa \"assembleia\" e deu origem ao nome Igreja?",
+    "options": [
+      "Ekklesia",
+      "Synagoga",
+      "Koinonia",
+      "Baptisma"
+    ],
+    "answer": 0,
+    "explanation": "Ekklesia, do grego, significa assembleia, origem do nome Igreja.",
+    "reference": "Grego do Novo Testamento"
+  },
+  {
+    "id": 187,
+    "question": "Qual dia os cristãos celebram a Ressurreição de Cristo?",
+    "options": [
+      "Domingo",
+      "Sábado",
+      "Sexta-feira",
+      "Segunda-feira"
+    ],
+    "answer": 0,
+    "explanation": "O Domingo é o dia do Senhor, memorial da Ressurreição.",
+    "reference": "Dies Domini"
+  },
+  {
+    "id": 286,
+    "question": "O que o Papa abre no início de um Ano Jubilar?",
+    "options": [
+      "A Porta Santa",
+      "A porta do Palácio",
+      "A cripta de São Pedro",
+      "O cofre do tesouro"
+    ],
+    "answer": 0,
+    "explanation": "No Ano Jubilar o Papa abre a Porta Santa, símbolo do perdão de Deus.",
+    "reference": "Bula de indição do jubileu"
+  },
+  {
+    "id": 287,
+    "question": "O que governa um bispo na Igreja Católica?",
+    "options": [
+      "Uma diocese",
+      "Uma paróquia",
+      "Uma ordem religiosa",
+      "Um seminário"
+    ],
+    "answer": 0,
+    "explanation": "O bispo é o pastor de uma diocese.",
+    "reference": "Catecismo 886"
+  },
+  {
+    "id": 288,
+    "question": "O que significa a palavra liturgia?",
+    "options": [
+      "Serviço público e culto de adoração a Deus",
+      "Estudo da Bíblia",
+      "Reunião dos fiéis em casa",
+      "Um canto gregoriano"
+    ],
+    "answer": 0,
+    "explanation": "Liturgia vem do grego leitourgia, o serviço público do povo de Deus.",
+    "reference": "Sacrosanctum Concilium 7"
+  },
+  {
+    "id": 768,
+    "question": "Em que dia começa o ano litúrgico?",
+    "options": [
+      "No dia 1º de janeiro",
+      "No primeiro domingo do Advento",
+      "No domingo de Páscoa",
+      "Na Quarta-feira de Cinzas"
+    ],
+    "answer": 1,
+    "explanation": "O ano da Igreja começa com a espera do Senhor e termina com a semana de Cristo Rei.",
+    "reference": "Normas Universais do Ano Litúrgico, 39"
+  },
+  {
+    "id": 769,
+    "question": "O que a Igreja celebra no Tríduo Pascal?",
+    "options": [
+      "A Paixão, a Morte e a Ressurreição do Senhor",
+      "O Nascimento, o Batismo e a Epifania do Senhor",
+      "A Ascensão, Pentecostes e a Santíssima Trindade",
+      "A Anunciação, a Visitação e a Assunção de Maria"
+    ],
+    "answer": 0,
+    "explanation": "Ele vai da Missa da Ceia do Senhor, na quinta-feira, até as Vésperas do domingo de Páscoa.",
+    "reference": "Normas Universais do Ano Litúrgico, 18-19"
+  },
+  {
+    "id": 770,
+    "question": "Em que domingos o sacerdote pode usar paramentos cor-de-rosa?",
+    "options": [
+      "No primeiro do Advento e no primeiro da Quaresma",
+      "No domingo de Páscoa e no de Pentecostes",
+      "No domingo de Ramos e no de Cristo Rei",
+      "No terceiro do Advento e no quarto da Quaresma"
+    ],
+    "answer": 3,
+    "explanation": "São os domingos \"Gaudete\" e \"Laetare\". Os dois nomes convidam à alegria no meio da espera.",
+    "reference": "Instrução Geral do Missal Romano, 346"
+  },
+  {
+    "id": 771,
+    "question": "Quantas são as obras de misericórdia?",
+    "options": [
+      "Dez: cinco corporais e cinco espirituais",
+      "Doze: uma para cada um dos apóstolos",
+      "Quatorze: sete corporais e sete espirituais",
+      "Sete: uma para cada um dos sacramentos"
+    ],
+    "answer": 2,
+    "explanation": "Dar de comer a quem tem fome é uma obra corporal. Consolar os aflitos é uma obra espiritual.",
+    "reference": "Catecismo da Igreja Católica, 2447"
+  },
+  {
+    "id": 772,
+    "question": "Quantos são os preceitos da Igreja no Catecismo?",
+    "options": [
+      "Três",
+      "Cinco",
+      "Sete",
+      "Doze"
+    ],
+    "answer": 1,
+    "explanation": "Eles pedem o mínimo: ir à Missa, confessar-se, comungar na Páscoa, jejuar e ajudar a Igreja.",
+    "reference": "Catecismo da Igreja Católica, 2041-2043"
+  }
+]

@@ -38,7 +38,25 @@ export function fulfillBank(route, questions) {
     return route.fulfill({ json: questions?.[level] ?? makeQuestions(level) });
 }
 
-export async function openGame(t, { storage = {}, questions, bankRoute, viewport, setup } = {}) {
+// Catálogo fixo: os testes não mudam quando o jogo ganha um tema.
+export const TEST_CATALOG = `
+for (const key of Object.keys(CATEGORIES)) delete CATEGORIES[key];
+for (const key of Object.keys(COLLECTIONS)) delete COLLECTIONS[key];
+for (const [key, label] of [['biblia', 'Bíblia'], ['santos', 'Santos'], ['concilios', 'Concílios'], ['igreja', 'Igreja']]) {
+    const look = { label, description: label, color: '#B07A22', symbol: 'cross' };
+    CATEGORIES[key] = { ...look, levels: ['easy', 'medium', 'hard'] };
+    COLLECTIONS[key] = { ...look, categories: [key] };
+}
+`;
+
+export async function useCatalog(page, code) {
+    await page.route('**/src/game/catalog.js', async (route) => {
+        const response = await route.fetch();
+        await route.fulfill({ response, body: `${await response.text()}\n${code}` });
+    });
+}
+
+export async function openGame(t, { realCatalog = false, storage = {}, questions, bankRoute, viewport, setup } = {}) {
     const context = await browser.newContext({ serviceWorkers: 'block', viewport: viewport ?? { width: 1280, height: 800 } });
     t.after(() => context.close());
     const page = await context.newPage();
@@ -60,6 +78,7 @@ export async function openGame(t, { storage = {}, questions, bankRoute, viewport
         bankRequests.push(new URL(route.request().url()).pathname);
         return bankRoute ? bankRoute(route) : fulfillBank(route, questions);
     });
+    if (!realCatalog) await useCatalog(page, TEST_CATALOG);
     await setup?.(page);
     const errors = [];
     page.on('pageerror', (error) => errors.push(error.message));
@@ -72,6 +91,8 @@ const MODE_BUTTONS = { facil: '.easy-btn', medio: '.medium-btn', dificil: '.hard
 
 export async function chooseMode(page, mode = 'facil', category = 'biblia') {
     await page.click(`.collection-btn[data-collection="${category}"]`);
+    // Com o catálogo do jogo, a janela abre antes a tela de temas.
+    if (await page.locator('#topic-selection').isVisible()) await page.click(`.category-btn[data-category="${category}"]`);
     await page.click(MODE_BUTTONS[mode]);
 }
 

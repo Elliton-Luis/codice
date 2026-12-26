@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "question": "Em qual capítulo do livro de Atos dos Apóstolos é narrada a visão de Pedro com um lençol cheio de animais descer do céu?",
+    "options": [
+      "Atos 2",
+      "Atos 8",
+      "Atos 10",
+      "Atos 15"
+    ],
+    "answer": 2,
+    "explanation": "Em Atos 10, Pedro tem a visão do lençol, que o preparou para pregar ao centurião Cornélio, marcando a expansão do evangelho.",
+    "reference": "Atos 10:9-16"
+  },
+  {
+    "id": 10,
+    "question": "Qual capítulo da Carta aos Hebreus é amplamente conhecido como a \"Galeria dos Heróis da Fé\", conceituando a fé e listando personagens do Antigo Testamento?",
+    "options": [
+      "Hebreus 4",
+      "Hebreus 10",
+      "Hebreus 11",
+      "Hebreus 12"
+    ],
+    "answer": 2,
+    "explanation": "Hebreus 11 define a fé como \"a certeza das coisas que se esperam\" e lista exemplos notáveis de homens e mulheres que viveram confiando em Deus.",
+    "reference": "Hebreus 11"
+  },
+  {
+    "id": 11,
+    "question": "Onde na Bíblia encontramos a visão de João descrevendo os \"novos céus e a nova terra\" e a Nova Jerusalém descendo do céu, adornada como uma noiva?",
+    "options": [
+      "Apocalipse 1",
+      "Apocalipse 12",
+      "Apocalipse 20",
+      "Apocalipse 21"
+    ],
+    "answer": 3,
+    "explanation": "Apocalipse 21 detalha a visão da restauração gloriosa de todas as coisas e a promessa definitiva de que Deus habitará para sempre com o seu povo.",
+    "reference": "Apocalipse 21:1-4"
+  },
+  {
+    "id": 58,
+    "question": "Quem acompanhou Paulo em sua primeira viagem missionária?",
+    "options": [
+      "Barnabé",
+      "Silas",
+      "Tito",
+      "Timóteo"
+    ],
+    "answer": 0,
+    "explanation": "Barnabé acompanhou Paulo na primeira viagem missionária.",
+    "reference": "Atos 13:2"
+  },
+  {
+    "id": 75,
+    "question": "Em qual ilha Paulo foi mordido por uma cobra sem sofrer mal?",
+    "options": [
+      "Malta",
+      "Creta",
+      "Chipre",
+      "Sardenha"
+    ],
+    "answer": 0,
+    "explanation": "Em Malta, Paulo foi mordido por uma víbora e nada sofreu.",
+    "reference": "Atos 28:3-6"
+  },
+  {
+    "id": 76,
+    "question": "Qual casal instruiu o pregador Apolo no caminho de Deus?",
+    "options": [
+      "Áquila e Priscila",
+      "Barnabé e Maria",
+      "Filipe e Lídia",
+      "Ananias e Safira"
+    ],
+    "answer": 0,
+    "explanation": "Áquila e Priscila instruíram Apolo em Éfeso.",
+    "reference": "Atos 18:26"
+  },
+  {
+    "id": 87,
+    "question": "Qual tribuno romano resgatou Paulo da multidão em Jerusalém?",
+    "options": [
+      "Lísias",
+      "Félix",
+      "Festo",
+      "Agripa"
+    ],
+    "answer": 0,
+    "explanation": "O tribuno Lísias interveio para salvar Paulo da multidão.",
+    "reference": "Atos 21:33"
+  },
+  {
+    "id": 91,
+    "question": "Qual evangelista escreveu também o livro dos Atos dos Apóstolos?",
+    "options": [
+      "Lucas",
+      "Marcos",
+      "Mateus",
+      "João"
+    ],
+    "answer": 0,
+    "explanation": "Lucas escreveu o Evangelho e os Atos dos Apóstolos.",
+    "reference": "Atos 1:1"
+  },
+  {
+    "id": 114,
+    "question": "Em qual cidade Paulo teve a visão do varão macedônio que o chamava?",
+    "options": [
+      "Trôade",
+      "Filipos",
+      "Éfeso",
+      "Atenas"
+    ],
+    "answer": 0,
+    "explanation": "Em Trôade, Paulo viu em visão um macedônio pedindo sua ajuda.",
+    "reference": "Atos 16:9"
+  },
+  {
+    "id": 125,
+    "question": "Em qual lugar os apóstolos receberam o Espírito Santo em Pentecostes?",
+    "options": [
+      "No Cenáculo em Jerusalém",
+      "No Monte das Oliveiras",
+      "No Templo",
+      "Em Cesaréia"
+    ],
+    "answer": 0,
+    "explanation": "No Cenáculo, o Espírito Santo desceu sobre os apóstolos em Pentecostes.",
+    "reference": "Atos 2:1-4"
+  },
+  {
+    "id": 437,
+    "question": "Qual discípulo, em Damasco, batizou Saulo após sua conversão no caminho?",
+    "options": [
+      "Ananias",
+      "Barnabé",
+      "Filipe",
+      "Silas"
+    ],
+    "answer": 0,
+    "explanation": "O Senhor enviou Ananias a Saulo, que impôs-lhe as mãos, devolveu-lhe a vista e o batizou em Damasco.",
+    "reference": "Atos 9:17-18"
+  }
+]

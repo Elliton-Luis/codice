@@ -1,44 +1,5 @@
 [
   {
-    "id": 97,
-    "question": "Qual dogma afirma que Maria foi preservada do pecado original desde a sua concepção?",
-    "options": [
-      "Imaculada Conceição",
-      "Assunção",
-      "Maternidade Divina",
-      "Virgindade Perpétua"
-    ],
-    "answer": 0,
-    "explanation": "A Imaculada Conceição foi definida em 1854 pelo Papa Pio IX.",
-    "reference": "Ineffabilis Deus"
-  },
-  {
-    "id": 98,
-    "question": "Qual dogma define que Maria foi elevada ao céu em corpo e alma?",
-    "options": [
-      "Assunção de Maria",
-      "Imaculada Conceição",
-      "Medianeira de todas as graças",
-      "Corredentora"
-    ],
-    "answer": 0,
-    "explanation": "O dogma da Assunção foi proclamado em 1950 por Pio XII.",
-    "reference": "Munificentissimus Deus"
-  },
-  {
-    "id": 119,
-    "question": "Qual palavra grega, que significa testemunha, deu origem à palavra mártir?",
-    "options": [
-      "Mártys",
-      "Diákonos",
-      "Apóstolos",
-      "Epískopos"
-    ],
-    "answer": 0,
-    "explanation": "Mártir vem do grego \"mártys\", que significa testemunha: o mártir dá testemunho de Cristo com a própria vida.",
-    "reference": "Grego do Novo Testamento"
-  },
-  {
     "id": 149,
     "question": "Qual Doutor da Igreja é chamado de Doutor Angélico?",
     "options": [
@@ -102,19 +63,6 @@
     "answer": 0,
     "explanation": "São João XXIII, o Papa Bom, convocou o Concílio Vaticano II em 1959.",
     "reference": "Gaudet Mater Ecclesia"
-  },
-  {
-    "id": 154,
-    "question": "Qual bispo evangelizador da Irlanda explicava a Trindade com um trevo?",
-    "options": [
-      "São Patrício",
-      "São Columbano",
-      "São Beda",
-      "São Bonifácio"
-    ],
-    "answer": 0,
-    "explanation": "São Patrício, apóstolo da Irlanda, usava o trevo de três folhas para falar da Santíssima Trindade.",
-    "reference": "Confissão de São Patrício"
   },
   {
     "id": 155,
@@ -193,45 +141,6 @@
     "answer": 0,
     "explanation": "São Gregório Magno, papa e Doutor, escreveu a Regra Pastoral.",
     "reference": "Regra Pastoral"
-  },
-  {
-    "id": 228,
-    "question": "Qual terciária dominicana do Peru foi a primeira pessoa nascida nas Américas a ser canonizada?",
-    "options": [
-      "Santa Rosa de Lima",
-      "Santa Teresa de Los Andes",
-      "Santa Mariana de Jesus",
-      "Santa Catarina Tekakwitha"
-    ],
-    "answer": 0,
-    "explanation": "Santa Rosa de Lima, terciária dominicana, foi canonizada em 1671 pelo Papa Clemente X.",
-    "reference": "Vida de Santa Rosa de Lima"
-  },
-  {
-    "id": 229,
-    "question": "Qual santo, com seu irmão Metódio, evangelizou os eslavos e criou um alfabeto próprio?",
-    "options": [
-      "São Cirilo",
-      "São Venceslau",
-      "Santo Adalberto",
-      "São Ruperto"
-    ],
-    "answer": 0,
-    "explanation": "São Cirilo e São Metódio, apóstolos dos eslavos, criaram o alfabeto glagolítico.",
-    "reference": "Vida de São Cirilo"
-  },
-  {
-    "id": 230,
-    "question": "Qual santo português, fundador da Ordem Hospitaleira, é o padroeiro dos doentes e dos hospitais?",
-    "options": [
-      "São João de Deus",
-      "São João da Mata",
-      "São João Batista",
-      "São João Berchmans"
-    ],
-    "answer": 0,
-    "explanation": "São João de Deus dedicou a vida ao cuidado dos enfermos.",
-    "reference": "Vida de São João de Deus"
   },
   {
     "id": 231,
@@ -429,84 +338,6 @@
     "reference": "Beda, História Eclesiástica do Povo Inglês, livro I, cap. 23ss"
   },
   {
-    "id": 584,
-    "question": "Qual rainha de Portugal, esposa de D. Dinis e terciária franciscana, foi venerada como Rainha Santa e ficou conhecida por suas intervenções de paz no reino?",
-    "options": [
-      "Santa Isabel de Portugal",
-      "Santa Isabel da Hungria",
-      "Santa Edviges da Polônia",
-      "Santa Margarida da Escócia"
-    ],
-    "answer": 0,
-    "explanation": "Isabel de Aragão, casada com D. Dinis de Portugal, dedicou-se aos pobres e à pacificação do reino, inclusive entre o marido e o filho; viúva, entrou para as Clarissas e morreu em Estremoz em 1336.",
-    "reference": "Vida de Santa Isabel de Portugal; Martirológio Romano, 4 de julho"
-  },
-  {
-    "id": 585,
-    "question": "Qual monja beneditina do mosteiro de Helfta, chamada Gertrudes, a Grande, é uma das grandes místicas do Sagrado Coração e autora do Mensageiro do Amor Divino?",
-    "options": [
-      "Santa Gertrudes de Helfta",
-      "Santa Hildegarda de Bingen",
-      "Santa Matilde de Hackeborn",
-      "Santa Ângela de Foligno"
-    ],
-    "answer": 0,
-    "explanation": "Gertrudes de Helfta (1256-1302) deixou o Legatus divinae pietatis (Mensageiro do Amor Divino), que narra suas experiências místicas e difundiu a devoção ao Sagrado Coração de Jesus.",
-    "reference": "Santa Gertrudes de Helfta, Legatus divinae pietatis"
-  },
-  {
-    "id": 586,
-    "question": "Qual rei da França, canonizado em 1297, mandou construir a Sainte-Chapelle em Paris para guardar a Coroa de Espinhos e morreu de doença em Túnis durante a cruzada, em 1270?",
-    "options": [
-      "São Luís IX",
-      "São Fernando III de Castela",
-      "Santo Estêvão da Hungria",
-      "Santo Henrique II"
-    ],
-    "answer": 0,
-    "explanation": "Luís IX comprou de Bizâncio relíquias da Paixão, incluindo a Coroa de Espinhos, e ergueu a Sainte-Chapelle para abrigá-las; adoeceu e morreu diante de Túnis em 1270, na segunda cruzada que empreendera.",
-    "reference": "Jean de Joinville, Vida de São Luís; Martirológio Romano, 25 de agosto"
-  },
-  {
-    "id": 587,
-    "question": "Antes do martírio em Auschwitz, qual frei franciscano fundou em Roma, em 1917, a Milícia da Imaculada e depois publicou o jornal Cavaleiro da Imaculada?",
-    "options": [
-      "São Maximiliano Maria Kolbe",
-      "São Pio de Pietrelcina (Padre Pio)",
-      "São Leopoldo Mandić",
-      "São Félix de Cantalice"
-    ],
-    "answer": 0,
-    "explanation": "Kolbe, franciscano conventual, fundou a Milícia da Imaculada para consagrar as pessoas a Nossa Senhora e propagou essa espiritualidade pelo jornal Cavaleiro da Imaculada, antes de morrer mártir em 1941.",
-    "reference": "Escritos de São Maximiliano Maria Kolbe — fundação da Milícia da Imaculada (1917)"
-  },
-  {
-    "id": 588,
-    "question": "Qual carmelita, de origem judaica, filósofa e convertida ao catolicismo, foi declarada copadroeira da Europa em 1999, ao lado de Santa Brígida e Santa Catarina?",
-    "options": [
-      "Santa Teresa Benedita da Cruz (Edith Stein)",
-      "Santa Teresa de Ávila",
-      "Santa Teresinha do Menino Jesus",
-      "Santa Faustina Kowalska"
-    ],
-    "answer": 0,
-    "explanation": "Edith Stein, religiosa carmelita sob o nome de Teresa Benedita da Cruz, foi morta em Auschwitz em 1942; o Papa João Paulo II a elevou a copadroeira da Europa pela carta apostólica Spes aedificandi (1999).",
-    "reference": "São João Paulo II, carta apostólica Spes aedificandi (1999)"
-  },
-  {
-    "id": 589,
-    "question": "Qual sacerdote espanhol, fundador da Instituição Teresiana para a educação, foi fuzilado em Madrid em julho de 1936 durante a perseguição religiosa da guerra civil espanhola e canonizado em 2003?",
-    "options": [
-      "São Pedro Poveda",
-      "São Josemaría Escrivá",
-      "Beato Álvaro del Portillo",
-      "Santo Toríbio Romo"
-    ],
-    "answer": 0,
-    "explanation": "Pedro Poveda, criador da Instituição Teresiana, foi martirizado nos primeiros dias do terror revolucionário em Madrid (1936) e canonizado por São João Paulo II em maio de 2003, exemplo entre os mártires da guerra civil espanhola.",
-    "reference": "Vida de São Pedro Poveda; canonização (04/05/2003)"
-  },
-  {
     "id": 590,
     "question": "Qual papa, no século IX, recebeu em Roma os irmãos Cirilo e Metódio e aprovou o uso da língua eslava na liturgia com o alfabeto por eles criado?",
     "options": [
@@ -518,31 +349,5 @@
     "answer": 0,
     "explanation": "Segundo a Vida de Cirilo, o Papa Adriano II aprovou os livros litúrgicos eslavos, ordenou Metódio ao presbiterado e autorizou a celebração nessa língua, contra os que sustentavam apenas o latim, o grego e o hebraico.",
     "reference": "Vida de São Cirilo (Vita Cyrilli, séc. IX)"
-  },
-  {
-    "id": 591,
-    "question": "Antes de evangelizar a Irlanda, qual santo fora capturado aos dezesseis anos por piratas irlandeses e passou seis anos como escravo pastor, experiência decisiva em sua vocação?",
-    "options": [
-      "São Patrício",
-      "São Columbano",
-      "Santo Aidano",
-      "São Niniano"
-    ],
-    "answer": 0,
-    "explanation": "Na Confissão, São Patrício narra ter sido levado cativo ainda adolescente para a Irlanda, onde pastoreou rebanhos e descobriu a oração; fugiu, tornou-se sacerdote e voltou à ilha como missionário ainda no século V.",
-    "reference": "São Patrício, Confissão (Confessio, séc. V)"
-  },
-  {
-    "id": 592,
-    "question": "Qual monge inglês, de nome de batismo Winfrid, foi assassinado por pagãos na Frísia, em Dokkum, em 754, enquanto lia, depois de ter evangelizado a Germânia?",
-    "options": [
-      "São Bonifácio",
-      "Santo Ansgário",
-      "São Suitberto",
-      "São Patrício"
-    ],
-    "answer": 0,
-    "explanation": "Winfrid, que recebeu do Papa Gregório II o nome de Bonifácio, foi morto com companheiros por pagãos na Frísia em 754; sua vida é narrada na biografia escrita pelo monge Willibaldo ainda no século VIII.",
-    "reference": "Willibaldo, Vita Bonifatii (séc. VIII); Martirológio Romano, 5 de junho"
   }
 ]

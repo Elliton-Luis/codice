@@ -1,0 +1,106 @@
+[
+  {
+    "id": 154,
+    "question": "Qual bispo evangelizador da Irlanda explicava a Trindade com um trevo?",
+    "options": [
+      "São Patrício",
+      "São Columbano",
+      "São Beda",
+      "São Bonifácio"
+    ],
+    "answer": 0,
+    "explanation": "São Patrício, apóstolo da Irlanda, usava o trevo de três folhas para falar da Santíssima Trindade.",
+    "reference": "Confissão de São Patrício"
+  },
+  {
+    "id": 228,
+    "question": "Qual terciária dominicana do Peru foi a primeira pessoa nascida nas Américas a ser canonizada?",
+    "options": [
+      "Santa Rosa de Lima",
+      "Santa Teresa de Los Andes",
+      "Santa Mariana de Jesus",
+      "Santa Catarina Tekakwitha"
+    ],
+    "answer": 0,
+    "explanation": "Santa Rosa de Lima, terciária dominicana, foi canonizada em 1671 pelo Papa Clemente X.",
+    "reference": "Vida de Santa Rosa de Lima"
+  },
+  {
+    "id": 229,
+    "question": "Qual santo, com seu irmão Metódio, evangelizou os eslavos e criou um alfabeto próprio?",
+    "options": [
+      "São Cirilo",
+      "São Venceslau",
+      "Santo Adalberto",
+      "São Ruperto"
+    ],
+    "answer": 0,
+    "explanation": "São Cirilo e São Metódio, apóstolos dos eslavos, criaram o alfabeto glagolítico.",
+    "reference": "Vida de São Cirilo"
+  },
+  {
+    "id": 230,
+    "question": "Qual santo português, fundador da Ordem Hospitaleira, é o padroeiro dos doentes e dos hospitais?",
+    "options": [
+      "São João de Deus",
+      "São João da Mata",
+      "São João Batista",
+      "São João Berchmans"
+    ],
+    "answer": 0,
+    "explanation": "São João de Deus dedicou a vida ao cuidado dos enfermos.",
+    "reference": "Vida de São João de Deus"
+  },
+  {
+    "id": 584,
+    "question": "Qual rainha de Portugal, esposa de D. Dinis e terciária franciscana, foi venerada como Rainha Santa e ficou conhecida por suas intervenções de paz no reino?",
+    "options": [
+      "Santa Isabel de Portugal",
+      "Santa Isabel da Hungria",
+      "Santa Edviges da Polônia",
+      "Santa Margarida da Escócia"
+    ],
+    "answer": 0,
+    "explanation": "Isabel de Aragão, casada com D. Dinis de Portugal, dedicou-se aos pobres e à pacificação do reino, inclusive entre o marido e o filho; viúva, entrou para as Clarissas e morreu em Estremoz em 1336.",
+    "reference": "Vida de Santa Isabel de Portugal; Martirológio Romano, 4 de julho"
+  },
+  {
+    "id": 585,
+    "question": "Qual monja beneditina do mosteiro de Helfta, chamada Gertrudes, a Grande, é uma das grandes místicas do Sagrado Coração e autora do Mensageiro do Amor Divino?",
+    "options": [
+      "Santa Gertrudes de Helfta",
+      "Santa Hildegarda de Bingen",
+      "Santa Matilde de Hackeborn",
+      "Santa Ângela de Foligno"
+    ],
+    "answer": 0,
+    "explanation": "Gertrudes de Helfta (1256-1302) deixou o Legatus divinae pietatis (Mensageiro do Amor Divino), que narra suas experiências místicas e difundiu a devoção ao Sagrado Coração de Jesus.",
+    "reference": "Santa Gertrudes de Helfta, Legatus divinae pietatis"
+  },
+  {
+    "id": 586,
+    "question": "Qual rei da França, canonizado em 1297, mandou construir a Sainte-Chapelle em Paris para guardar a Coroa de Espinhos e morreu de doença em Túnis durante a cruzada, em 1270?",
+    "options": [
+      "São Luís IX",
+      "São Fernando III de Castela",
+      "Santo Estêvão da Hungria",
+      "Santo Henrique II"
+    ],
+    "answer": 0,
+    "explanation": "Luís IX comprou de Bizâncio relíquias da Paixão, incluindo a Coroa de Espinhos, e ergueu a Sainte-Chapelle para abrigá-las; adoeceu e morreu diante de Túnis em 1270, na segunda cruzada que empreendera.",
+    "reference": "Jean de Joinville, Vida de São Luís; Martirológio Romano, 25 de agosto"
+  },
+  {
+    "id": 591,
+    "question": "Antes de evangelizar a Irlanda, qual santo fora capturado aos dezesseis anos por piratas irlandeses e passou seis anos como escravo pastor, experiência decisiva em sua vocação?",
+    "options": [
+      "São Patrício",
+      "São Columbano",
+      "Santo Aidano",
+      "São Niniano"
+    ],
+    "answer": 0,
+    "explanation": "Na Confissão, São Patrício narra ter sido levado cativo ainda adolescente para a Irlanda, onde pastoreou rebanhos e descobriu a oração; fugiu, tornou-se sacerdote e voltou à ilha como missionário ainda no século V.",
+    "reference": "São Patrício, Confissão (Confessio, séc. V)"
+  }
+]

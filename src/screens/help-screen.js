@@ -1,4 +1,4 @@
-import { CATEGORIES } from '../game/catalog.js';
+import { COLLECTIONS } from '../game/catalog.js';
 import { showScreen } from './screen-switch.js';
 
 export function createHelpScreen({ onBack }) {
@@ -9,7 +9,7 @@ export function createHelpScreen({ onBack }) {
 }
 
 function fillCategoryNames(container) {
-    const labels = Object.values(CATEGORIES).map(category => category.label);
+    const labels = Object.values(COLLECTIONS).map(collection => collection.label);
     labels.forEach((label, index) => {
         const name = document.createElement('b');
         name.textContent = label;

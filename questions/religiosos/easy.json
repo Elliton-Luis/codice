@@ -1,0 +1,483 @@
+[
+  {
+    "id": 134,
+    "question": "Qual santo é conhecido como o padroeiro dos animais e da criação?",
+    "options": [
+      "São Francisco de Assis",
+      "Santo Antônio",
+      "São Jorge",
+      "São Bento"
+    ],
+    "answer": 0,
+    "explanation": "São Francisco de Assis é venerado como padroeiro dos animais e da ecologia, por seu amor a toda a criação.",
+    "reference": "Cântico das Criaturas"
+  },
+  {
+    "id": 135,
+    "question": "Qual santo é famoso pela pregação aos peixes, em Rimini?",
+    "options": [
+      "Santo Antônio de Pádua",
+      "São Domingos",
+      "São Nicolau",
+      "São Boaventura"
+    ],
+    "answer": 0,
+    "explanation": "Santo Antônio, grande pregador, é lembrado pelo episódio em que pregou aos peixes em Rimini.",
+    "reference": "Vida de Santo Antônio"
+  },
+  {
+    "id": 138,
+    "question": "Qual santo beneditino é chamado de pai do monaquismo ocidental?",
+    "options": [
+      "São Bento de Núrsia",
+      "São Francisco de Assis",
+      "São Domingos",
+      "São Inácio de Loyola"
+    ],
+    "answer": 0,
+    "explanation": "São Bento de Núrsia fundou o mosteiro de Monte Cassino e escreveu a Regra que organizou o monaquismo ocidental.",
+    "reference": "Regra de São Bento"
+  },
+  {
+    "id": 140,
+    "question": "Qual santa espanhola reformou o Carmelo e fundou as Carmelitas Descalças?",
+    "options": [
+      "Santa Teresa de Ávila",
+      "Santa Terezinha",
+      "Santa Teresa de Calcutá",
+      "Santa Brígida"
+    ],
+    "answer": 0,
+    "explanation": "Santa Teresa de Ávila, Doutora da Igreja, reformou o Carmelo no século XVI.",
+    "reference": "Livro da Vida"
+  },
+  {
+    "id": 202,
+    "question": "Qual santa fundou as Missionárias da Caridade e dedicou a vida aos pobres de Calcutá?",
+    "options": [
+      "Santa Teresa de Calcutá",
+      "Santa Luísa de Marillac",
+      "Santa Clara",
+      "Santa Rosa de Lima"
+    ],
+    "answer": 0,
+    "explanation": "Santa Teresa de Calcutá serviu os mais pobres na Índia e foi canonizada em 2016.",
+    "reference": "Vida de Santa Teresa de Calcutá"
+  },
+  {
+    "id": 205,
+    "question": "Qual santo fundou a Congregação Salesiana para a educação dos jovens?",
+    "options": [
+      "São João Bosco",
+      "São Domingos Sávio",
+      "São Luís Gonzaga",
+      "São João Batista de la Salle"
+    ],
+    "answer": 0,
+    "explanation": "Dom Bosco dedicou a vida à formação cristã da juventude.",
+    "reference": "Vida de Dom Bosco"
+  },
+  {
+    "id": 206,
+    "question": "Qual santo, bispo de Tours, partilhou seu manto com um mendigo?",
+    "options": [
+      "São Martinho de Tours",
+      "São Nicolau",
+      "São Bento",
+      "São Remígio"
+    ],
+    "answer": 0,
+    "explanation": "São Martinho dividiu seu manto com um pobre e depois viu Cristo em sonho.",
+    "reference": "Vida de São Martinho"
+  },
+  {
+    "id": 207,
+    "question": "Qual santo é invocado para encontrar objetos perdidos?",
+    "options": [
+      "Santo Antônio de Pádua",
+      "São Cristóvão",
+      "São Judas Tadeu",
+      "São Rafael"
+    ],
+    "answer": 0,
+    "explanation": "A devoção popular invoca Santo Antônio para achar o que foi perdido.",
+    "reference": "Devoção popular"
+  },
+  {
+    "id": 210,
+    "question": "Qual santo é chamado de Apóstolo da Alemanha?",
+    "options": [
+      "São Bonifácio",
+      "São Pedro Canísio",
+      "São Norberto",
+      "São Ruperto"
+    ],
+    "answer": 0,
+    "explanation": "São Bonifácio evangelizou a Germânia no século VIII e organizou a Igreja local.",
+    "reference": "Vida de São Bonifácio"
+  },
+  {
+    "id": 211,
+    "question": "Qual santo eremita do deserto do Egito é considerado o pai do monaquismo cristão?",
+    "options": [
+      "Santo Antão",
+      "São Pacômio",
+      "São Simeão Estilita",
+      "São Macário"
+    ],
+    "answer": 0,
+    "explanation": "Santo Antão, com sua vida de oração e penitência, inspirou o monaquismo.",
+    "reference": "Vida de Santo Antão"
+  },
+  {
+    "id": 505,
+    "question": "Qual santa brasileira, nascida em Salvador (BA) e conhecida como 'o anjo bom da Bahia', dedicou a vida aos pobres e doentes e deu origem às Obras Sociais Irmã Dulce?",
+    "options": [
+      "Santa Dulce dos Pobres",
+      "Santa Paulina",
+      "Santa Efigênia",
+      "Santa Apolônia"
+    ],
+    "answer": 0,
+    "explanation": "Irmã Dulce dedicou-se aos pobres e doentes de Salvador, dando origem às Obras Sociais Irmã Dulce, e foi canonizada pelo Papa Francisco em 2019.",
+    "reference": "Canonização de Santa Dulce dos Pobres (Papa Francisco, 2019); Congregação das Irmãs Missionárias da Imaculada Conceição da Mãe de Deus"
+  },
+  {
+    "id": 506,
+    "question": "Qual santo brasileiro, natural de Guaratinguetá (SP), autor da devoção dos papeizinhos de oração chamados pílulas de Frei Galvão e fundador do Mosteiro da Luz, em São Paulo?",
+    "options": [
+      "São Frei Galvão",
+      "São José de Anchieta",
+      "São João de Deus",
+      "São Camilo de Léllis"
+    ],
+    "answer": 0,
+    "explanation": "Antônio de Sant'Anna Galvão, frade franciscano, criou a devoção das pílulas de Frei Galvão e fundou o Mosteiro da Luz; foi canonizado pelo Papa Bento XVI em 2007.",
+    "reference": "Canonização de Frei Galvão (Bento XVI, 2007); Arquidiocese de São Paulo"
+  },
+  {
+    "id": 507,
+    "question": "Qual santa, nascida na Itália e radicada no Brasil, fundou a Congregação das Irmãzinhas da Imaculada Conceição para servir aos pobres e doentes?",
+    "options": [
+      "Santa Dulce dos Pobres",
+      "Santa Paulina",
+      "Santa Teresinha do Menino Jesus",
+      "Santa Bernadete"
+    ],
+    "answer": 1,
+    "explanation": "Amábile Lúcia Visintainer, a Santa Paulina, veio da Itália para o Brasil ainda criança e fundou as Irmãzinhas da Imaculada Conceição, dedicadas ao serviço dos pobres, idosos e doentes.",
+    "reference": "Canonização de Santa Paulina (João Paulo II, 2002)"
+  },
+  {
+    "id": 508,
+    "question": "Qual jesuíta espanhol, chamado 'Apóstolo do Brasil', escreveu a primeira gramática da língua tupi e participou da fundação da cidade de São Paulo?",
+    "options": [
+      "São José de Anchieta",
+      "São Francisco Xavier",
+      "Santo Inácio de Loyola",
+      "São Pedro Claver"
+    ],
+    "answer": 0,
+    "explanation": "José de Anchieta evangelizou o Brasil no século XVI, escreveu a Arte de Gramática da Língua Mais Usada na Costa do Brasil e, com Manoel da Nóbrega, ajudou a fundar São Paulo em 1554.",
+    "reference": "Canonização de São José de Anchieta (Papa Francisco, 2014); Arte de Gramática da Língua Mais Usada na Costa do Brasil"
+  },
+  {
+    "id": 510,
+    "question": "Qual santa, seguidora de São Francisco de Assis, fundou a Ordem das Clarissas, dedicada à pobreza e à vida contemplativa?",
+    "options": [
+      "Santa Clara de Assis",
+      "Santa Ângela de Mérici",
+      "Santa Coleta",
+      "Santa Beatriz da Silva"
+    ],
+    "answer": 0,
+    "explanation": "Santa Clara, discípula de São Francisco, fundou a Ordem das Clarissas (Pobres Senhoras) e viveu em total pobreza no mosteiro de São Damião, em Assis.",
+    "reference": "Regra de Santa Clara (aprovada por Inocêncio IV, 1253)"
+  },
+  {
+    "id": 513,
+    "question": "Qual bispo do século IV, generoso para com os pobres e as crianças, inspirou a figura do Papai Noel?",
+    "options": [
+      "São Nicolau",
+      "São Martinho de Tours",
+      "São Vicente de Paulo",
+      "São Luís Gonzaga"
+    ],
+    "answer": 0,
+    "explanation": "São Nicolau, bispo de Mira, ficou célebre por doar secretamente esmolas e presentes às crianças; sua bondade deu origem ao Santa Claus, o Papai Noel.",
+    "reference": "Martirológio Romano; tradição da Igreja"
+  },
+  {
+    "id": 517,
+    "question": "Qual santa polonesa, apóstola da Divina Misericórdia, registrou em seu Diário as revelações de Jesus sobre a devoção à sua Misericórdia?",
+    "options": [
+      "Santa Faustina Kowalska",
+      "Santa Teresa de Calcutá",
+      "Santa Edwiges",
+      "Santa Joana d'Arc"
+    ],
+    "answer": 0,
+    "explanation": "Santa Faustina recebeu revelações de Jesus sobre a Divina Misericórdia, pedindo a imagem 'Jesus, eu confio em Vós' e a festa da Misericórdia; João Paulo II proclamou a festa litúrgica.",
+    "reference": "Diário de Santa Faustina Kowalska"
+  },
+  {
+    "id": 518,
+    "question": "Qual jovem francesa recebeu as aparições de Nossa Senhora na gruta de Lourdes, em 1858?",
+    "options": [
+      "Santa Bernadete Soubirous",
+      "Santa Teresinha do Menino Jesus",
+      "Santa Joana d'Arc",
+      "Santa Margarida Maria"
+    ],
+    "answer": 0,
+    "explanation": "Maria Bernarda Soubirous, a Santa Bernadete, teve dezoito aparições de Nossa Senhora na gruta de Massabielle, em Lourdes, onde a Virgem se apresentou como a Imaculada Conceição.",
+    "reference": "Aparições de Lourdes (1858); Santuário de Nossa Senhora de Lourdes"
+  },
+  {
+    "id": 522,
+    "question": "Qual imagem mariana, padroeira do Brasil, foi encontrada em 1717 nas águas do rio Paraíba do Sul por três pescadores?",
+    "options": [
+      "Nossa Senhora Aparecida",
+      "Nossa Senhora de Fátima",
+      "Nossa Senhora de Guadalupe",
+      "Nossa Senhora do Rocio"
+    ],
+    "answer": 0,
+    "explanation": "A imagem de Nossa Senhora da Conceição foi achada no rio Paraíba do Sul pelos pescadores Domingos Garcia, João Alves e Filipe Pedroso, dando origem ao título de Nossa Senhora Aparecida; Pio XI a declarou Padroeira do Brasil em 1930.",
+    "reference": "História do Santuário Nacional de Aparecida (1717); Pio XI, 1930"
+  },
+  {
+    "id": 527,
+    "question": "Qual era o nome de batismo de São Francisco de Assis?",
+    "options": [
+      "João",
+      "Pedro",
+      "Tiago",
+      "André"
+    ],
+    "answer": 0,
+    "explanation": "Francisco de Assis foi batizado com o nome de Giovanni, João, e recebeu o apelido Francisco por causa dos negócios do pai com a França.",
+    "reference": "Vida de São Francisco (Tomás de Celano)"
+  },
+  {
+    "id": 528,
+    "question": "Santo Antônio de Pádua, também chamado de Santo Antônio de Lisboa, nasceu em qual cidade portuguesa?",
+    "options": [
+      "Coimbra",
+      "Lisboa",
+      "Pádua",
+      "Porto"
+    ],
+    "answer": 1,
+    "explanation": "Ele nasceu em Lisboa como Fernando de Bulhões; o nome 'de Pádua' vem da cidade italiana onde faleceu e é muito venerado.",
+    "reference": "Vida de Santo Antônio"
+  },
+  {
+    "id": 532,
+    "question": "Antes de ingressar no convento das agostinianas em Cássia, Santa Rita foi o quê?",
+    "options": [
+      "Religiosa desde a infância",
+      "Eremita no deserto",
+      "Casada e mãe de filhos",
+      "Viúva que nunca se casou"
+    ],
+    "answer": 2,
+    "explanation": "Santa Rita de Cássia foi casada com Paulo Mancini, teve filhos e, após o assassinato do marido, entrou para o convento.",
+    "reference": "Vida de Santa Rita"
+  },
+  {
+    "id": 546,
+    "question": "Qual santo franciscano, nascido na Sicília, é conhecido como o padroeiro dos cozinheiros?",
+    "options": [
+      "São Boaventura",
+      "São Bernardino",
+      "São Fidélis",
+      "São Benedito"
+    ],
+    "answer": 3,
+    "explanation": "São Benedito, religioso franciscano que trabalhou na cozinha do convento, é o padroeiro dos cozinheiros e muito querido no Brasil.",
+    "reference": "Vida de São Benedito"
+  },
+  {
+    "id": 550,
+    "question": "Segundo a tradição, qual eremita do deserto do Egito era alimentado todos os dias com pães que um anjo lhe trazia?",
+    "options": [
+      "Santo Antão",
+      "São Simeão Estilita",
+      "Santo Onofre",
+      "São Pacômio"
+    ],
+    "answer": 2,
+    "explanation": "Santo Onofre viveu décadas como eremita no deserto egípcio; a tradição narra que um anjo lhe trazia pães diariamente, tornando-o símbolo da vida contemplativa.",
+    "reference": "Vida de Santo Onofre (tradição da Igreja)"
+  },
+  {
+    "id": 551,
+    "question": "Segundo a tradição, qual santo, doente de peste durante uma peregrinação, foi alimentado por um cão que lhe trazia pão todos os dias?",
+    "options": [
+      "São Lázaro",
+      "São Camilo de Lélis",
+      "São Vicente de Paulo",
+      "São Roque"
+    ],
+    "answer": 3,
+    "explanation": "São Roque, que contraiu a peste ao socorrer os doentes, foi alimentado por um cão que lhe levava pão; o cão com o pão na boca é seu atributo tradicional.",
+    "reference": "Vida de São Roque (tradição da Igreja)"
+  },
+  {
+    "id": 552,
+    "question": "Qual santo italiano, da Ordem dos Servitas, é tradicionalmente invocado como padroeiro dos doentes de câncer?",
+    "options": [
+      "São Roque",
+      "São Peregrino Laziosi",
+      "São Camilo de Lélis",
+      "São Lourenço"
+    ],
+    "answer": 1,
+    "explanation": "São Peregrino Laziosi, religioso servita, teria sido curado de um tumor na perna após uma visão de Cristo; por isso é invocado pelos enfermos de câncer.",
+    "reference": "Vida de São Peregrino (tradição da Igreja)"
+  },
+  {
+    "id": 554,
+    "question": "Qual santo dominicano peruano, filho de um cavaleiro espanhol e de uma ex-escrava africana, é considerado o primeiro santo de origem negra das Américas?",
+    "options": [
+      "São Pedro Claver",
+      "São Benedito",
+      "São Francisco Xavier",
+      "São Martinho de Porres"
+    ],
+    "answer": 3,
+    "explanation": "São Martinho de Porres, irmão leigo dominicano de Lima, era filho de Juan de Porres e de Ana Velázquez e é considerado o primeiro santo de origem negra do continente americano.",
+    "reference": "Vida de São Martinho de Porres"
+  },
+  {
+    "id": 555,
+    "question": "Qual jovem jesuíta italiano, que morreu aos 23 anos ao cuidar dos doentes da peste, é o padroeiro da juventude católica?",
+    "options": [
+      "São Domingos Sávio",
+      "São Luís Gonzaga",
+      "São João Berchmans",
+      "São Estanislau Kostka"
+    ],
+    "answer": 1,
+    "explanation": "São Luís Gonzaga renunciou à herança nobre para ser jesuíta e morreu jovem, contaminado pela peste enquanto servia os enfermos; é o padroeiro da juventude.",
+    "reference": "Vida de São Luís Gonzaga"
+  },
+  {
+    "id": 557,
+    "question": "Qual jesuíta espanhol é conhecido como o Apóstolo dos escravos por seu trabalho com os africanos escravizados em Cartagena?",
+    "options": [
+      "São Francisco Xavier",
+      "São Pedro Claver",
+      "Santo Inácio de Loyola",
+      "São José de Anchieta"
+    ],
+    "answer": 1,
+    "explanation": "São Pedro Claver dedicou mais de 40 anos ao cuidado material e espiritual dos escravizados que chegavam a Cartagena, na Colômbia, recebendo o título de Apóstolo dos escravos.",
+    "reference": "Vida de São Pedro Claver"
+  },
+  {
+    "id": 558,
+    "question": "Qual santa, que serviu como empregada doméstica durante toda a vida em Lucca, é a padroeira das domésticas?",
+    "options": [
+      "Santa Marta",
+      "Santa Mônica",
+      "Santa Zita",
+      "Santa Brígida"
+    ],
+    "answer": 2,
+    "explanation": "Santa Zita trabalhou por décadas como empregada na casa de uma família em Lucca, na Itália, e, por sua fidelidade e caridade, é a padroeira das domésticas.",
+    "reference": "Vida de Santa Zita"
+  },
+  {
+    "id": 559,
+    "question": "Qual santo espanhol, um simples lavrador de Madri, é o padroeiro dos agricultores?",
+    "options": [
+      "São José",
+      "Santo Isidoro Lavrador",
+      "São João Batista",
+      "Santo Antônio de Pádua"
+    ],
+    "answer": 1,
+    "explanation": "Santo Isidoro, lavrador de Madri e pai de família, viveu trabalhando a terra com grande piedade e por isso é o padroeiro dos agricultores.",
+    "reference": "Vida de Santo Isidoro Lavrador"
+  },
+  {
+    "id": 560,
+    "question": "Qual santo romano, conhecido por sua alegria e bom humor, fundou a Congregação do Oratório e é chamado de Apóstolo de Roma?",
+    "options": [
+      "São Camilo de Lélis",
+      "Santo Afonso de Ligório",
+      "São Vicente de Paulo",
+      "São Filipe Néri"
+    ],
+    "answer": 3,
+    "explanation": "São Filipe Néri dedicou-se à juventude e à oração em Roma no século XVI, fundando o Oratório; sua alegria contagiante lhe valeu o título de Apóstolo de Roma.",
+    "reference": "Vida de São Filipe Néri"
+  },
+  {
+    "id": 562,
+    "question": "Qual santa, irmã de São Bento, é considerada a fundadora do monaquismo feminino beneditino?",
+    "options": [
+      "Santa Teresa de Ávila",
+      "Santa Clara",
+      "Santa Escolástica",
+      "Santa Hildegarda de Bingen"
+    ],
+    "answer": 2,
+    "explanation": "Santa Escolástica, irmã de São Bento, consagrou-se a Deus e, conforme São Gregório Magno, reuniu irmãs seguindo a regra do irmão; é tida como a fundadora do ramo feminino beneditino.",
+    "reference": "Diálogos de São Gregório Magno (livro II)"
+  },
+  {
+    "id": 563,
+    "question": "Qual medalha, com a cruz e as siglas 'Crux Sacra Sit Mihi Lux', é usada pelos fiéis como proteção contra o mal?",
+    "options": [
+      "A Medalha Milagrosa",
+      "A Medalha de São Bento",
+      "A Medalha de São Cristóvão",
+      "O Escapulário do Carmo"
+    ],
+    "answer": 1,
+    "explanation": "A Medalha de São Bento traz a cruz de São Bento e as siglas da oração 'Crux Sacra Sit Mihi Lux' (a Cruz santa seja minha luz), pedindo proteção contra as tentações e o mal.",
+    "reference": "Tradição beneditina (Medalha de São Bento)"
+  },
+  {
+    "id": 568,
+    "question": "Qual santo, aos nove anos, teve um sonho em que animais ferozes eram transformados em cordeiros por uma Senhora, sonho que ele considerava a origem de sua missão educativa?",
+    "options": [
+      "São Luís Gonzaga",
+      "São João Bosco",
+      "São Domingos Sávio",
+      "São Pio de Pietrelcina"
+    ],
+    "answer": 1,
+    "explanation": "Dom Bosco narrou que, aos nove anos, sonhou com lobos, cães e ovelhas que uma Senhora transformava em cordeiros; ele via nesse sonho o germe de sua vocação junto aos jovens.",
+    "reference": "Memórias Biográficas de São João Bosco (sonho dos nove anos)"
+  },
+  {
+    "id": 569,
+    "question": "Qual santo fundou, junto com Santa Luísa de Marillac, a Companhia das Filhas da Caridade para servir os pobres e os doentes?",
+    "options": [
+      "São João de Deus",
+      "São Martinho de Tours",
+      "São Camilo de Lélis",
+      "São Vicente de Paulo"
+    ],
+    "answer": 3,
+    "explanation": "São Vicente de Paulo e Santa Luísa de Marillac fundaram as Filhas da Caridade, cuja missão é servir os pobres e enfermos, tendo 'por mosteiro as casas dos doentes'.",
+    "reference": "Vida de São Vicente de Paulo"
+  },
+  {
+    "id": 570,
+    "question": "Segundo a tradição, qual santo recebeu de Nossa Senhora o Rosário como arma para combater as heresias de seu tempo?",
+    "options": [
+      "São Francisco de Assis",
+      "São Bernardo de Claraval",
+      "São Domingos de Gusmão",
+      "Santo Inácio de Loyola"
+    ],
+    "answer": 2,
+    "explanation": "A tradição dominicana atribui a São Domingos de Gusmão o recebimento do Rosário, dado por Nossa Senhora como arma contra a heresia albigense de seu tempo.",
+    "reference": "História do Rosário (tradição dominicana)"
+  }
+]

@@ -1,0 +1,587 @@
+[
+  {
+    "id": 16,
+    "question": "Qual livro da Bíblia conta a história de Rute e sua fidelidade à sogra Noemi?",
+    "options": [
+      "Rute",
+      "Ester",
+      "Judite",
+      "Tobias"
+    ],
+    "answer": 0,
+    "explanation": "O Livro de Rute narra a história da fiel Rute, que acompanhou sua sogra Noemi e se tornou bisavó do rei Davi.",
+    "reference": "Rute 1:16-17"
+  },
+  {
+    "id": 17,
+    "question": "Quem foi o gigante filisteu derrotado por Davi com uma funda e uma pedra?",
+    "options": [
+      "Golias",
+      "Sansão",
+      "Absalão",
+      "Saul"
+    ],
+    "answer": 0,
+    "explanation": "Davi venceu o gigante Golias com uma funda e uma pedra, confiando no poder de Deus.",
+    "reference": "1 Samuel 17"
+  },
+  {
+    "id": 20,
+    "question": "Quantas pragas Deus enviou sobre o Egito antes da libertação de Israel?",
+    "options": [
+      "7",
+      "10",
+      "12",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Deus enviou dez pragas sobre o Egito antes que o Faraó permitisse a saída do povo de Israel.",
+    "reference": "Êxodo 7-12"
+  },
+  {
+    "id": 22,
+    "question": "Quem era a esposa de Abraão e mãe de Isaac?",
+    "options": [
+      "Sara",
+      "Rebeca",
+      "Raquel",
+      "Lia"
+    ],
+    "answer": 0,
+    "explanation": "Sara, esposa de Abraão, deu à luz Isaac segundo a promessa de Deus.",
+    "reference": "Gênesis 21:1-3"
+  },
+  {
+    "id": 28,
+    "question": "Quem foi ungido por Samuel como o primeiro rei de Israel?",
+    "options": [
+      "Davi",
+      "Saul",
+      "Salomão",
+      "Josias"
+    ],
+    "answer": 1,
+    "explanation": "Saul foi ungido por Samuel como o primeiro rei de Israel.",
+    "reference": "1 Samuel 10:1"
+  },
+  {
+    "id": 29,
+    "question": "Qual filho do rei Davi se rebelou contra o pai tentando tomar seu trono?",
+    "options": [
+      "Absalão",
+      "Adonias",
+      "Amnom",
+      "Salomão"
+    ],
+    "answer": 0,
+    "explanation": "Absalão, filho de Davi, se rebelou contra o pai e tentou tomar o trono de Israel.",
+    "reference": "2 Samuel 15"
+  },
+  {
+    "id": 32,
+    "question": "Qual profeta foi alimentado por corvos às margens do riacho de Querite?",
+    "options": [
+      "Elias",
+      "Eliseu",
+      "Isaías",
+      "Jeremias"
+    ],
+    "answer": 0,
+    "explanation": "Durante a seca, Deus mandou corvos levarem pão e carne ao profeta Elias.",
+    "reference": "1 Reis 17:4-6"
+  },
+  {
+    "id": 34,
+    "question": "Quem foi o primeiro homem criado por Deus?",
+    "options": [
+      "Adão",
+      "Noé",
+      "Abraão",
+      "Moisés"
+    ],
+    "answer": 0,
+    "explanation": "Adão foi criado por Deus à sua imagem e semelhança.",
+    "reference": "Gênesis 2:7"
+  },
+  {
+    "id": 35,
+    "question": "Qual era o nome da mãe de Samuel, que o dedicou ao Senhor?",
+    "options": [
+      "Ana",
+      "Isabel",
+      "Sara",
+      "Rebeca"
+    ],
+    "answer": 0,
+    "explanation": "Ana orou a Deus por um filho e dedicou Samuel ao serviço do Senhor.",
+    "reference": "1 Samuel 1:20"
+  },
+  {
+    "id": 36,
+    "question": "Quem foi o juiz que derrotou os midianitas com apenas trezentos homens?",
+    "options": [
+      "Gideão",
+      "Sansão",
+      "Jefté",
+      "Otoniel"
+    ],
+    "answer": 0,
+    "explanation": "Gideão venceu os midianitas com trezentos homens, confiando em Deus.",
+    "reference": "Juízes 7"
+  },
+  {
+    "id": 38,
+    "question": "Qual é o nome do mar que se abriu para Israel atravessar em seco?",
+    "options": [
+      "Mar Vermelho",
+      "Mar da Galileia",
+      "Mar Morto",
+      "Mar Mediterrâneo"
+    ],
+    "answer": 0,
+    "explanation": "Deus abriu o Mar Vermelho para Israel atravessar em seco.",
+    "reference": "Êxodo 14:21-22"
+  },
+  {
+    "id": 40,
+    "question": "Qual profeta ungiu Davi como rei de Israel?",
+    "options": [
+      "Samuel",
+      "Natã",
+      "Elias",
+      "Gade"
+    ],
+    "answer": 0,
+    "explanation": "O profeta Samuel ungiu Davi diante de seus irmãos.",
+    "reference": "1 Samuel 16:13"
+  },
+  {
+    "id": 41,
+    "question": "Qual livro da Bíblia narra a criação do mundo?",
+    "options": [
+      "Gênesis",
+      "Êxodo",
+      "Salmos",
+      "Apocalipse"
+    ],
+    "answer": 0,
+    "explanation": "O livro do Gênesis relata a criação dos céus e da terra.",
+    "reference": "Gênesis 1:1"
+  },
+  {
+    "id": 43,
+    "question": "Qual é o maior Salmo da Bíblia?",
+    "options": [
+      "Salmo 119",
+      "Salmo 23",
+      "Salmo 51",
+      "Salmo 150"
+    ],
+    "answer": 0,
+    "explanation": "O Salmo 119 é o mais longo, com 176 versículos.",
+    "reference": "Salmos 119"
+  },
+  {
+    "id": 44,
+    "question": "Quem deu água ao servo de Abraão e tornou-se esposa de Isaac?",
+    "options": [
+      "Rebeca",
+      "Raquel",
+      "Lia",
+      "Sara"
+    ],
+    "answer": 0,
+    "explanation": "Rebeca deu água ao servo de Abraão e casou-se com Isaac.",
+    "reference": "Gênesis 24:15-20"
+  },
+  {
+    "id": 46,
+    "question": "Qual é o segundo mandamento da Lei de Deus?",
+    "options": [
+      "Não tomar o santo nome de Deus em vão",
+      "Não matar",
+      "Não furtar",
+      "Honrar pai e mãe"
+    ],
+    "answer": 0,
+    "explanation": "O segundo mandamento proíbe tomar o santo nome de Deus em vão.",
+    "reference": "Êxodo 20:7"
+  },
+  {
+    "id": 50,
+    "question": "Qual rainha intercedeu pela salvação do povo judeu na Pérsia?",
+    "options": [
+      "Ester",
+      "Rute",
+      "Judite",
+      "Débora"
+    ],
+    "answer": 0,
+    "explanation": "A rainha Ester intercedeu pelo seu povo diante do rei.",
+    "reference": "Ester 4:16"
+  },
+  {
+    "id": 51,
+    "question": "Quem construiu o Templo de Jerusalém?",
+    "options": [
+      "Salomão",
+      "Davi",
+      "Saul",
+      "Roboão"
+    ],
+    "answer": 0,
+    "explanation": "O rei Salomão construiu o Templo do Senhor em Jerusalém.",
+    "reference": "1 Reis 6"
+  },
+  {
+    "id": 53,
+    "question": "Qual profeta confrontou o rei Davi por seu pecado com Bate-Seba?",
+    "options": [
+      "Natã",
+      "Samuel",
+      "Elias",
+      "Eliseu"
+    ],
+    "answer": 0,
+    "explanation": "O profeta Natã confrontou Davi com a parábola da ovelha.",
+    "reference": "2 Samuel 12:1"
+  },
+  {
+    "id": 54,
+    "question": "Qual cidade teve suas muralhas derrubadas ao som das trombetas?",
+    "options": [
+      "Jericó",
+      "Ai",
+      "Jerusalém",
+      "Siquém"
+    ],
+    "answer": 0,
+    "explanation": "As muralhas de Jericó caíram quando o povo tocou as trombetas.",
+    "reference": "Josué 6:20"
+  },
+  {
+    "id": 61,
+    "question": "Quantos anos os israelitas peregrinaram pelo deserto?",
+    "options": [
+      "40 anos",
+      "30 anos",
+      "12 anos",
+      "70 anos"
+    ],
+    "answer": 0,
+    "explanation": "Israel peregrinou quarenta anos no deserto antes de entrar na terra prometida.",
+    "reference": "Números 14:33-34"
+  },
+  {
+    "id": 71,
+    "question": "Qual profeta foi levado ao céu num carro de fogo?",
+    "options": [
+      "Elias",
+      "Eliseu",
+      "Enoque",
+      "Moisés"
+    ],
+    "answer": 0,
+    "explanation": "Elias foi arrebatado ao céu num redemoinho, num carro de fogo.",
+    "reference": "2 Reis 2:11"
+  },
+  {
+    "id": 77,
+    "question": "Quantos filhos teve o patriarca Jacó?",
+    "options": [
+      "12",
+      "10",
+      "13",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Jacó teve doze filhos, que originaram as doze tribos de Israel.",
+    "reference": "Gênesis 35:22-26"
+  },
+  {
+    "id": 82,
+    "question": "Quem sucedeu Moisés na liderança de Israel?",
+    "options": [
+      "Josué",
+      "Calebe",
+      "Arão",
+      "Eleazar"
+    ],
+    "answer": 0,
+    "explanation": "Josué sucedeu Moisés e conduziu o povo à terra prometida.",
+    "reference": "Deuteronômio 34:9"
+  },
+  {
+    "id": 83,
+    "question": "Qual torre o povo tentou construir para alcançar o céu?",
+    "options": [
+      "Torre de Babel",
+      "Torre de Jericó",
+      "Torre de Siloé",
+      "Torre de Davi"
+    ],
+    "answer": 0,
+    "explanation": "A Torre de Babel simboliza o orgulho humano, dispersado por Deus.",
+    "reference": "Gênesis 11:4-9"
+  },
+  {
+    "id": 128,
+    "question": "Qual profeta desafiou os 450 profetas de Baal no Monte Carmelo?",
+    "options": [
+      "Elias",
+      "Eliseu",
+      "Isaías",
+      "Jeremias"
+    ],
+    "answer": 0,
+    "explanation": "Elias desafiou e venceu os profetas de Baal no Monte Carmelo, provando que só o Senhor é Deus.",
+    "reference": "1 Reis 18:19-40"
+  },
+  {
+    "id": 131,
+    "question": "Qual rei de Israel pediu a Deus o dom da sabedoria para governar?",
+    "options": [
+      "Salomão",
+      "Davi",
+      "Saul",
+      "Josias"
+    ],
+    "answer": 0,
+    "explanation": "Salomão pediu a Deus um coração sábio para governar, e Deus o atendeu generosamente.",
+    "reference": "1 Reis 3:9-12"
+  },
+  {
+    "id": 301,
+    "question": "Quem Deus escolheu para construir uma grande arca e escapar junto com sua família do dilúvio?",
+    "options": [
+      "Noé",
+      "Abraão",
+      "Moisés",
+      "Josué"
+    ],
+    "answer": 0,
+    "explanation": "Deus ordenou a Noé que construísse a arca para salvar a sua família e os animais do dilúvio.",
+    "reference": "Gênesis 7:1"
+  },
+  {
+    "id": 302,
+    "question": "Qual filho de Adão matou o próprio irmão Abel por inveja?",
+    "options": [
+      "Caim",
+      "Seth",
+      "Enoque",
+      "Abel"
+    ],
+    "answer": 0,
+    "explanation": "Caim deu o primeiro fratricídio da história, matando o irmão Abel, conforme o livro do Gênesis.",
+    "reference": "Gênesis 4:8"
+  },
+  {
+    "id": 303,
+    "question": "Qual filho de Jacó foi vendido pelos próprios irmãos e levado como escravo para o Egito?",
+    "options": [
+      "José",
+      "Benjamim",
+      "Rúben",
+      "Judá"
+    ],
+    "answer": 0,
+    "explanation": "Movidos pela inveja, os irmãos venderam José aos mercadores que o levaram para o Egito.",
+    "reference": "Gênesis 37:28"
+  },
+  {
+    "id": 304,
+    "question": "Qual filho Abraão foi pedido por Deus em sacrifício no monte Moriá, poupado depois pela intervenção divina?",
+    "options": [
+      "Isaac",
+      "Ismael",
+      "Seth",
+      "Esaú"
+    ],
+    "answer": 0,
+    "explanation": "Deus provou a fé de Abraão pedindo o sacrifício de Isaac, seu filho único, mas poupou o menino no último momento.",
+    "reference": "Gênesis 22:2"
+  },
+  {
+    "id": 305,
+    "question": "Em qual rio o bebê Moisés foi colocado num cesto escondido, sendo depois salvo pela filha do faraó?",
+    "options": [
+      "Rio Eufrates",
+      "Rio Nilo",
+      "Rio Tigre",
+      "Rio Jordão"
+    ],
+    "answer": 1,
+    "explanation": "Temendo a ordem do faraó, a mãe de Moisés o escondeu num cesto ao longo da margem do Nilo, onde a filha do faraó o encontrou.",
+    "reference": "Êxodo 2:3"
+  },
+  {
+    "id": 306,
+    "question": "Qual alimento Deus fez descer do céu para alimentar o povo de Israel durante os quarenta anos no deserto?",
+    "options": [
+      "Maná",
+      "Pó de rocha",
+      "Mel silvestre",
+      "Sêmola do deserto"
+    ],
+    "answer": 0,
+    "explanation": "Deus saciou a fome de Israel com o maná, o 'pão do céu', que colhiam a cada manhã no deserto.",
+    "reference": "Êxodo 16:15"
+  },
+  {
+    "id": 307,
+    "question": "Como o Senhor guiava o povo de Israel durante o dia na travessia do deserto, rumo à Terra Prometida?",
+    "options": [
+      "Uma coluna de nuvem",
+      "Uma carroça de fogo",
+      "Uma estrela cadente",
+      "Um arco-íris permanente"
+    ],
+    "answer": 0,
+    "explanation": "Na travessia do deserto, o Senhor ia à frente do povo numa coluna de nuvem de dia e numa coluna de fogo à noite.",
+    "reference": "Êxodo 13:21"
+  },
+  {
+    "id": 308,
+    "question": "Qual ídolo os israelitas fabricaram e adoraram no deserto enquanto Moisés estava no monte conversando com Deus?",
+    "options": [
+      "Uma serpente de bronze",
+      "Um bezerro de ouro",
+      "Uma pomba de prata",
+      "Um leão de pedra"
+    ],
+    "answer": 1,
+    "explanation": "Incapazes de esperar, os israelitas fundiram suas joias e adoraram um bezerro de ouro, pecado que provocou a ira divina.",
+    "reference": "Êxodo 32:4"
+  },
+  {
+    "id": 309,
+    "question": "Qual homem fiel a Deus perdeu todos os seus bens e filhos numa prova, mas não blasfemou, tornando-se símbolo de paciência?",
+    "options": [
+      "Jó",
+      "Jeremias",
+      "Elias",
+      "Samuel"
+    ],
+    "answer": 0,
+    "explanation": "Apesar de perder tudo, Jó permaneceu fiel, dizendo 'bendito seja o nome do Senhor', e Deus o recompensou.",
+    "reference": "Jó 1:13-22"
+  },
+  {
+    "id": 310,
+    "question": "Qual moradora de Jericó escondeu os dois espias enviados por Josué e por isso foi poupada na conquista da cidade?",
+    "options": [
+      "Raab",
+      "Débora",
+      "Miriam",
+      "Rute"
+    ],
+    "answer": 0,
+    "explanation": "Raab escondeu os espias israelitas no terraço de sua casa e, pela sua fé, ela e a sua família foram poupadas.",
+    "reference": "Josué 2:1-6"
+  },
+  {
+    "id": 311,
+    "question": "Qual juiz de Israel perdeu a sua força extraordinária depois que Dalila mandou cortar os seus cabelos?",
+    "options": [
+      "Samgar",
+      "Jefté",
+      "Sansão",
+      "Gideão"
+    ],
+    "answer": 2,
+    "explanation": "Sansão, cuja força vinha da sua consagração a Deus, perdeu-a ao ter os cabelos cortados por Dalila.",
+    "reference": "Juízes 16:19"
+  },
+  {
+    "id": 312,
+    "question": "Qual mulher profetisa e juíza de Israel liderou o povo na vitória sobre o exército de Sísera?",
+    "options": [
+      "Raquel",
+      "Noemi",
+      "Marta",
+      "Débora"
+    ],
+    "answer": 3,
+    "explanation": "Débora, que julgava Israel sob a palmeira, convocou Barac e acompanhou a vitória sobre o general Sísera.",
+    "reference": "Juízes 4:4-6"
+  },
+  {
+    "id": 313,
+    "question": "Qual livro da Bíblia reúne máximas e sentenças de sabedoria atribuídas ao rei Salomão?",
+    "options": [
+      "Salmos",
+      "Eclesiastes",
+      "Cânticos dos Cânticos",
+      "Provérbios"
+    ],
+    "answer": 3,
+    "explanation": "O livro dos Provérbios abre-se com 'Provérbios de Salomão' e reúne ensinamentos práticos de sabedoria.",
+    "reference": "Provérbios 1:1"
+  },
+  {
+    "id": 314,
+    "question": "Qual profeta recebeu o manto de Elias e o sucedeu no ministério profético em Israel?",
+    "options": [
+      "Eliseu",
+      "Amós",
+      "Oséias",
+      "Ageu"
+    ],
+    "answer": 0,
+    "explanation": "Ao cair do manto de Elias do céu, Eliseu o recolheu e tornou-se o herdeiro de seu ministério, realizando muitos milagres.",
+    "reference": "2 Reis 2:13-15"
+  },
+  {
+    "id": 315,
+    "question": "Qual rei babilônio cercou Jerusalém e levou o povo de Judá cativo para a Babilônia?",
+    "options": [
+      "Ciro",
+      "Nabucodonosor",
+      "Senaqueribe",
+      "Dario"
+    ],
+    "answer": 1,
+    "explanation": "Nabucodonosor, rei da Babilônia, invadiu Judá e deportou o povo para o exílio na Babilônia.",
+    "reference": "2 Reis 24:14-16"
+  },
+  {
+    "id": 316,
+    "question": "Quem foi lançado na cova dos leões, em sinal de castigo, e saiu ileso porque Deus enviou o seu anjo para fechar a boca das feras?",
+    "options": [
+      "Neemias",
+      "Esdras",
+      "Josué",
+      "Daniel"
+    ],
+    "answer": 3,
+    "explanation": "Daniel, fiel à oração mesmo sob o decreto do rei, foi salvo milagrosamente dos leões na cova.",
+    "reference": "Daniel 6:22"
+  },
+  {
+    "id": 317,
+    "question": "Qual viúva corajosa salvou o povo de Betúlia cortando a cabeça do general assírio Holofernes?",
+    "options": [
+      "Ester",
+      "Ana",
+      "Noemi",
+      "Judite"
+    ],
+    "answer": 3,
+    "explanation": "Confiante em Deus, Judite entrou no acampamento inimigo e decepou a cabeça de Holofernes, libertando seu povo.",
+    "reference": "Judite 13:8-10"
+  },
+  {
+    "id": 318,
+    "question": "Qual jovem piedoso do Antigo Testamento viajou acompanhado do anjo Rafael, que o ajudou em pessoa disfarçada?",
+    "options": [
+      "Neemias",
+      "Baruc",
+      "Tobias",
+      "Esdras"
+    ],
+    "answer": 2,
+    "explanation": "O jovem Tobias partiu em viagem acompanhado de um companheiro de viagem, que se revelou ser o anjo Rafael, 'um dos sete anjos que estão diante de Deus'.",
+    "reference": "Tobias 12:15"
+  }
+]
