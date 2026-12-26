@@ -1,0 +1,197 @@
+[
+  {
+    "id": 639,
+    "question": "Segundo o Catecismo, o que é heresia?",
+    "options": [
+      "O abandono total da fé cristã por quem já foi batizado",
+      "A negação obstinada, após o Batismo, de uma verdade de fé",
+      "A recusa de obedecer ao Papa, sem negar nenhuma doutrina",
+      "Uma dúvida passageira que surge durante a oração"
+    ],
+    "answer": 1,
+    "explanation": "Heresia é negar com obstinação, depois do Batismo, uma verdade que se deve crer. O abandono total da fé é apostasia, e a recusa de comunhão com o Papa é cisma.",
+    "reference": "Catecismo da Igreja Católica, 2089"
+  },
+  {
+    "id": 640,
+    "question": "Como se chama a rejeição total da fé cristã por uma pessoa batizada?",
+    "options": [
+      "Apostasia",
+      "Heresia",
+      "Cisma",
+      "Simonia"
+    ],
+    "answer": 0,
+    "explanation": "A heresia nega uma parte da fé; a apostasia rejeita a fé inteira. O cisma rompe a comunhão com o Papa ou com a Igreja.",
+    "reference": "Catecismo da Igreja Católica, 2089"
+  },
+  {
+    "id": 641,
+    "question": "O que Ário ensinava sobre o Filho de Deus?",
+    "options": [
+      "Que ele era o próprio Pai com outro nome",
+      "Que ele só parecia ter um corpo humano",
+      "Que ele era eterno e igual ao Pai em tudo",
+      "Que ele foi criado pelo Pai e não era eterno"
+    ],
+    "answer": 3,
+    "explanation": "Ário dizia que o Filho era a mais alta das criaturas. A Igreja respondeu que o Filho é Deus verdadeiro, gerado e não criado.",
+    "reference": "Credo Niceno; Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 642,
+    "question": "Quais palavras do Credo respondem a quem dizia que Jesus foi criado?",
+    "options": [
+      "Padeceu sob Pôncio Pilatos e foi sepultado",
+      "Creio na Igreja una, santa, católica e apostólica",
+      "Gerado, não criado, consubstancial ao Pai",
+      "Espero a ressurreição dos mortos"
+    ],
+    "answer": 2,
+    "explanation": "O Concílio de Niceia pôs essas palavras no Credo para afirmar que o Filho tem a mesma natureza divina do Pai.",
+    "reference": "Credo Niceno-Constantinopolitano"
+  },
+  {
+    "id": 643,
+    "question": "Os docetistas diziam que Jesus só parecia ter um corpo. Que verdade da fé eles negavam?",
+    "options": [
+      "A criação: Deus fez o céu e a terra do nada",
+      "A Encarnação: o Filho de Deus se fez homem de verdade",
+      "O Juízo Final: Cristo vai voltar no fim dos tempos",
+      "A comunhão dos santos: os fiéis rezam uns pelos outros"
+    ],
+    "answer": 1,
+    "explanation": "Se o corpo de Jesus fosse aparência, ele não teria nascido, sofrido nem morrido de verdade por nós.",
+    "reference": "1 João 4,2-3; Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 644,
+    "question": "Nestório recusava dar a Maria um título muito antigo. Qual era?",
+    "options": [
+      "Mãe de Deus",
+      "Rainha do Céu",
+      "Nossa Senhora",
+      "Serva do Senhor"
+    ],
+    "answer": 0,
+    "explanation": "Jesus é uma só pessoa, o Filho de Deus. Por isso Maria, que o gerou como homem, é de verdade Mãe de Deus.",
+    "reference": "Catecismo da Igreja Católica, 466 e 495"
+  },
+  {
+    "id": 645,
+    "question": "Pelágio dizia que o homem alcança a salvação com as próprias forças. O que a Igreja ensina?",
+    "options": [
+      "Só as boas obras contam, e a graça é um prêmio",
+      "Ninguém pode cooperar com Deus, nem com a graça",
+      "A salvação depende só do conhecimento da Bíblia",
+      "Precisamos da graça de Deus, e cooperamos com ela"
+    ],
+    "answer": 3,
+    "explanation": "A graça vem primeiro: Deus toma a iniciativa e ajuda o homem a responder com liberdade.",
+    "reference": "Catecismo da Igreja Católica, 406 e 1996-2002"
+  },
+  {
+    "id": 646,
+    "question": "Em que os gnósticos punham a esperança de salvação?",
+    "options": [
+      "Na fé simples, aberta a todas as pessoas",
+      "Nos sacramentos recebidos dentro da Igreja",
+      "Num conhecimento secreto, reservado a poucos",
+      "No amor a Deus e no serviço aos pobres"
+    ],
+    "answer": 2,
+    "explanation": "A palavra vem do grego \"gnosis\", conhecimento. O Evangelho, ao contrário, é anunciado a todos em público.",
+    "reference": "Catecismo da Igreja Católica, 285; Santo Irineu, Contra as Heresias"
+  },
+  {
+    "id": 647,
+    "question": "Quantas pessoas há em Jesus Cristo, segundo a fé da Igreja?",
+    "options": [
+      "Duas pessoas, uma divina e outra humana",
+      "Uma pessoa divina, com duas naturezas",
+      "Uma pessoa humana, adotada por Deus",
+      "Três pessoas: Pai, Filho e Espírito Santo"
+    ],
+    "answer": 1,
+    "explanation": "Jesus é o Filho de Deus, verdadeiro Deus e verdadeiro homem. Várias heresias erraram ao dividir ou misturar essas naturezas.",
+    "reference": "Catecismo da Igreja Católica, 464-469"
+  },
+  {
+    "id": 648,
+    "question": "O que faziam os iconoclastas?",
+    "options": [
+      "Destruíam as imagens sagradas",
+      "Copiavam os livros da Bíblia",
+      "Guardavam as relíquias dos mártires",
+      "Pintavam ícones nos mosteiros"
+    ],
+    "answer": 0,
+    "explanation": "A palavra quer dizer \"quebradores de imagens\". A Igreja respondeu que a honra dada à imagem vai para a pessoa representada.",
+    "reference": "Catecismo da Igreja Católica, 2131-2132"
+  },
+  {
+    "id": 649,
+    "question": "Por que os cristãos podem fazer imagens de Cristo?",
+    "options": [
+      "Porque a imagem tem poder próprio, separado de Deus",
+      "Porque o Antigo Testamento manda adorar imagens",
+      "Porque ninguém sabe se Jesus existiu de verdade",
+      "Porque o Filho de Deus se fez homem e pôde ser visto"
+    ],
+    "answer": 3,
+    "explanation": "Com a Encarnação, o Deus invisível assumiu um rosto humano. Veneramos a pessoa, não a madeira nem a tinta.",
+    "reference": "Catecismo da Igreja Católica, 1159-1161"
+  },
+  {
+    "id": 650,
+    "question": "Santo Agostinho seguiu uma seita por cerca de nove anos antes de se converter. Qual?",
+    "options": [
+      "O arianismo",
+      "O montanismo",
+      "O maniqueísmo",
+      "O nestorianismo"
+    ],
+    "answer": 2,
+    "explanation": "Agostinho conta nas Confissões que ouviu os maniqueus na juventude. Depois ele se tornou um dos seus maiores críticos.",
+    "reference": "Santo Agostinho, Confissões, livros III a V"
+  },
+  {
+    "id": 651,
+    "question": "Os maniqueus diziam que a matéria era má. O que a Bíblia ensina sobre a criação?",
+    "options": [
+      "O mundo nasceu de um deus mau, rival de Deus",
+      "Deus viu que tudo o que fez era muito bom",
+      "Só as almas vêm de Deus, e os corpos, do mal",
+      "O mundo material é uma ilusão sem valor"
+    ],
+    "answer": 1,
+    "explanation": "O livro do Gênesis afirma a bondade de tudo o que Deus criou, inclusive o corpo humano.",
+    "reference": "Gênesis 1,31; Catecismo da Igreja Católica, 285 e 299"
+  },
+  {
+    "id": 652,
+    "question": "Que heresia dizia que Pai, Filho e Espírito Santo são só três \"máscaras\" de uma única pessoa?",
+    "options": [
+      "Modalismo",
+      "Arianismo",
+      "Pelagianismo",
+      "Donatismo"
+    ],
+    "answer": 0,
+    "explanation": "A fé católica confessa um só Deus em três pessoas realmente distintas. No batismo de Jesus, as três se manifestam.",
+    "reference": "Catecismo da Igreja Católica, 254; Mateus 3,16-17"
+  },
+  {
+    "id": 653,
+    "question": "Para que serviu, muitas vezes, a resposta da Igreja às heresias?",
+    "options": [
+      "Para acrescentar à fé verdades que ninguém conhecia",
+      "Para trocar o Evangelho por ideias mais modernas",
+      "Para acabar com a leitura da Bíblia nas igrejas",
+      "Para explicar com mais clareza a fé recebida dos apóstolos"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja não inventa uma fé nova: ela guarda o que recebeu e o explica melhor quando surge um erro.",
+    "reference": "Catecismo da Igreja Católica, 66 e 88-90"
+  }
+]

@@ -22,7 +22,7 @@ const uncheckAll = async (page, selector) => {
 
 test('comp. 32: totais e Maior Recorde usam o melhor recorde dos filtros', async (t) => {
     const { page } = await openStats(t);
-    assert.equal(await page.locator('#stats-table-body tr').count(), 20);
+    assert.equal(await page.locator('#stats-table-body tr').count(), 25);
     await assertText(page, '#stats-total-answered', '14');
     await assertText(page, '#stats-total-correct', '9');
     await assertText(page, '.stats-max-streak', 'Maior Recorde: 12');
@@ -156,7 +156,7 @@ COLLECTIONS.teste = { label: 'Tema de Teste', description: 'Só para o teste', c
         await page.click('#help-back-btn');
         await page.click('#stats-btn');
         assert.equal(await page.locator('.filter-category[value="teste"]').count(), 1);
-        assert.equal(await page.locator('#stats-table-body tr').count(), 22);
+        assert.equal(await page.locator('#stats-table-body tr').count(), 27);
     });
 
     test('comp. 39: a tela de dificuldade esconde os modos sem nível e o lite baixa só o declarado', async (t) => {

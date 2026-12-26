@@ -6,6 +6,8 @@ export const CATEGORIES = {
     biblia: { label: 'Bíblia', description: 'Livros, personagens e passagens', color: '#B07A22', symbol: 'book', levels: ['easy', 'medium', 'hard'] },
     santos: { label: 'Santos', description: 'Vidas, virtudes e martírios', color: '#2C6491', symbol: 'saint', levels: ['easy', 'medium', 'hard'] },
     concilios: { label: 'Concílios', description: 'Definições e decisões da Igreja', color: '#98263A', symbol: 'mitre', levels: ['easy', 'medium', 'hard'] },
+    heresias: { label: 'Heresias', description: 'Os erros e a resposta da Igreja', color: '#5B4A8C', symbol: 'flame', levels: ['easy', 'medium', 'hard'] },
+    historia_toda: { label: 'História toda', description: 'Todos os temas de História', color: '#8A5A2B', symbol: 'scroll', includes: ['concilios', 'heresias'] },
     igreja: { label: 'Igreja', description: 'Missa, sacramentos e estrutura', color: '#357351', symbol: 'church', levels: ['easy', 'medium', 'hard'] }
 };
 
@@ -14,7 +16,7 @@ export const CATEGORIES = {
 export const COLLECTIONS = {
     biblia: { label: 'Bíblia', description: 'Livros, personagens e passagens', color: '#B07A22', symbol: 'book', categories: ['biblia'] },
     santos: { label: 'Santos', description: 'Vidas, virtudes e martírios', color: '#2C6491', symbol: 'saint', categories: ['santos'] },
-    historia: { label: 'História', description: 'Concílios: definições e decisões da Igreja', color: '#98263A', symbol: 'mitre', categories: ['concilios'] },
+    historia: { label: 'História', description: 'Concílios e heresias', color: '#98263A', symbol: 'mitre', categories: ['historia_toda', 'concilios', 'heresias'] },
     igreja: { label: 'Igreja', description: 'Missa, sacramentos e estrutura', color: '#357351', symbol: 'church', categories: ['igreja'] }
 };
 

@@ -5,8 +5,8 @@ import { validateCatalog } from '../../src/game/validate-catalog.js';
 
 const ALL_LEVELS = ['easy', 'medium', 'hard'];
 
-test('comp. 38: CATEGORIES tem as 4 categorias, na ordem, com textos e cores atuais', () => {
-    assert.deepEqual(Object.keys(CATEGORIES), ['biblia', 'santos', 'concilios', 'igreja']);
+test('comp. 38: CATEGORIES tem os temas, na ordem, com textos e cores atuais', () => {
+    assert.deepEqual(Object.keys(CATEGORIES), ['biblia', 'santos', 'concilios', 'heresias', 'historia_toda', 'igreja']);
     const expected = {
         biblia: ['Bíblia', 'Livros, personagens e passagens', '#B07A22'],
         santos: ['Santos', 'Vidas, virtudes e martírios', '#2C6491'],

@@ -1,0 +1,197 @@
+[
+  {
+    "id": 654,
+    "question": "Marcião rejeitava uma parte inteira da Bíblia. Qual?",
+    "options": [
+      "As cartas de São Paulo",
+      "O Antigo Testamento",
+      "O Evangelho de Lucas",
+      "O Livro dos Salmos, e só ele"
+    ],
+    "answer": 1,
+    "explanation": "Marcião opunha o Deus de Israel ao Pai de Jesus. A Igreja sempre defendeu que os dois Testamentos vêm do mesmo Deus.",
+    "reference": "Catecismo da Igreja Católica, 123"
+  },
+  {
+    "id": 655,
+    "question": "Que santo bispo de Lião escreveu \"Contra as Heresias\" para responder aos gnósticos?",
+    "options": [
+      "Santo Irineu",
+      "Santo Ambrósio",
+      "São Cipriano",
+      "Santo Hilário"
+    ],
+    "answer": 0,
+    "explanation": "Irineu foi discípulo de São Policarpo, que conheceu o apóstolo João. Ele mostrou que a fé verdadeira é a que os bispos receberam dos apóstolos.",
+    "reference": "Santo Irineu, Contra as Heresias, III"
+  },
+  {
+    "id": 656,
+    "question": "Os donatistas diziam que um padre em pecado grave não podia dar sacramentos válidos. O que a Igreja respondeu?",
+    "options": [
+      "O sacramento vale, mas só se o povo não souber do pecado do ministro",
+      "O sacramento só passa a valer depois que o ministro faz penitência",
+      "O sacramento perde metade do efeito, e o fiel deve recebê-lo outra vez",
+      "Quem age no sacramento é Cristo, e ele não depende da santidade do ministro"
+    ],
+    "answer": 3,
+    "explanation": "Santo Agostinho defendeu essa verdade no norte da África: mesmo que Pedro ou Judas batize, é Cristo quem batiza.",
+    "reference": "Catecismo da Igreja Católica, 1128 e 1584"
+  },
+  {
+    "id": 657,
+    "question": "Que palavra grega de Niceia afirma que o Filho tem a mesma substância do Pai?",
+    "options": [
+      "Theotokos",
+      "Christotokos",
+      "Homoousios",
+      "Parousia"
+    ],
+    "answer": 2,
+    "explanation": "\"Homoousios\" quer dizer consubstancial. A palavra fechou a porta à ideia ariana de um Filho criado.",
+    "reference": "Concílio de Niceia I (325); Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 658,
+    "question": "Que bispo de Alexandria foi o principal adversário de Nestório?",
+    "options": [
+      "Santo Atanásio",
+      "São Cirilo",
+      "São Clemente",
+      "Santo Antão"
+    ],
+    "answer": 1,
+    "explanation": "São Cirilo defendeu o título de Mãe de Deus e presidiu o Concílio de Éfeso, em 431.",
+    "reference": "Catecismo da Igreja Católica, 466"
+  },
+  {
+    "id": 659,
+    "question": "Que nome Nestório preferia dar a Maria, no lugar de \"Mãe de Deus\"?",
+    "options": [
+      "Mãe de Cristo",
+      "Mãe da Igreja",
+      "Mãe dos homens",
+      "Mãe da graça"
+    ],
+    "answer": 0,
+    "explanation": "Ele usava \"Christotokos\", Mãe de Cristo. A Igreja viu ali o risco de separar em Jesus duas pessoas.",
+    "reference": "Concílio de Éfeso (431); Catecismo da Igreja Católica, 466"
+  },
+  {
+    "id": 660,
+    "question": "O que Eutiques ensinava sobre a natureza humana de Cristo?",
+    "options": [
+      "Que ela era a única natureza de Cristo",
+      "Que ela só surgiu depois da Ressurreição",
+      "Que ela formava uma segunda pessoa",
+      "Que ela foi absorvida pela natureza divina"
+    ],
+    "answer": 3,
+    "explanation": "São Leão Magno respondeu que cada natureza conserva o que lhe é próprio, unidas na única pessoa do Filho.",
+    "reference": "São Leão Magno, Carta a Flaviano; Catecismo da Igreja Católica, 467"
+  },
+  {
+    "id": 661,
+    "question": "Que papa escreveu a carta a Flaviano, conhecida como \"Tomo\", sobre as duas naturezas de Cristo?",
+    "options": [
+      "São Gregório Magno",
+      "São Dâmaso I",
+      "São Leão Magno",
+      "São Silvestre I"
+    ],
+    "answer": 2,
+    "explanation": "Em Calcedônia, segundo as atas, os bispos aclamaram a carta: \"Pedro falou pela boca de Leão\".",
+    "reference": "Concílio de Calcedônia (451)"
+  },
+  {
+    "id": 662,
+    "question": "Que escritor cristão de Cartago combateu heresias, mas acabou por aderir ao montanismo?",
+    "options": [
+      "Orígenes",
+      "Tertuliano",
+      "São Cipriano",
+      "São Justino"
+    ],
+    "answer": 1,
+    "explanation": "Tertuliano deu ao latim cristão palavras como \"Trindade\". No fim da vida, o rigor de Montano o atraiu.",
+    "reference": "Tertuliano, Contra Práxeas"
+  },
+  {
+    "id": 663,
+    "question": "Que anúncio marcava a pregação de Montano, no século II?",
+    "options": [
+      "Uma nova profecia do Espírito Santo e o fim próximo",
+      "A volta de todos os cristãos à Lei de Moisés",
+      "A existência de dois deuses, um bom e um mau",
+      "A inutilidade de todo jejum e de toda penitência"
+    ],
+    "answer": 0,
+    "explanation": "Montano, na Frígia, apresentava-se como voz do Paráclito. A Igreja ensina que não haverá nova revelação pública antes da volta de Cristo.",
+    "reference": "Catecismo da Igreja Católica, 66-67"
+  },
+  {
+    "id": 664,
+    "question": "Que doutrina Santo Agostinho desenvolveu com mais força na resposta a Pelágio?",
+    "options": [
+      "A da infalibilidade do Papa ao definir a fé",
+      "A da veneração das imagens nas igrejas",
+      "A da Assunção de Maria em corpo e alma",
+      "A do pecado original e da necessidade da graça"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja chama Agostinho de Doutor da Graça. Pelágio reduzia o pecado de Adão a um mau exemplo.",
+    "reference": "Catecismo da Igreja Católica, 406"
+  },
+  {
+    "id": 665,
+    "question": "O que os cátaros, ou albigenses, pensavam do mundo material?",
+    "options": [
+      "Que era eterno e igual a Deus",
+      "Que era o único mundo que existe",
+      "Que era obra de um princípio mau",
+      "Que era perfeito e sem nenhum mal"
+    ],
+    "answer": 2,
+    "explanation": "Esse dualismo levava a rejeitar o matrimônio e os sacramentos. São Domingos os enfrentou com pregação e vida pobre.",
+    "reference": "IV Concílio de Latrão (1215); Catecismo da Igreja Católica, 285"
+  },
+  {
+    "id": 666,
+    "question": "Que ordem religiosa nasceu da pregação aos cátaros no sul da França?",
+    "options": [
+      "Os franciscanos",
+      "Os dominicanos",
+      "Os beneditinos",
+      "Os jesuítas"
+    ],
+    "answer": 1,
+    "explanation": "São Domingos de Gusmão fundou a Ordem dos Pregadores, aprovada em 1216, para ensinar a fé com estudo e pobreza.",
+    "reference": "História da Ordem dos Pregadores"
+  },
+  {
+    "id": 667,
+    "question": "Os ebionitas aceitavam Jesus como Messias, mas erravam sobre ele. Em quê?",
+    "options": [
+      "Viam nele só um homem, e não o Filho eterno de Deus",
+      "Viam nele só um espírito, sem corpo de carne e osso",
+      "Viam nele um anjo que tomou o lugar do Deus de Israel",
+      "Viam nele o próprio Pai, que sofreu e morreu na cruz"
+    ],
+    "answer": 0,
+    "explanation": "Eles também exigiam a Lei de Moisés de todos. Santo Irineu os cita entre as heresias do seu tempo.",
+    "reference": "Santo Irineu, Contra as Heresias, I, 26"
+  },
+  {
+    "id": 668,
+    "question": "Que diferença a Igreja ensina entre adorar e venerar?",
+    "options": [
+      "Adoramos os santos, e veneramos só o Santíssimo Sacramento",
+      "Adoramos as imagens, e veneramos as pessoas representadas",
+      "Não há diferença, porque as duas palavras dizem o mesmo",
+      "Adoramos só a Deus, e veneramos os santos e as imagens"
+    ],
+    "answer": 3,
+    "explanation": "Essa distinção respondeu aos iconoclastas: a adoração (latria) cabe só a Deus, e a veneração (dulia) honra os santos.",
+    "reference": "Catecismo da Igreja Católica, 2132; Niceia II (787)"
+  }
+]

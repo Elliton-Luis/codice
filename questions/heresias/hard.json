@@ -1,0 +1,197 @@
+[
+  {
+    "id": 669,
+    "question": "\"O que não foi assumido não foi curado.\" Contra que erro São Gregório de Nazianzo escreveu essa frase?",
+    "options": [
+      "O pelagianismo, que negava a necessidade da graça",
+      "O apolinarismo, que negava a mente humana de Cristo",
+      "O donatismo, que negava os sacramentos dos pecadores",
+      "O montanismo, que anunciava uma nova profecia"
+    ],
+    "answer": 1,
+    "explanation": "Se Cristo não tivesse alma humana racional, ela não teria sido salva. Por isso ele assumiu a nossa natureza inteira.",
+    "reference": "São Gregório de Nazianzo, Carta 101; Catecismo da Igreja Católica, 471"
+  },
+  {
+    "id": 670,
+    "question": "Que monge teve a língua e a mão direita cortadas por defender as duas vontades de Cristo?",
+    "options": [
+      "São Máximo, o Confessor",
+      "São João Damasceno",
+      "São Teodoro Estudita",
+      "São Sabas"
+    ],
+    "answer": 0,
+    "explanation": "Máximo recusou o monotelismo apoiado pelo imperador e morreu no exílio em 662. O III Concílio de Constantinopla confirmou a sua doutrina.",
+    "reference": "Catecismo da Igreja Católica, 475"
+  },
+  {
+    "id": 671,
+    "question": "Que episódio do Evangelho a Igreja usou para mostrar que Cristo tem vontade humana e vontade divina?",
+    "options": [
+      "As bodas de Caná: \"fazei tudo o que ele vos disser\"",
+      "A tempestade acalmada: \"por que tendes medo?\"",
+      "A multiplicação dos pães: \"dai-lhes vós de comer\"",
+      "A oração no Getsêmani: \"não a minha vontade, mas a tua\""
+    ],
+    "answer": 3,
+    "explanation": "Na agonia, a vontade humana de Cristo obedece à vontade divina, sem oposição entre elas.",
+    "reference": "Lucas 22,42; Catecismo da Igreja Católica, 475"
+  },
+  {
+    "id": 672,
+    "question": "Que frase resumia a doutrina de Ário sobre o Filho?",
+    "options": [
+      "Ele é luz da luz, Deus de Deus",
+      "Ele desceu sobre Jesus só no batismo",
+      "Houve um tempo em que ele não existia",
+      "Ele e o Pai são uma única pessoa"
+    ],
+    "answer": 2,
+    "explanation": "O Concílio de Niceia condenou essa frase de modo expresso no fim do seu Credo.",
+    "reference": "Concílio de Niceia I (325); Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 673,
+    "question": "Por que o modalismo também recebeu o nome de \"patripassianismo\"?",
+    "options": [
+      "Porque negava que Jesus tivesse sofrido na cruz",
+      "Porque levava a dizer que o Pai sofreu na cruz",
+      "Porque ensinava que o Pai criou o Filho no tempo",
+      "Porque pedia que os fiéis sofressem o martírio"
+    ],
+    "answer": 1,
+    "explanation": "Se Pai e Filho fossem a mesma pessoa, o Pai teria morrido na cruz. Tertuliano combateu essa ideia em \"Contra Práxeas\".",
+    "reference": "Tertuliano, Contra Práxeas"
+  },
+  {
+    "id": 674,
+    "question": "Que papa condenou as cinco proposições atribuídas ao livro \"Augustinus\", de Jansênio?",
+    "options": [
+      "Inocêncio X, em 1653",
+      "São Pio X, em 1907",
+      "Leão XIII, em 1893",
+      "São Pio V, em 1570"
+    ],
+    "answer": 0,
+    "explanation": "A bula \"Cum occasione\" rejeitou, entre outras, a ideia de que Cristo não morreu por todos os homens.",
+    "reference": "Inocêncio X, Cum occasione (1653)"
+  },
+  {
+    "id": 675,
+    "question": "Que erro do jansenismo contraria o ensino de que Deus quer salvar todos?",
+    "options": [
+      "Dizer que o homem se salva sem nenhuma graça",
+      "Dizer que Cristo só pareceu morrer na cruz",
+      "Dizer que todos se salvam, mesmo sem querer",
+      "Dizer que Cristo não morreu por todos os homens"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja ensina que não há, não houve e não haverá homem por quem Cristo não tenha sofrido.",
+    "reference": "1 Timóteo 2,4; Catecismo da Igreja Católica, 605"
+  },
+  {
+    "id": 676,
+    "question": "O quietismo, de Miguel de Molinos, errava sobre a vida de oração. Como?",
+    "options": [
+      "Pedia só orações em voz alta e proibia toda oração em silêncio",
+      "Pedia que os leigos deixassem a oração para os monges e padres",
+      "Pedia uma passividade total, sem esforço nem combate às tentações",
+      "Pedia visões e êxtases como prova de que a oração era verdadeira"
+    ],
+    "answer": 2,
+    "explanation": "Inocêncio XI condenou essas ideias em 1687. O Catecismo lembra que a oração é dom de Deus e também resposta decidida nossa.",
+    "reference": "Inocêncio XI, Coelestis Pastor (1687); Catecismo da Igreja Católica, 2725"
+  },
+  {
+    "id": 677,
+    "question": "Que papa chamou o modernismo de \"síntese de todas as heresias\"?",
+    "options": [
+      "Beato Pio IX",
+      "São Pio X",
+      "Leão XIII",
+      "Bento XV"
+    ],
+    "answer": 1,
+    "explanation": "A encíclica \"Pascendi\" criticou a ideia de que os dogmas nascem só do sentimento religioso e mudam de sentido com o tempo.",
+    "reference": "São Pio X, Pascendi Dominici Gregis (1907)"
+  },
+  {
+    "id": 678,
+    "question": "O fideísmo e o racionalismo erram em sentidos opostos. O que o Concílio Vaticano I ensinou?",
+    "options": [
+      "A razão pode conhecer que Deus existe, e a fé vai além dela",
+      "A razão não pode saber nada de Deus, e só a fé sentida basta",
+      "A razão pode provar todos os mistérios, até o da Trindade",
+      "A razão e a fé se contradizem, e o fiel deve escolher uma"
+    ],
+    "answer": 0,
+    "explanation": "A fé e a razão vêm do mesmo Deus, por isso não pode haver verdadeira contradição entre elas.",
+    "reference": "Vaticano I, Dei Filius (1870); Catecismo da Igreja Católica, 36 e 159"
+  },
+  {
+    "id": 679,
+    "question": "Novaciano rompeu com o papa São Cornélio, no século III. O que ele recusava?",
+    "options": [
+      "O batismo das crianças filhas de pais cristãos",
+      "A leitura das cartas de São Paulo na liturgia",
+      "A celebração da Páscoa no dia de domingo",
+      "A reconciliação dos que negaram a fé na perseguição"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja afirmou que pode perdoar todo pecado de quem se arrepende. São Cipriano apoiou o papa Cornélio.",
+    "reference": "São Cipriano, Cartas; Catecismo da Igreja Católica, 982"
+  },
+  {
+    "id": 680,
+    "question": "O que ensinava o adocionismo sobre Jesus?",
+    "options": [
+      "Que ele era um anjo que Deus enviou ao mundo",
+      "Que ele adotou um corpo que era só aparência",
+      "Que ele era um homem que Deus adotou como Filho",
+      "Que ele era o Pai sob a aparência de Filho"
+    ],
+    "answer": 2,
+    "explanation": "No século III, a Igreja respondeu a Paulo de Samósata: Jesus é Filho de Deus por natureza, e não por adoção.",
+    "reference": "Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 681,
+    "question": "Berengário de Tours, no século XI, provocou um debate que levou a Igreja a explicar melhor qual verdade?",
+    "options": [
+      "A Imaculada Conceição de Maria",
+      "A presença real de Cristo na Eucaristia",
+      "A existência do purgatório",
+      "A autoridade dos concílios ecumênicos"
+    ],
+    "answer": 1,
+    "explanation": "Berengário negava a mudança do pão e do vinho. Em 1079, ele professou a conversão substancial das oferendas.",
+    "reference": "Sínodo de Roma (1079); Catecismo da Igreja Católica, 1376"
+  },
+  {
+    "id": 682,
+    "question": "Além de dizer que Cristo tem uma só pessoa, o que Calcedônia afirmou sobre as duas naturezas?",
+    "options": [
+      "Que estão unidas sem confusão, sem mudança, sem divisão, sem separação",
+      "Que estão unidas só pela vontade, como dois amigos que se querem bem",
+      "Que estavam separadas na terra e se uniram depois da Ascensão",
+      "Que se misturaram e formaram uma terceira natureza, nova e única"
+    ],
+    "answer": 0,
+    "explanation": "As quatro negações respondem aos dois erros: misturar as naturezas, como Eutiques, ou separá-las, como Nestório.",
+    "reference": "Concílio de Calcedônia (451); Catecismo da Igreja Católica, 467"
+  },
+  {
+    "id": 683,
+    "question": "Que obra de São Basílio Magno defendeu a divindade do Espírito Santo contra os pneumatômacos?",
+    "options": [
+      "A Cidade de Deus",
+      "A Vida de Santo Antão",
+      "Diálogo com Trifão",
+      "Tratado sobre o Espírito Santo"
+    ],
+    "answer": 3,
+    "explanation": "Basílio mostrou que a Igreja glorifica o Espírito com o Pai e o Filho. O Credo de 381 repetiu essa ideia: \"com o Pai e o Filho é adorado e glorificado\".",
+    "reference": "São Basílio, Tratado sobre o Espírito Santo"
+  }
+]

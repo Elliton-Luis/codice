@@ -18,7 +18,7 @@ function withBanks(t, change = () => {}) {
     const folder = mkdtempSync(path.join(tmpdir(), 'codice-banks-'));
     t.after(() => rmSync(folder, { recursive: true, force: true }));
     let id = 0;
-    for (const category of ['biblia', 'santos', 'concilios', 'igreja']) {
+    for (const category of ['biblia', 'santos', 'concilios', 'heresias', 'igreja']) {
         mkdirSync(path.join(folder, category));
         for (const level of ['easy', 'medium', 'hard']) {
             const count = category === 'biblia' && level === 'easy' ? 7 : 1;

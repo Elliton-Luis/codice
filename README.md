@@ -27,7 +27,8 @@ Um quiz bíblico e teológico interativo, com perguntas de diferentes níveis de
 - [x] Exportar resultados
 - [x] PWA
 - [x] Temas em dois níveis, sempre com a opção "toda"
-- [ ] Temas novos: Antigo e Novo Testamento, Cartas Paulinas, Igreja Primitiva e Heresias
+- [x] Tema Heresias, na janela História
+- [ ] Temas novos: Antigo e Novo Testamento, Cartas Paulinas e Igreja Primitiva
 - [ ] Sistema de pontuação com multiplicadores
 
 ## 🛠️ Como executar

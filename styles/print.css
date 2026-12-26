@@ -179,5 +179,14 @@
     opacity: 0.85;
 }
 
-.print-card .rosette { width: 110px; height: 110px; margin: 0 auto 14px; }
-.print-card .divider { width: 260px; height: 14px; margin: 0 auto 30px; }
+/* Sem margem nos SVG: o html2canvas a copia para dentro do desenho e o empurra para fora. */
+.print-card svg { display: inline-block; margin: 0; }
+.print-card .rosette { width: 110px; height: 110px; }
+.print-card .divider { width: 260px; height: 14px; }
+.print-card .print-title { margin-top: 10px; }
+#print-content { margin-top: 26px; }
+
+/* Na imagem, o 1 da fonte de título parece a letra I. */
+.print-hero-value, .print-stat-value, .print-table td, .print-footer-date { font-family: var(--text-font); }
+.print-table th, .print-table td { padding-inline: 4px; }
+.print-table th { font-size: 0.8em; }
