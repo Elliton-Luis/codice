@@ -4,7 +4,7 @@
     "question": "Em quais concílios do século IV foi definido o cânon completo da Bíblia Católica?",
     "options": [
       "Hipona (393) e Cartago (397)",
-      "Nicéia (325)",
+      "Niceia (325)",
       "Éfeso (431)",
       "Calcedônia (451)"
     ],
@@ -31,7 +31,7 @@
     "options": [
       "Concílio de Latrão IV",
       "Concílio de Trento",
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Éfeso"
     ],
     "answer": 0,
@@ -55,13 +55,13 @@
     "id": 167,
     "question": "Qual concílio afirmou que o Filho é da mesma substância que o Pai?",
     "options": [
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Constantinopla I",
       "Concílio de Éfeso",
       "Concílio de Calcedônia"
     ],
     "answer": 0,
-    "explanation": "Nicéia (325) introduziu no Credo o termo da mesma substância, igual ao Pai.",
+    "explanation": "Niceia (325) introduziu no Credo o termo da mesma substância, igual ao Pai.",
     "reference": "Credo Niceno"
   },
   {
@@ -84,7 +84,7 @@
       "Concílio de Calcedônia",
       "Concílio de Constantinopla I",
       "Concílio de Éfeso",
-      "Concílio de Nicéia"
+      "Concílio de Niceia"
     ],
     "answer": 0,
     "explanation": "Calcedônia (451) respondeu a Eutiques, que confundia as naturezas de Cristo.",
@@ -105,7 +105,7 @@
   },
   {
     "id": 260,
-    "question": "O que o Concílio de Nicéia decidiu sobre a data da Páscoa?",
+    "question": "O que o Concílio de Niceia decidiu sobre a data da Páscoa?",
     "options": [
       "Que a Páscoa não seguisse o calendário judaico",
       "Que a Páscoa fosse em qualquer dia",
@@ -113,8 +113,8 @@
       "Que a Páscoa fosse em dezembro"
     ],
     "answer": 0,
-    "explanation": "Nicéia estabeleceu que a Páscoa seria celebrada no domingo, sem depender do calendário judaico.",
-    "reference": "Concílio de Nicéia"
+    "explanation": "Niceia estabeleceu que a Páscoa seria celebrada no domingo, sem depender do calendário judaico.",
+    "reference": "Concílio de Niceia"
   },
   {
     "id": 261,
@@ -122,16 +122,16 @@
     "options": [
       "Concílio de Constantinopla II",
       "Concílio de Constantinopla III",
-      "Concílio de Nicéia II",
+      "Concílio de Niceia II",
       "Concílio de Latrão"
     ],
     "answer": 0,
-    "explanation": "Constantinopla II (553) condenou os Três Capítulos, textos de teólogos nestorianos.",
+    "explanation": "Constantinopla II (553) condenou os Três Capítulos, escritos de três teólogos acusados de nestorianismo.",
     "reference": "Concílio de Constantinopla II"
   },
   {
     "id": 262,
-    "question": "Qual concílio reafirmou a doutrina do purgatório e das indulgências?",
+    "question": "Qual concílio, em 1563, reafirmou a doutrina do purgatório e das indulgências?",
     "options": [
       "Concílio de Trento",
       "Concílio de Latrão",
@@ -144,7 +144,7 @@
   },
   {
     "id": 263,
-    "question": "Qual concílio do século XV entrou em conflito com o Papa sobre a autoridade conciliar?",
+    "question": "Qual concílio do século XV entrou em conflito com o Papa Eugênio IV sobre a autoridade conciliar?",
     "options": [
       "Concílio de Basileia",
       "Concílio de Constança",
@@ -152,7 +152,7 @@
       "Concílio de Pisa"
     ],
     "answer": 0,
-    "explanation": "Basileia-Ferrara-Florença teve tensões entre conciliarismo e primado papal.",
+    "explanation": "Basileia, aberto em 1431, defendeu que o concílio estava acima do Papa.",
     "reference": "Concílio de Basileia"
   },
   {
@@ -302,7 +302,7 @@
     "id": 450,
     "question": "Qual foi o oitavo concílio ecumênico da Igreja, celebrado no século IX?",
     "options": [
-      "Nicéia II",
+      "Niceia II",
       "Constantinopla III",
       "Constantinopla IV",
       "Latrão IV"
@@ -313,7 +313,7 @@
   },
   {
     "id": 452,
-    "question": "Qual concílio do século XII renovou as leis sobre a continência e o celibato do clero, exigindo abstinência dos ministros ordenados?",
+    "question": "Qual concílio, em 1139, renovou as leis sobre a continência e o celibato do clero, exigindo abstinência dos ministros ordenados?",
     "options": [
       "Concílio de Constança",
       "I Concílio de Latrão",
@@ -326,7 +326,7 @@
   },
   {
     "id": 453,
-    "question": "Qual concílio do século XII condenou os hereges valdenses e os cátaros, também chamados albigenses?",
+    "question": "Qual concílio, em 1179, condenou os cátaros, também chamados albigenses?",
     "options": [
       "V Concílio de Latrão",
       "III Concílio de Latrão",
@@ -334,7 +334,7 @@
       "I Concílio de Lyon"
     ],
     "answer": 1,
-    "explanation": "O Terceiro Concílio de Latrão (1179), sob Alexandre III, condenou os valdenses e os cátaros (albigenses) e seus seguidores.",
+    "explanation": "O Terceiro Concílio de Latrão (1179), sob Alexandre III, condenou os cátaros (albigenses) e seus seguidores. Os valdenses foram condenados em 1184.",
     "reference": "História da Igreja"
   },
   {
@@ -352,7 +352,7 @@
   },
   {
     "id": 458,
-    "question": "Qual imperador deu apoio decisivo à realização do Concílio de Constança, aberto em 1414 para superar o Grande Cisma do Ocidente?",
+    "question": "Qual rei, depois coroado imperador, deu apoio decisivo à realização do Concílio de Constança, aberto em 1414 para superar o Grande Cisma do Ocidente?",
     "options": [
       "Sigismundo",
       "Carlos Magno",
@@ -360,7 +360,7 @@
       "Otão III"
     ],
     "answer": 0,
-    "explanation": "O imperador Sigismundo apoiou a convocação do Concílio de Constança (1414-1418), que encerrou a crise dos papas rivais.",
+    "explanation": "Sigismundo, coroado imperador em 1433, apoiou a convocação do Concílio de Constança (1414-1418), que encerrou a crise dos papas rivais.",
     "reference": "História da Igreja"
   }
 ]

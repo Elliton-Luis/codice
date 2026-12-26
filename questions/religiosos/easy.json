@@ -279,7 +279,7 @@
       "Religiosa desde a infância",
       "Eremita no deserto",
       "Casada e mãe de filhos",
-      "Viúva que nunca se casou"
+      "Professora de meninas"
     ],
     "answer": 2,
     "explanation": "Santa Rita de Cássia foi casada com Paulo Mancini, teve filhos e, após o assassinato do marido, entrou para o convento.",
@@ -412,7 +412,7 @@
       "São Filipe Néri"
     ],
     "answer": 3,
-    "explanation": "São Filipe Néri dedicou-se à juventude e à oração em Roma no século XVI, fundando o Oratório; sua alegria contagiante lhe valeu o título de Apóstolo de Roma.",
+    "explanation": "São Filipe Néri dedicou-se à juventude e à oração em Roma no século XVI, fundando o Oratório; seu apostolado na cidade lhe valeu o título de Apóstolo de Roma.",
     "reference": "Vida de São Filipe Néri"
   },
   {
@@ -425,7 +425,7 @@
       "Santa Hildegarda de Bingen"
     ],
     "answer": 2,
-    "explanation": "Santa Escolástica, irmã de São Bento, consagrou-se a Deus e, conforme São Gregório Magno, reuniu irmãs seguindo a regra do irmão; é tida como a fundadora do ramo feminino beneditino.",
+    "explanation": "Santa Escolástica, irmã de São Bento, consagrou-se a Deus desde jovem, como conta São Gregório Magno; a tradição a tem como a fundadora do ramo feminino beneditino.",
     "reference": "Diálogos de São Gregório Magno (livro II)"
   },
   {
@@ -451,8 +451,8 @@
       "São Pio de Pietrelcina"
     ],
     "answer": 1,
-    "explanation": "Dom Bosco narrou que, aos nove anos, sonhou com lobos, cães e ovelhas que uma Senhora transformava em cordeiros; ele via nesse sonho o germe de sua vocação junto aos jovens.",
-    "reference": "Memórias Biográficas de São João Bosco (sonho dos nove anos)"
+    "explanation": "Dom Bosco narrou que, aos nove anos, viu em sonho cabritos, cães, gatos e ursos, que se tornaram cordeiros diante de uma Senhora; ele via nesse sonho o germe de sua vocação junto aos jovens.",
+    "reference": "São João Bosco, Memórias do Oratório (sonho dos nove anos)"
   },
   {
     "id": 569,

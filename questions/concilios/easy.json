@@ -9,20 +9,20 @@
       "Que a circuncisão era obrigatória para todos os cristãos"
     ],
     "answer": 0,
-    "explanation": "No Concílio de Jerusalém, a Igreja decidiu que os cristãos não judeus não precisavam se circuncidar, apenas evitar a idolatria e a impureza.",
+    "explanation": "No Concílio de Jerusalém, a Igreja decidiu que os cristãos não judeus não precisavam se circuncidar, apenas evitar a carne oferecida aos ídolos, o sangue, a carne sufocada e a imoralidade.",
     "reference": "Atos 15:1-29"
   },
   {
     "id": 156,
     "question": "Qual concílio, no ano 325, definiu a divindade de Jesus Cristo contra o arianismo?",
     "options": [
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Éfeso",
       "Concílio de Calcedônia",
       "Concílio de Trento"
     ],
     "answer": 0,
-    "explanation": "O Concílio de Nicéia (325) condenou o arianismo e redigiu o início do Credo.",
+    "explanation": "O Concílio de Niceia (325) condenou o arianismo e redigiu o início do Credo.",
     "reference": "Credo Niceno"
   },
   {
@@ -66,11 +66,11 @@
   },
   {
     "id": 169,
-    "question": "Qual concílio condenou o pelagianismo, que negava a necessidade da graça?",
+    "question": "Qual concílio, em 418, condenou o pelagianismo, que negava a necessidade da graça?",
     "options": [
       "Concílio de Cartago",
       "Concílio de Éfeso",
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Calcedônia"
     ],
     "answer": 0,
@@ -82,7 +82,7 @@
     "question": "Qual concílio, em 431, definiu Maria como Mãe de Deus?",
     "options": [
       "Concílio de Éfeso",
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Calcedônia",
       "Concílio de Constantinopla"
     ],
@@ -96,7 +96,7 @@
     "options": [
       "Concílio de Calcedônia",
       "Concílio de Éfeso",
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Latrão"
     ],
     "answer": 0,
@@ -108,7 +108,7 @@
     "question": "Qual concílio, em 381, completou o Credo afirmando a divindade do Espírito Santo?",
     "options": [
       "Concílio de Constantinopla I",
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Éfeso",
       "Concílio de Calcedônia"
     ],
@@ -146,13 +146,13 @@
     "id": 238,
     "question": "Qual é considerado o primeiro concílio ecumênico da história?",
     "options": [
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Constantinopla",
       "Concílio de Éfeso",
       "Concílio de Calcedônia"
     ],
     "answer": 0,
-    "explanation": "Nicéia (325) foi o primeiro concílio ecumênico, convocado para defender a fé.",
+    "explanation": "Niceia (325) foi o primeiro concílio ecumênico, convocado para defender a fé.",
     "reference": "História da Igreja"
   },
   {
@@ -172,13 +172,13 @@
     "id": 240,
     "question": "Qual concílio foi convocado pelo imperador Constantino para resolver a controvérsia ariana?",
     "options": [
-      "Concílio de Nicéia",
+      "Concílio de Niceia",
       "Concílio de Trento",
       "Concílio de Éfeso",
       "Concílio de Florença"
     ],
     "answer": 0,
-    "explanation": "Constantino convocou Nicéia (325) para pacificar a Igreja diante do arianismo.",
+    "explanation": "Constantino convocou Niceia (325) para pacificar a Igreja diante do arianismo.",
     "reference": "História da Igreja"
   },
   {
@@ -237,7 +237,7 @@
     "id": 245,
     "question": "Como os católicos devem acolher os decretos de um concílio ecumênico confirmados pelo Papa?",
     "options": [
-      "Como doutrina de fé que deve ser seguida",
+      "Como ensinamento da Igreja que se deve seguir",
       "Como simples sugestões",
       "Como leis de um só país",
       "Como regras opcionais"
@@ -248,7 +248,7 @@
   },
   {
     "id": 246,
-    "question": "Em que ano foi realizado o primeiro Concílio de Nicéia?",
+    "question": "Em que ano foi realizado o primeiro Concílio de Niceia?",
     "options": [
       "325",
       "381",
@@ -256,7 +256,7 @@
       "451"
     ],
     "answer": 0,
-    "explanation": "O Concílio de Nicéia ocorreu no ano 325.",
+    "explanation": "O Concílio de Niceia ocorreu no ano 325.",
     "reference": "História da Igreja"
   },
   {
@@ -274,15 +274,15 @@
   },
   {
     "id": 445,
-    "question": "Depois de Nicéia (325) e Constantinopla I (381), qual foi o terceiro concílio ecumênico da história?",
+    "question": "Depois de Niceia (325) e Constantinopla I (381), qual foi o terceiro concílio ecumênico da história?",
     "options": [
-      "Nicéia II",
+      "Niceia II",
       "Calcedônia",
       "Concílio de Éfeso",
       "Concílio de Trento"
     ],
     "answer": 2,
-    "explanation": "O Concílio de Éfeso, em 431, é o terceiro concílio ecumênico; os dois primeiros foram Nicéia I e Constantinopla I.",
+    "explanation": "O Concílio de Éfeso, em 431, é o terceiro concílio ecumênico; os dois primeiros foram Niceia I e Constantinopla I.",
     "reference": "História da Igreja"
   },
   {
@@ -291,7 +291,7 @@
     "options": [
       "Latrão I",
       "Constantinopla III",
-      "Nicéia II",
+      "Niceia II",
       "Constantinopla II"
     ],
     "answer": 1,

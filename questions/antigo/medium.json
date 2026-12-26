@@ -58,11 +58,11 @@
       "Joquebede",
       "Miriã",
       "Séfora",
-      "Zípora"
+      "Raquel"
     ],
     "answer": 0,
     "explanation": "Joquebede escondeu o bebê Moisés no cesto às margens do Nilo.",
-    "reference": "Êxodo 2:2-3"
+    "reference": "Êxodo 2:2-3; 6:20"
   },
   {
     "id": 57,
@@ -96,7 +96,7 @@
     "options": [
       "Miqueias",
       "Amós",
-      "Oséias",
+      "Oseias",
       "Joel"
     ],
     "answer": 0,
@@ -147,12 +147,12 @@
     "question": "Qual profeta é conhecido como o \"profeta chorão\"?",
     "options": [
       "Jeremias",
-      "Oséias",
+      "Oseias",
       "Joel",
       "Zacarias"
     ],
     "answer": 0,
-    "explanation": "Jeremias, autor das Lamentações, é chamado de profeta chorão.",
+    "explanation": "Jeremias, a quem a tradição atribui as Lamentações, é chamado de profeta chorão.",
     "reference": "Livro das Lamentações"
   },
   {
@@ -172,14 +172,14 @@
     "id": 93,
     "question": "Qual profeta casou-se com Gômer como sinal do amor fiel de Deus?",
     "options": [
-      "Oséias",
+      "Oseias",
       "Amós",
       "Miqueias",
       "Naum"
     ],
     "answer": 0,
-    "explanation": "Oséias casou-se com Gômer para simbolizar a fidelidade de Deus a Israel.",
-    "reference": "Oséias 1:2"
+    "explanation": "Oseias casou-se com Gômer para simbolizar a fidelidade de Deus a Israel.",
+    "reference": "Oseias 1:2"
   },
   {
     "id": 111,
@@ -225,12 +225,12 @@
     "question": "Em qual montanha Moisés viu a sarça ardente?",
     "options": [
       "Monte Horeb",
-      "Monte Sinai",
+      "Monte Tabor",
       "Monte Nebo",
       "Monte Carmelo"
     ],
     "answer": 0,
-    "explanation": "Moisés viu a sarça ardente no Monte Horeb, o monte de Deus.",
+    "explanation": "Moisés viu a sarça ardente no Monte Horeb, o monte de Deus, também chamado de Sinai.",
     "reference": "Êxodo 3:1-2"
   },
   {
@@ -264,7 +264,7 @@
     "question": "O que significa o nome \"Israel\", dado por Deus a Jacó após a luta no vau de Jaboc?",
     "options": [
       "Aquele que luta com Deus",
-      "Príncipe de Deus",
+      "Servo de Deus",
       "Deus é a minha luz",
       "Pai de muitas nações"
     ],
@@ -334,7 +334,7 @@
       "Profeta do reino do norte"
     ],
     "answer": 0,
-    "explanation": "Baruc, filho de Nerias, era escriba e colaborador íntimo do profeta Jeremias, tendo escrito seu livro na Babilônia durante o exílio.",
+    "explanation": "Baruc, filho de Nerias, era escriba e colaborador íntimo do profeta Jeremias, e o livro diz que ele o escreveu na Babilônia durante o exílio.",
     "reference": "Baruc 1:1"
   },
   {
@@ -490,7 +490,7 @@
       "Príncipe da paz"
     ],
     "answer": 0,
-    "explanation": "Deus anunciou a Davi que seu filho Seria chamado Salomão, pois em seus dias reinaria a paz em Israel.",
+    "explanation": "Deus anunciou a Davi que seu filho seria chamado Salomão, pois em seus dias reinaria a paz em Israel.",
     "reference": "1 Crônicas 22:9"
   },
   {

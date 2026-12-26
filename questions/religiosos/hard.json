@@ -1,7 +1,7 @@
 [
   {
     "id": 154,
-    "question": "Qual bispo evangelizador da Irlanda explicava a Trindade com um trevo?",
+    "question": "Segundo a tradição, qual bispo evangelizador da Irlanda explicava a Trindade com um trevo?",
     "options": [
       "São Patrício",
       "São Columbano",
@@ -9,8 +9,8 @@
       "São Bonifácio"
     ],
     "answer": 0,
-    "explanation": "São Patrício, apóstolo da Irlanda, usava o trevo de três folhas para falar da Santíssima Trindade.",
-    "reference": "Confissão de São Patrício"
+    "explanation": "São Patrício, apóstolo da Irlanda, aparece nas lendas com o trevo de três folhas, imagem da Santíssima Trindade.",
+    "reference": "Tradição da Igreja"
   },
   {
     "id": 228,
@@ -61,7 +61,7 @@
       "Santa Margarida da Escócia"
     ],
     "answer": 0,
-    "explanation": "Isabel de Aragão, casada com D. Dinis de Portugal, dedicou-se aos pobres e à pacificação do reino, inclusive entre o marido e o filho; viúva, entrou para as Clarissas e morreu em Estremoz em 1336.",
+    "explanation": "Isabel de Aragão, casada com D. Dinis de Portugal, dedicou-se aos pobres e à pacificação do reino, inclusive entre o marido e o filho; viúva, recolheu-se junto às Clarissas de Coimbra, como terciária, e morreu em Estremoz em 1336.",
     "reference": "Vida de Santa Isabel de Portugal; Martirológio Romano, 4 de julho"
   },
   {

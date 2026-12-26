@@ -14,7 +14,7 @@
   },
   {
     "id": 120,
-    "question": "Qual mulher é saudada por Paulo como diaconisa da igreja de Cencréia?",
+    "question": "Qual mulher é saudada por Paulo como diaconisa da igreja de Cencreia?",
     "options": [
       "Febe",
       "Priscila",
@@ -22,7 +22,7 @@
       "Júnia"
     ],
     "answer": 0,
-    "explanation": "Paulo saúda Febe, diaconisa da igreja de Cencréia, em Romanos.",
+    "explanation": "Paulo saúda Febe, diaconisa da igreja de Cencreia, em Romanos.",
     "reference": "Romanos 16:1-2"
   },
   {
@@ -40,7 +40,7 @@
   },
   {
     "id": 187,
-    "question": "Qual dia os cristãos celebram a Ressurreição de Cristo?",
+    "question": "Em qual dia os cristãos celebram a Ressurreição de Cristo?",
     "options": [
       "Domingo",
       "Sábado",

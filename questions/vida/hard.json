@@ -43,7 +43,7 @@
     "question": "Qual expressão latina indica que o Espírito Santo procede do Pai e do Filho?",
     "options": [
       "Filioque",
-      "Solo Scriptura",
+      "Sola Scriptura",
       "Ex opere operato",
       "Sensus fidelium"
     ],
@@ -70,11 +70,11 @@
     "options": [
       "O Papa e o colégio dos bispos em comunhão com ele",
       "Apenas os cardeais",
-      "Todos os fiéis",
+      "Cada fiel por si mesmo",
       "Os teólogos"
     ],
     "answer": 0,
-    "explanation": "A infalibilidade pertence ao Papa e ao colégio episcopal quando ensinam ex cathedra.",
+    "explanation": "O Papa é infalível quando define uma doutrina ex cathedra. Os bispos o são quando ensinam, com ele, uma doutrina como definitiva.",
     "reference": "Lumen Gentium 25"
   },
   {
@@ -123,11 +123,11 @@
       "Separar e dedicar algo a Deus de modo sagrado",
       "Rezar em voz alta",
       "Abençoar a água",
-      "Consagrar o altar com óleo"
+      "Repetir uma oração em latim"
     ],
     "answer": 0,
     "explanation": "Consagrar é dedicar a Deus, tornando algo sagrado para o culto.",
-    "reference": "Catecismo 1184"
+    "reference": "Catecismo 1672"
   },
   {
     "id": 1003,

@@ -105,7 +105,7 @@
   },
   {
     "id": 342,
-    "question": "Quando os israelitas eram feridos por serpentes no deserto, Moisés ergueu uma serpente de bronze numa haste, e quem a olhava vivia. Para que Jesus aplicou esse episódio em João 3?",
+    "question": "Quando os israelitas eram feridos por serpentes no deserto, Moisés ergueu uma serpente de bronze numa haste, e quem a olhava vivia. A que Jesus aplicou esse episódio em João 3?",
     "options": [
       "Ao próprio Jesus, que seria 'levantado' na cruz para dar a vida eterna a quem nele crê",
       "Ao batismo de João, que lavava os pecados do povo no Jordão",
@@ -199,9 +199,9 @@
     "question": "Na chamada 'hipótese documentária' da crítica bíblica, o Pentateuco teria sido composto a partir de quatro fontes literárias. Por qual sigla tradicional essas fontes são designadas?",
     "options": [
       "JEDP",
-      "JEPD",
-      "PEDJ",
-      "DJEP"
+      "LXX",
+      "INRI",
+      "SPQR"
     ],
     "answer": 0,
     "explanation": "A sigla JEDP reúne as quatro fontes: Javista (J, que usa o nome YHWH), Eloísta (E), Deuteronomista (D) e Sacerdotal (P). Os dois relatos da criação são exemplos clássicos dessa divisão.",
@@ -239,7 +239,7 @@
     "options": [
       "Ezequiel",
       "Isaías",
-      "Oséias",
+      "Oseias",
       "Jeremias"
     ],
     "answer": 3,
@@ -313,7 +313,7 @@
   },
   {
     "id": 372,
-    "question": "Qual livro deuterocanônico foi composto originalmente em grego e, por isso, não integra o cânon hebraico?",
+    "question": "Qual destes livros deuterocanônicos foi composto originalmente em grego?",
     "options": [
       "Eclesiástico (Sirácida)",
       "Sabedoria",
@@ -342,7 +342,7 @@
     "question": "No livro de Daniel, os episódios de Susana, de Bel e o Dragão e a Oração de Azarias com o Cântico dos Três Jovens são considerados, na Bíblia católica:",
     "options": [
       "Parte dos livros sapienciais",
-      "Trechos dos livros proféticos maiores",
+      "Acréscimos feitos por São Jerônimo na Vulgata",
       "Acréscimos deuterocanônicos, ausentes do cânon hebraico",
       "Textos do cânon protestante"
     ],

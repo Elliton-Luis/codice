@@ -17,7 +17,7 @@
     "question": "Qual santo franciscano, autor do Itinerário da Mente para Deus, é o Doutor Seráfico?",
     "options": [
       "São Boaventura",
-      "São Duns Escoto",
+      "Beato João Duns Escoto",
       "Santo Alberto Magno",
       "São Tomás de Aquino"
     ],
@@ -61,7 +61,7 @@
       "São João Paulo I"
     ],
     "answer": 0,
-    "explanation": "São João XXIII, o Papa Bom, convocou o Concílio Vaticano II em 1959.",
+    "explanation": "São João XXIII, o Papa Bom, anunciou o Concílio Vaticano II em 1959 e o abriu em 1962.",
     "reference": "Gaudet Mater Ecclesia"
   },
   {
@@ -186,12 +186,12 @@
     "question": "Qual cardeal jesuíta, hoje santo e Doutor da Igreja, comunicou pessoalmente a Galileu Galilei, em 1616, a advertência do Santo Ofício contra o heliocentrismo?",
     "options": [
       "São Roberto Belarmino",
-      "São Inácio de Loyola",
+      "Santo Inácio de Loyola",
       "São Pedro Canísio",
       "São Francisco de Borja"
     ],
     "answer": 0,
-    "explanation": "Em 26 de fevereiro de 1616, o Cardeal Roberto Belarmino notificou Galileu da condenação da doutrina heliocêntrica pelo Santo Ofício; catorze anos depois, foi o mesmo Belarmino quem expediu o certificado em favor de Galileu.",
+    "explanation": "Em 26 de fevereiro de 1616, o Cardeal Roberto Belarmino notificou Galileu da condenação da doutrina heliocêntrica pelo Santo Ofício; em maio do mesmo ano, o próprio Belarmino escreveu um certificado em favor de Galileu.",
     "reference": "Santo Ofício, admoestação a Galileu (26/02/1616)"
   },
   {
@@ -256,7 +256,7 @@
       "São Basílio Magno"
     ],
     "answer": 0,
-    "explanation": "Cirilo, bispo de Jerusalém, expôs aos catecúmenos as verdades da fé nas famosas Catequeses pré e pós-batismais do século IV; foi declarado Doutor da Igreja pelo Papa Leão XIII em 1882.",
+    "explanation": "Cirilo, bispo de Jerusalém, expôs aos catecúmenos as verdades da fé nas famosas Catequeses pré e pós-batismais do século IV; foi declarado Doutor da Igreja pelo Papa Leão XIII.",
     "reference": "São Cirilo de Jerusalém, Catequeses (séc. IV)"
   },
   {
@@ -322,7 +322,7 @@
     ],
     "answer": 0,
     "explanation": "Segundo o Cronicão de Próspero de Aquitânia, o Papa Leão I encontrou Átila às margens do rio Míncio em 452 e negociou a retirada dos hunos, poupando Roma de nova devastação.",
-    "reference": "Próspero de Aquitânia, Cronicão (452); Martirológio Romano, 11 de novembro"
+    "reference": "Próspero de Aquitânia, Cronicão (452); Martirológio Romano, 10 de novembro"
   },
   {
     "id": 583,

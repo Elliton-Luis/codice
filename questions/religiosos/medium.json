@@ -48,7 +48,7 @@
       "Santa Margarida Maria"
     ],
     "answer": 0,
-    "explanation": "Santa Joana d'Arc, guiada por suas visões, conduziu os exércitos franceses e foi martirizada em 1431.",
+    "explanation": "Santa Joana d'Arc, guiada por suas visões, conduziu os exércitos franceses e morreu na fogueira em 1431.",
     "reference": "Processo de Joana d'Arc"
   },
   {
@@ -92,7 +92,7 @@
   },
   {
     "id": 214,
-    "question": "Qual santa, esposa de um rei da Hungria, doou seus bens aos pobres após ficar viúva?",
+    "question": "Qual santa, filha do rei da Hungria, doou seus bens aos pobres após ficar viúva?",
     "options": [
       "Santa Isabel da Hungria",
       "Santa Edwiges",
@@ -100,7 +100,7 @@
       "Santa Margarida"
     ],
     "answer": 0,
-    "explanation": "Santa Isabel da Hungria, princesa e viúva, dedicou a vida à caridade.",
+    "explanation": "Santa Isabel da Hungria, era filha do rei André II e viúva de Luís IV da Turíngia. Ela dedicou a vida à caridade.",
     "reference": "Vida de Santa Isabel"
   },
   {
@@ -342,7 +342,7 @@
     "question": "Qual noviça das Filhas da Caridade recebeu em 1830 a visão de Nossa Senhora que deu origem à Medalha Milagrosa, com a invocação Ó Maria concebida sem pecado, rogai por nós?",
     "options": [
       "Santa Bernadette Soubirous",
-      "Santa Lúcia de Fátima",
+      "Irmã Lúcia de Fátima",
       "Santa Margarida Maria Alacoque",
       "Santa Catarina Labouré"
     ],
@@ -378,7 +378,7 @@
   },
   {
     "id": 632,
-    "question": "Qual asceta sírio do século V passou os últimos anos de vida sobre o alto de uma coluna, pregando e atendendo peregrinos que vinham de longe?",
+    "question": "Qual asceta sírio do século V passou mais de trinta anos sobre o alto de uma coluna, pregando e atendendo peregrinos que vinham de longe?",
     "options": [
       "São Simeão Estilita",
       "Santo Antão",
@@ -386,7 +386,7 @@
       "São Bernardo de Claraval"
     ],
     "answer": 0,
-    "explanation": "Para fugir das multidões que o procuravam, Simeão subiu a um estilobato, uma coluna com plataforma, onde viveu por décadas em oração e penitência perto de Antioquia; morreu em 459.",
+    "explanation": "Para fugir das multidões que o procuravam, Simeão subiu a uma coluna com plataforma, onde viveu por décadas em oração e penitência perto de Antioquia; morreu em 459.",
     "reference": "Teodoreto de Ciro, História Religiosa (São Simeão Estilita)"
   },
   {

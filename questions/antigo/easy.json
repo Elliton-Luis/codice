@@ -370,10 +370,10 @@
       "Caim",
       "Seth",
       "Enoque",
-      "Abel"
+      "Jafé"
     ],
     "answer": 0,
-    "explanation": "Caim deu o primeiro fratricídio da história, matando o irmão Abel, conforme o livro do Gênesis.",
+    "explanation": "Caim cometeu o primeiro fratricídio da história, matando o irmão Abel, conforme o livro do Gênesis.",
     "reference": "Gênesis 4:8"
   },
   {
@@ -391,7 +391,7 @@
   },
   {
     "id": 304,
-    "question": "Qual filho Abraão foi pedido por Deus em sacrifício no monte Moriá, poupado depois pela intervenção divina?",
+    "question": "Qual filho de Abraão Deus pediu em sacrifício no monte Moriá e depois poupou?",
     "options": [
       "Isaac",
       "Ismael",
@@ -511,8 +511,8 @@
     "question": "Qual livro da Bíblia reúne máximas e sentenças de sabedoria atribuídas ao rei Salomão?",
     "options": [
       "Salmos",
-      "Eclesiastes",
-      "Cânticos dos Cânticos",
+      "Lamentações",
+      "Jó",
       "Provérbios"
     ],
     "answer": 3,
@@ -525,11 +525,11 @@
     "options": [
       "Eliseu",
       "Amós",
-      "Oséias",
+      "Oseias",
       "Ageu"
     ],
     "answer": 0,
-    "explanation": "Ao cair do manto de Elias do céu, Eliseu o recolheu e tornou-se o herdeiro de seu ministério, realizando muitos milagres.",
+    "explanation": "Quando o manto de Elias caiu, Eliseu o recolheu e tornou-se o herdeiro de seu ministério, realizando muitos milagres.",
     "reference": "2 Reis 2:13-15"
   },
   {
@@ -573,7 +573,7 @@
   },
   {
     "id": 318,
-    "question": "Qual jovem piedoso do Antigo Testamento viajou acompanhado do anjo Rafael, que o ajudou em pessoa disfarçada?",
+    "question": "Qual jovem piedoso do Antigo Testamento viajou acompanhado do anjo Rafael, que se apresentou disfarçado?",
     "options": [
       "Neemias",
       "Baruc",
@@ -581,7 +581,7 @@
       "Esdras"
     ],
     "answer": 2,
-    "explanation": "O jovem Tobias partiu em viagem acompanhado de um companheiro de viagem, que se revelou ser o anjo Rafael, 'um dos sete anjos que estão diante de Deus'.",
+    "explanation": "O jovem Tobias partiu em viagem com um companheiro, que no fim se revelou ser o anjo Rafael, 'um dos sete anjos que estão diante de Deus'.",
     "reference": "Tobias 12:15"
   }
 ]
