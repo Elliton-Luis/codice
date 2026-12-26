@@ -193,5 +193,135 @@
     "answer": 3,
     "explanation": "Paulo responde: \"Acaso Cristo está dividido?\". Um planta, outro rega, mas é Deus quem faz crescer.",
     "reference": "1 Coríntios 1,12-13; 3,6"
+  },
+  {
+    "id": 791,
+    "question": "Que gesto São Paulo recomenda a Timóteo não fazer com pressa sobre ninguém?",
+    "options": [
+      "Impor as mãos",
+      "Lavar os pés",
+      "Partir o pão",
+      "Ungir com óleo"
+    ],
+    "answer": 0,
+    "explanation": "A imposição das mãos transmitia o ministério. Paulo pede cuidado na escolha dos ministros.",
+    "reference": "1 Timóteo 5,22"
+  },
+  {
+    "id": 792,
+    "question": "O que São Paulo diz que é \"poder de Deus\" para quem se salva e loucura para quem se perde?",
+    "options": [
+      "A Lei de Moisés",
+      "A sabedoria dos gregos",
+      "A linguagem da cruz",
+      "A força de Roma"
+    ],
+    "answer": 2,
+    "explanation": "Os judeus pediam sinais e os gregos buscavam sabedoria. Paulo anuncia Cristo crucificado.",
+    "reference": "1 Coríntios 1,18-24"
+  },
+  {
+    "id": 793,
+    "question": "Segundo Romanos 6, o que acontece conosco no Batismo?",
+    "options": [
+      "Recebemos de volta a Lei de Moisés",
+      "Deixamos de sentir qualquer tentação",
+      "Passamos a conhecer o futuro",
+      "Morremos e ressuscitamos com Cristo"
+    ],
+    "answer": 3,
+    "explanation": "Mergulhar na água é imagem do sepulcro; sair dela é imagem da vida nova.",
+    "reference": "Romanos 6,3-5"
+  },
+  {
+    "id": 794,
+    "question": "Qual é o único mandamento \"acompanhado de uma promessa\", segundo a Carta aos Efésios?",
+    "options": [
+      "Não matar",
+      "Honrar pai e mãe",
+      "Guardar o sábado",
+      "Não roubar"
+    ],
+    "answer": 1,
+    "explanation": "A promessa é \"para que sejas feliz e tenhas longa vida sobre a terra\".",
+    "reference": "Efésios 6,2-3"
+  },
+  {
+    "id": 795,
+    "question": "Que grande mistério São Paulo vê na união entre marido e mulher?",
+    "options": [
+      "A união de Moisés e de Israel",
+      "A união do céu com as estrelas",
+      "A união de Cristo e da Igreja",
+      "A união dos anjos com os homens"
+    ],
+    "answer": 2,
+    "explanation": "Por isso o matrimônio cristão é sinal do amor fiel de Cristo.",
+    "reference": "Efésios 5,31-32"
+  },
+  {
+    "id": 796,
+    "question": "O que São Paulo manda fazer antes de comer do pão e beber do cálice do Senhor?",
+    "options": [
+      "Examinar a si mesmo",
+      "Lavar as mãos três vezes",
+      "Subir ao Templo",
+      "Dar um banquete"
+    ],
+    "answer": 0,
+    "explanation": "Quem comunga sem respeito \"torna-se culpado do corpo e do sangue do Senhor\".",
+    "reference": "1 Coríntios 11,27-29"
+  },
+  {
+    "id": 797,
+    "question": "Para quem São Paulo organizou uma coleta entre as comunidades da Grécia?",
+    "options": [
+      "Os soldados romanos de Filipos",
+      "Os cristãos pobres de Jerusalém",
+      "Os sacerdotes do Templo",
+      "Os navegantes de Malta"
+    ],
+    "answer": 1,
+    "explanation": "O gesto unia as Igrejas vindas do paganismo à Igreja-mãe.",
+    "reference": "2 Coríntios 8-9; Romanos 15,25-26"
+  },
+  {
+    "id": 798,
+    "question": "O que São Paulo diz que é \"templo do Deus vivo\"?",
+    "options": [
+      "O palácio de César",
+      "O monte Sinai",
+      "A cidade de Atenas",
+      "A comunidade dos fiéis"
+    ],
+    "answer": 3,
+    "explanation": "\"Nós somos o templo do Deus vivo.\" A Igreja é feita, antes de tudo, de pessoas.",
+    "reference": "2 Coríntios 6,16"
+  },
+  {
+    "id": 799,
+    "question": "Que título São Paulo dá a Cristo ao dizer que há um só entre Deus e os homens?",
+    "options": [
+      "Mediador",
+      "Escriba",
+      "Profeta",
+      "Rabino"
+    ],
+    "answer": 0,
+    "explanation": "\"Há um só Deus e um só mediador entre Deus e os homens, o homem Cristo Jesus.\"",
+    "reference": "1 Timóteo 2,5"
+  },
+  {
+    "id": 800,
+    "question": "O que São Paulo afirma sobre toda a Escritura, na Segunda Carta a Timóteo?",
+    "options": [
+      "Que só os sacerdotes podem ler em voz alta",
+      "Que vale apenas até a vinda de Jesus",
+      "Que é inspirada por Deus e útil para ensinar",
+      "Que deve ser guardada em segredo"
+    ],
+    "answer": 2,
+    "explanation": "Ela serve para ensinar, corrigir e educar na justiça.",
+    "reference": "2 Timóteo 3,16"
   }
 ]

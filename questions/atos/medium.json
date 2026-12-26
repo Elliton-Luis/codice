@@ -141,5 +141,187 @@
     "answer": 0,
     "explanation": "O Senhor enviou Ananias a Saulo, que impôs-lhe as mãos, devolveu-lhe a vista e o batizou em Damasco.",
     "reference": "Atos 9:17-18"
+  },
+  {
+    "id": 827,
+    "question": "Que mulher, vendedora de púrpura, foi batizada por São Paulo em Filipos?",
+    "options": [
+      "Dâmaris",
+      "Tabita",
+      "Lídia",
+      "Priscila"
+    ],
+    "answer": 2,
+    "explanation": "\"O Senhor lhe abriu o coração.\" A casa dela acolheu Paulo e a comunidade.",
+    "reference": "Atos 16,14-15"
+  },
+  {
+    "id": 828,
+    "question": "Em que cidade São Paulo falou do altar \"ao deus desconhecido\"?",
+    "options": [
+      "Atenas",
+      "Corinto",
+      "Éfeso",
+      "Tarso"
+    ],
+    "answer": 0,
+    "explanation": "No Areópago, ele partiu da busca religiosa dos gregos para anunciar o Deus vivo.",
+    "reference": "Atos 17,22-23"
+  },
+  {
+    "id": 829,
+    "question": "Que jovem adormeceu na janela e caiu, durante um longo discurso de São Paulo?",
+    "options": [
+      "Onésimo",
+      "Êutico",
+      "Tíquico",
+      "Trófimo"
+    ],
+    "answer": 1,
+    "explanation": "Paulo o abraçou e disse que ele estava vivo. Era o primeiro dia da semana, e todos partiam o pão.",
+    "reference": "Atos 20,7-12"
+  },
+  {
+    "id": 830,
+    "question": "Quem quis comprar com dinheiro o poder de dar o Espírito Santo?",
+    "options": [
+      "Elimas, o mago",
+      "Demétrio, o ourives",
+      "Félix, o governador",
+      "Simão, o mago"
+    ],
+    "answer": 3,
+    "explanation": "Do nome dele vem a palavra \"simonia\", a compra e venda de coisas sagradas.",
+    "reference": "Atos 8,18-20; Catecismo da Igreja Católica, 2121"
+  },
+  {
+    "id": 831,
+    "question": "Que discípula de Jope, que fazia roupas para as viúvas, Pedro trouxe de volta à vida?",
+    "options": [
+      "Tabita",
+      "Rode",
+      "Safira",
+      "Berenice"
+    ],
+    "answer": 0,
+    "explanation": "Ela também se chamava Dorcas. As viúvas mostraram a Pedro as túnicas que ela tinha feito.",
+    "reference": "Atos 9,36-42"
+  },
+  {
+    "id": 832,
+    "question": "Por que os ourives de Éfeso provocaram um tumulto contra São Paulo?",
+    "options": [
+      "Não aceitavam pagar impostos ao governador",
+      "Queriam expulsar os soldados da cidade",
+      "Perdiam a venda de imagens da deusa Ártemis",
+      "Pediam a construção de uma nova sinagoga"
+    ],
+    "answer": 2,
+    "explanation": "Demétrio dizia que a pregação de Paulo acabava com o negócio dos templos de prata.",
+    "reference": "Atos 19,23-28"
+  },
+  {
+    "id": 833,
+    "question": "Que conselho o mestre Gamaliel deu ao Sinédrio sobre os apóstolos?",
+    "options": [
+      "Prendê-los até que negassem o nome de Jesus diante do povo",
+      "Enviá-los a Roma, para que o imperador os julgasse",
+      "Expulsá-los da cidade antes da festa da Páscoa",
+      "Deixá-los, pois, se a obra fosse de Deus, ninguém a destruiria"
+    ],
+    "answer": 3,
+    "explanation": "Gamaliel era fariseu, respeitado por todos. Paulo foi seu aluno.",
+    "reference": "Atos 5,34-39"
+  },
+  {
+    "id": 834,
+    "question": "A quem a Carta aos Hebreus compara Cristo quando o chama sacerdote para sempre?",
+    "options": [
+      "Aarão",
+      "Melquisedeque",
+      "Samuel",
+      "Zacarias"
+    ],
+    "answer": 1,
+    "explanation": "Melquisedeque era rei e sacerdote, sem relação com a tribo de Levi. O sacerdócio de Cristo também não vem dela.",
+    "reference": "Hebreus 7,1-17"
+  },
+  {
+    "id": 835,
+    "question": "Como a Carta aos Hebreus define a fé?",
+    "options": [
+      "A lembrança do que passou e a certeza do que se toca",
+      "O conhecimento da Lei e o respeito pelos sacrifícios",
+      "A garantia do que se espera e a prova do que não se vê",
+      "A coragem na guerra e a paciência na velhice"
+    ],
+    "answer": 2,
+    "explanation": "O capítulo segue com os exemplos de Abel, Noé, Abraão e Moisés.",
+    "reference": "Hebreus 11,1"
+  },
+  {
+    "id": 836,
+    "question": "O que simboliza o incenso nas visões do Apocalipse?",
+    "options": [
+      "As orações dos santos",
+      "As riquezas da terra",
+      "Os pecados do povo",
+      "As guerras dos reis"
+    ],
+    "answer": 0,
+    "explanation": "Os anciãos trazem taças de ouro cheias de perfume. A liturgia usa o incenso com o mesmo sentido.",
+    "reference": "Apocalipse 5,8; 8,3-4"
+  },
+  {
+    "id": 837,
+    "question": "Que canto os quatro seres vivos repetem dia e noite diante do trono de Deus?",
+    "options": [
+      "\"Glória a Deus nas alturas\"",
+      "\"Santo, Santo, Santo\"",
+      "\"Hosana ao Filho de Davi\"",
+      "\"Senhor, tende piedade\""
+    ],
+    "answer": 1,
+    "explanation": "Isaías já tinha ouvido esse canto. Nós o repetimos em cada Missa.",
+    "reference": "Apocalipse 4,8; Isaías 6,3"
+  },
+  {
+    "id": 838,
+    "question": "A que São Pedro compara o diabo, na sua Primeira Carta?",
+    "options": [
+      "Um lobo que dorme",
+      "Um corvo que voa",
+      "Um touro que foge",
+      "Um leão que ruge"
+    ],
+    "answer": 3,
+    "explanation": "Ele procura a quem devorar. Pedro pede sobriedade, vigilância e firmeza na fé.",
+    "reference": "1 Pedro 5,8-9"
+  },
+  {
+    "id": 839,
+    "question": "O que São Tiago diz da pessoa que ouve a Palavra e não a pratica?",
+    "options": [
+      "É como quem se olha no espelho e logo esquece como é",
+      "É como quem planta a semente e espera a chuva no deserto",
+      "É como quem acende a lâmpada e a põe sobre a mesa",
+      "É como quem compra um campo e acha ali um tesouro"
+    ],
+    "answer": 0,
+    "explanation": "Tiago pede cristãos que ponham a Palavra em prática, e não só ouvintes.",
+    "reference": "Tiago 1,22-24"
+  },
+  {
+    "id": 840,
+    "question": "Por causa de quem São Paulo e Barnabé discutiram e se separaram?",
+    "options": [
+      "Timóteo",
+      "Apolo",
+      "João Marcos",
+      "Lucas"
+    ],
+    "answer": 2,
+    "explanation": "Marcos os tinha deixado na primeira viagem. Mais tarde, Paulo o elogia nas cartas.",
+    "reference": "Atos 15,37-40; 2 Timóteo 4,11"
   }
 ]

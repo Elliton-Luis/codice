@@ -193,5 +193,135 @@
     "answer": 3,
     "explanation": "O penhor é a primeira parte de um pagamento. O Espírito já começa em nós a vida do céu.",
     "reference": "Efésios 1,13-14; 2 Coríntios 1,22"
+  },
+  {
+    "id": 801,
+    "question": "O que São Paulo chama de \"pedagogo\" que conduz até Cristo?",
+    "options": [
+      "A filosofia",
+      "O sábado",
+      "O Templo",
+      "A Lei"
+    ],
+    "answer": 3,
+    "explanation": "O pedagogo era o servo que levava a criança à escola. A Lei preparou o povo para a fé.",
+    "reference": "Gálatas 3,24"
+  },
+  {
+    "id": 802,
+    "question": "Que palavra aramaica São Paulo usa para mostrar que podemos chamar Deus de Pai?",
+    "options": [
+      "Rabi",
+      "Abbá",
+      "Amém",
+      "Hosana"
+    ],
+    "answer": 1,
+    "explanation": "É a palavra que Jesus usou no Getsêmani. O Espírito de filhos nos faz clamar assim.",
+    "reference": "Romanos 8,15; Gálatas 4,6"
+  },
+  {
+    "id": 803,
+    "question": "Segundo a Carta aos Efésios, o que Cristo derrubou entre judeus e pagãos?",
+    "options": [
+      "As portas da cidade",
+      "As colunas do Templo",
+      "O muro da inimizade",
+      "As torres de vigia"
+    ],
+    "answer": 2,
+    "explanation": "Ele fez dos dois povos um só. A imagem pode lembrar o muro que separava os pagãos no Templo.",
+    "reference": "Efésios 2,14-16"
+  },
+  {
+    "id": 804,
+    "question": "A que São Paulo compara a criação inteira em Romanos 8?",
+    "options": [
+      "A uma mulher em dores de parto",
+      "A uma cidade cercada por muralhas",
+      "A um navio que perdeu o rumo",
+      "A uma vinha sem os seus frutos"
+    ],
+    "answer": 0,
+    "explanation": "A criação geme e espera ser libertada, com a glória dos filhos de Deus.",
+    "reference": "Romanos 8,19-22"
+  },
+  {
+    "id": 805,
+    "question": "Quantos irmãos viram o Ressuscitado de uma só vez, segundo 1 Coríntios 15?",
+    "options": [
+      "Exatamente setenta e dois",
+      "Mais de quinhentos",
+      "Cerca de cento e vinte",
+      "Pouco mais de três mil"
+    ],
+    "answer": 1,
+    "explanation": "Paulo acrescenta que a maior parte ainda vivia, ou seja, podia confirmar o fato.",
+    "reference": "1 Coríntios 15,6"
+  },
+  {
+    "id": 806,
+    "question": "Com que rito do Antigo Testamento a Carta aos Colossenses compara o Batismo?",
+    "options": [
+      "A unção dos reis",
+      "O dízimo",
+      "O jejum",
+      "A circuncisão"
+    ],
+    "answer": 3,
+    "explanation": "Paulo fala de uma \"circuncisão não feita por mão humana\", em que somos sepultados e ressuscitados com Cristo.",
+    "reference": "Colossenses 2,11-12"
+  },
+  {
+    "id": 807,
+    "question": "O que São Paulo diz completar na sua carne, segundo Colossenses 1,24?",
+    "options": [
+      "O que falta às tribulações de Cristo, pela Igreja",
+      "O que falta aos sacrifícios do Templo, pelo povo",
+      "O que falta às leis de Roma, pelos cidadãos",
+      "O que falta aos livros de Moisés, pelos escribas"
+    ],
+    "answer": 0,
+    "explanation": "A redenção de Cristo é completa. Paulo une os seus sofrimentos aos dele, para o bem do Corpo de Cristo.",
+    "reference": "Colossenses 1,24; Catecismo da Igreja Católica, 1508"
+  },
+  {
+    "id": 808,
+    "question": "Que duas mulheres de Filipos São Paulo exorta a viver em harmonia?",
+    "options": [
+      "Lídia e Priscila",
+      "Loide e Eunice",
+      "Evódia e Síntique",
+      "Febe e Júnia"
+    ],
+    "answer": 2,
+    "explanation": "Ele lembra que as duas lutaram com ele pelo Evangelho e pede que alguém as ajude.",
+    "reference": "Filipenses 4,2-3"
+  },
+  {
+    "id": 809,
+    "question": "Como se chamavam a avó e a mãe de Timóteo, elogiadas pela fé?",
+    "options": [
+      "Ana e Isabel",
+      "Marta e Maria",
+      "Rute e Noemi",
+      "Loide e Eunice"
+    ],
+    "answer": 3,
+    "explanation": "Paulo mostra que a fé de Timóteo nasceu na família.",
+    "reference": "2 Timóteo 1,5"
+  },
+  {
+    "id": 810,
+    "question": "Segundo 2 Tessalonicenses, o que deve acontecer antes do Dia do Senhor?",
+    "options": [
+      "A reconstrução do Templo e a volta dos reis de Judá",
+      "A apostasia e a manifestação do homem da iniquidade",
+      "A queda de Roma e a paz entre todos os impérios",
+      "A viagem de todos os povos até o monte Sinai"
+    ],
+    "answer": 1,
+    "explanation": "Paulo escreve para acalmar quem pensava que o fim já tinha chegado.",
+    "reference": "2 Tessalonicenses 2,1-4"
   }
 ]

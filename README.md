@@ -29,6 +29,8 @@ Um quiz bíblico e teológico interativo, com perguntas de diferentes níveis de
 - [x] Temas em dois níveis, sempre com a opção "toda"
 - [x] Temas Igreja Primitiva e Heresias, na janela História
 - [x] Bíblia, Santos e Igreja divididos em temas
+- [x] Rever erros no fim da partida
+- [x] Pelo menos 25 perguntas em cada nível de cada tema
 - [ ] Sistema de pontuação com multiplicadores
 
 ## 🛠️ Como executar

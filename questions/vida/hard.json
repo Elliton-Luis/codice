@@ -128,5 +128,200 @@
     "answer": 0,
     "explanation": "Consagrar é dedicar a Deus, tornando algo sagrado para o culto.",
     "reference": "Catecismo 1184"
+  },
+  {
+    "id": 1003,
+    "question": "Quais são as duas fontes por onde a Revelação chega até nós?",
+    "options": [
+      "O Direito Canônico e o Missal Romano",
+      "A razão humana e a natureza criada",
+      "A Sagrada Escritura e a Sagrada Tradição",
+      "As aparições e os milagres dos santos"
+    ],
+    "answer": 2,
+    "explanation": "As duas nascem da mesma fonte divina. O Magistério as serve e interpreta.",
+    "reference": "Catecismo da Igreja Católica, 80-82"
+  },
+  {
+    "id": 1004,
+    "question": "Quais são as quatro notas da Igreja no Credo?",
+    "options": [
+      "Una, santa, católica e apostólica",
+      "Antiga, forte, romana e fiel",
+      "Pobre, livre, humilde e orante",
+      "Visível, universal, sábia e justa"
+    ],
+    "answer": 0,
+    "explanation": "É Cristo quem dá à Igreja cada uma dessas qualidades, pelo Espírito Santo.",
+    "reference": "Catecismo da Igreja Católica, 811"
+  },
+  {
+    "id": 1005,
+    "question": "O que diz o princípio da subsidiariedade, na doutrina social da Igreja?",
+    "options": [
+      "O Estado deve decidir sozinho tudo o que toca às famílias",
+      "O maior deve ajudar o menor, sem tirar dele o que pode fazer",
+      "O rico deve viver longe do pobre, para não o envergonhar",
+      "O grupo deve valer sempre mais do que qualquer pessoa"
+    ],
+    "answer": 1,
+    "explanation": "Pio XI o explicou em 1931. Ele protege as famílias e as associações.",
+    "reference": "Catecismo da Igreja Católica, 1883; Pio XI, Quadragesimo anno"
+  },
+  {
+    "id": 1006,
+    "question": "Que encíclica de Leão XIII, sobre os operários, abriu a doutrina social moderna?",
+    "options": [
+      "Humanae vitae",
+      "Pacem in terris",
+      "Laudato si'",
+      "Rerum novarum"
+    ],
+    "answer": 3,
+    "explanation": "Ela é de 1891. O texto defende o salário justo e o direito de associação.",
+    "reference": "Leão XIII, Rerum novarum (1891)"
+  },
+  {
+    "id": 1007,
+    "question": "O que são as indulgências?",
+    "options": [
+      "A remissão da pena temporal dos pecados já perdoados",
+      "O perdão dos pecados graves sem a Confissão",
+      "A licença para pecar durante um tempo marcado",
+      "O dinheiro pago para obter a absolvição"
+    ],
+    "answer": 0,
+    "explanation": "O perdão tira a culpa. A indulgência ajuda a curar as consequências do pecado.",
+    "reference": "Catecismo da Igreja Católica, 1471"
+  },
+  {
+    "id": 1008,
+    "question": "Que juízo cada pessoa recebe logo depois da morte?",
+    "options": [
+      "O juízo final",
+      "O juízo canônico",
+      "O juízo particular",
+      "O juízo da história"
+    ],
+    "answer": 2,
+    "explanation": "O Juízo Final virá no fim dos tempos, quando Cristo voltar em glória.",
+    "reference": "Catecismo da Igreja Católica, 1021-1022"
+  },
+  {
+    "id": 1009,
+    "question": "O que a palavra \"parusia\" indica?",
+    "options": [
+      "A criação do mundo a partir do nada",
+      "A viagem de Maria à casa de Isabel",
+      "A eleição dos doze apóstolos",
+      "A vinda gloriosa de Cristo no fim dos tempos"
+    ],
+    "answer": 3,
+    "explanation": "\"De novo há de vir em sua glória, para julgar os vivos e os mortos.\"",
+    "reference": "Catecismo da Igreja Católica, 671-677"
+  },
+  {
+    "id": 1010,
+    "question": "Que diferença há entre dogma e disciplina, na Igreja?",
+    "options": [
+      "O dogma é dos padres, e a disciplina, dos leigos",
+      "O dogma não muda, e a disciplina pode mudar",
+      "O dogma é antigo, e a disciplina já não existe",
+      "O dogma é opinião, e a disciplina é verdade de fé"
+    ],
+    "answer": 1,
+    "explanation": "O jejum antes da Comunhão, por exemplo, já mudou. A fé na presença real não muda.",
+    "reference": "Catecismo da Igreja Católica, 88; 84"
+  },
+  {
+    "id": 1011,
+    "question": "Que condições a Igreja aponta para o Papa ensinar de modo infalível \"ex cathedra\"?",
+    "options": [
+      "Falar em latim e assinar o texto diante dos cardeais",
+      "Falar aos jornalistas e repetir a resposta três vezes",
+      "Falar como pastor supremo e definir doutrina de fé ou moral",
+      "Falar aos domingos na Praça de São Pedro, com o povo"
+    ],
+    "answer": 2,
+    "explanation": "Não vale para opiniões, entrevistas ou assuntos de ciência.",
+    "reference": "Catecismo da Igreja Católica, 891"
+  },
+  {
+    "id": 1012,
+    "question": "Que culto a Igreja presta só a Deus?",
+    "options": [
+      "Latria",
+      "Dulia",
+      "Hiperdulia",
+      "Liturgia"
+    ],
+    "answer": 0,
+    "explanation": "Dulia é a veneração dos santos. Hiperdulia é a veneração especial de Maria.",
+    "reference": "Catecismo da Igreja Católica, 971; 2096-2097"
+  },
+  {
+    "id": 1013,
+    "question": "Que quatro dogmas a Igreja professa sobre Maria?",
+    "options": [
+      "Mãe dos pobres, Rainha da paz, Peregrina e Consoladora",
+      "Mãe de Deus, sempre Virgem, Imaculada e Assunta ao céu",
+      "Filha de Sião, Esposa fiel, Discípula e Missionária",
+      "Estrela do mar, Porta do céu, Refúgio e Advogada"
+    ],
+    "answer": 1,
+    "explanation": "Os dois últimos dogmas foram definidos em 1854 e em 1950.",
+    "reference": "Catecismo da Igreja Católica, 491-507; 966"
+  },
+  {
+    "id": 1014,
+    "question": "O que São João Paulo II ensina sobre a fé e a razão na encíclica \"Fides et ratio\"?",
+    "options": [
+      "São como dois rios que nunca chegam ao mesmo mar",
+      "São como dois reis que disputam a mesma coroa",
+      "São como duas portas que não se abrem ao mesmo tempo",
+      "São como duas asas que levam à contemplação da verdade"
+    ],
+    "answer": 3,
+    "explanation": "Deus é o autor das duas. Por isso elas não podem se contradizer.",
+    "reference": "São João Paulo II, Fides et ratio (1998)"
+  },
+  {
+    "id": 1015,
+    "question": "Quais são os quatro sentidos da Escritura, segundo a tradição?",
+    "options": [
+      "Literal, alegórico, moral e anagógico",
+      "Antigo, novo, oral e escrito",
+      "Hebraico, grego, latino e siríaco",
+      "Histórico, poético, legal e profético"
+    ],
+    "answer": 0,
+    "explanation": "O sentido literal é a base. Os outros três são espirituais e se apoiam nele.",
+    "reference": "Catecismo da Igreja Católica, 115-118"
+  },
+  {
+    "id": 1016,
+    "question": "O que é a \"lectio divina\"?",
+    "options": [
+      "A lista oficial das leituras da Missa",
+      "A aula de teologia dada pelo bispo",
+      "A leitura orante da Palavra de Deus",
+      "A cópia dos livros sagrados feita à mão"
+    ],
+    "answer": 2,
+    "explanation": "Os seus passos clássicos são leitura, meditação, oração e contemplação.",
+    "reference": "Bento XVI, Verbum Domini, 86-87"
+  },
+  {
+    "id": 1017,
+    "question": "Que constituição do Vaticano II começa com \"As alegrias e as esperanças\"?",
+    "options": [
+      "Lumen gentium",
+      "Dei Verbum",
+      "Sacrosanctum Concilium",
+      "Gaudium et spes"
+    ],
+    "answer": 3,
+    "explanation": "O texto afirma que nada do que é humano é estranho aos discípulos de Cristo.",
+    "reference": "Gaudium et spes, 1"
   }
 ]

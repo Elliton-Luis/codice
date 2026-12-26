@@ -219,5 +219,109 @@
     "answer": 0,
     "explanation": "Václav (Venceslau), duque da Boêmia, protegeu a fé e os pobres; assassinado por seu irmão Boleslau em 935, tornou-se símbolo nacional da Boêmia e de todos os tchecos.",
     "reference": "Martirológico Romano, 28 de setembro"
+  },
+  {
+    "id": 876,
+    "question": "Que apóstolo, segundo a tradição, morreu crucificado numa cruz em forma de X?",
+    "options": [
+      "Santo André",
+      "São Filipe",
+      "São Bartolomeu",
+      "São Simão"
+    ],
+    "answer": 0,
+    "explanation": "Por isso essa cruz leva o nome dele. Ela está na bandeira da Escócia.",
+    "reference": "Martirológio Romano, 30 de novembro"
+  },
+  {
+    "id": 877,
+    "question": "Que apóstolo foi o primeiro dos doze a morrer mártir, por ordem de Herodes Agripa?",
+    "options": [
+      "São Tomé",
+      "São Tiago, irmão de João",
+      "São Judas Tadeu",
+      "São Matias"
+    ],
+    "answer": 1,
+    "explanation": "É Tiago Maior, venerado em Compostela.",
+    "reference": "Atos 12,1-2"
+  },
+  {
+    "id": 878,
+    "question": "Que santa escrava morreu com Santa Perpétua, em Cartago, pouco depois de dar à luz?",
+    "options": [
+      "Santa Blandina",
+      "Santa Águeda",
+      "Santa Inês",
+      "Santa Felicidade"
+    ],
+    "answer": 3,
+    "explanation": "As duas são lembradas juntas na Oração Eucarística I.",
+    "reference": "Paixão de Perpétua e Felicidade"
+  },
+  {
+    "id": 879,
+    "question": "Que santa mártir da Sicília é invocada contra os males do peito?",
+    "options": [
+      "Santa Águeda",
+      "Santa Luzia",
+      "Santa Cecília",
+      "Santa Bárbara"
+    ],
+    "answer": 0,
+    "explanation": "Ela sofreu torturas em Catânia por recusar o governador e ficar fiel a Cristo.",
+    "reference": "Martirológio Romano, 5 de fevereiro"
+  },
+  {
+    "id": 880,
+    "question": "Que santa filósofa, segundo a tradição, venceu os sábios num debate e foi condenada à roda?",
+    "options": [
+      "Santa Apolônia",
+      "Santa Anastácia",
+      "Santa Catarina de Alexandria",
+      "Santa Eulália"
+    ],
+    "answer": 2,
+    "explanation": "Ela é padroeira dos filósofos e dos estudantes. A roda é o seu símbolo.",
+    "reference": "Martirológio Romano, 25 de novembro"
+  },
+  {
+    "id": 881,
+    "question": "Que apóstolo pediu a Jesus, na Última Ceia: \"Mostra-nos o Pai\"?",
+    "options": [
+      "São Tomé",
+      "Santo André",
+      "São Mateus",
+      "São Filipe"
+    ],
+    "answer": 3,
+    "explanation": "Jesus lhe respondeu: \"Quem me viu, viu o Pai\".",
+    "reference": "João 14,8-9"
+  },
+  {
+    "id": 882,
+    "question": "Que apóstolo era conhecido como \"o Zelota\"?",
+    "options": [
+      "São Matias",
+      "São Simão",
+      "São Bartolomeu",
+      "São Filipe"
+    ],
+    "answer": 1,
+    "explanation": "O apelido o distingue de Simão Pedro. A Igreja o celebra com São Judas Tadeu, em 28 de outubro.",
+    "reference": "Lucas 6,15"
+  },
+  {
+    "id": 883,
+    "question": "Que santos meninos são venerados como mártires, porque Herodes os matou?",
+    "options": [
+      "Os Santos Anjos",
+      "Os Sete Dormentes",
+      "Os Santos Inocentes",
+      "Os Santos de Abitínia"
+    ],
+    "answer": 2,
+    "explanation": "Eles morreram no lugar de Cristo, ainda sem saber falar. A festa é no dia 28 de dezembro.",
+    "reference": "Mateus 2,16-18"
   }
 ]

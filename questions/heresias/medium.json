@@ -193,5 +193,135 @@
     "answer": 3,
     "explanation": "Essa distinção respondeu aos iconoclastas: a adoração (latria) cabe só a Deus, e a veneração (dulia) honra os santos.",
     "reference": "Catecismo da Igreja Católica, 2132; Niceia II (787)"
+  },
+  {
+    "id": 937,
+    "question": "O que ensinava o monotelismo, erro do século VII?",
+    "options": [
+      "Que Cristo tinha só um discípulo fiel",
+      "Que Cristo nasceu antes do tempo previsto",
+      "Que Cristo voltaria no ano mil",
+      "Que Cristo tinha só uma vontade, a divina"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja professa duas vontades em Cristo: a humana segue a divina sem oposição.",
+    "reference": "Catecismo da Igreja Católica, 475"
+  },
+  {
+    "id": 938,
+    "question": "O que diziam os \"pneumatômacos\", combatidos no século IV?",
+    "options": [
+      "Que o Pai não criou o mundo",
+      "Que o Espírito Santo não é Deus",
+      "Que o Filho não morreu na cruz",
+      "Que os anjos não existem"
+    ],
+    "answer": 1,
+    "explanation": "O nome quer dizer \"os que combatem o Espírito\". O Credo responde: \"Senhor que dá a vida\".",
+    "reference": "Concílio de Constantinopla I (381)"
+  },
+  {
+    "id": 939,
+    "question": "O que é o semipelagianismo?",
+    "options": [
+      "A ideia de que o Batismo só vale para adultos",
+      "A ideia de que Cristo tem metade da natureza divina",
+      "A ideia de que o primeiro passo da fé vem só do homem",
+      "A ideia de que a graça só atua em quem é sacerdote"
+    ],
+    "answer": 2,
+    "explanation": "A Igreja ensina que até o desejo de crer já é dom da graça.",
+    "reference": "Concílio de Orange II (529)"
+  },
+  {
+    "id": 940,
+    "question": "Que função Ário tinha na Igreja de Alexandria?",
+    "options": [
+      "Presbítero",
+      "Bispo",
+      "Monge",
+      "Diácono"
+    ],
+    "answer": 0,
+    "explanation": "Ele divulgava as suas ideias até em canções populares.",
+    "reference": "Santo Atanásio, Discursos contra os Arianos"
+  },
+  {
+    "id": 941,
+    "question": "Que bispo foi exilado cinco vezes por defender a fé de Niceia?",
+    "options": [
+      "Santo Ambrósio",
+      "Santo Atanásio",
+      "São Martinho",
+      "São Cirilo de Alexandria"
+    ],
+    "answer": 1,
+    "explanation": "Ele passou cerca de 17 anos longe da sua Igreja de Alexandria.",
+    "reference": "Bento XVI, Audiência Geral de 20 de junho de 2007"
+  },
+  {
+    "id": 942,
+    "question": "O que os valdenses, seguidores de Pedro Valdo, começaram por defender?",
+    "options": [
+      "A guerra e a riqueza dos bispos",
+      "O fim de todos os sacramentos",
+      "O culto ao sol e às estrelas",
+      "A pobreza e a pregação dos leigos"
+    ],
+    "answer": 3,
+    "explanation": "Eles pregaram sem licença e romperam com a Igreja. São Francisco viveu a pobreza em comunhão com ela.",
+    "reference": "Lúcio III, Ad abolendam (1184)"
+  },
+  {
+    "id": 943,
+    "question": "O que é a superstição, segundo o Catecismo?",
+    "options": [
+      "Um desvio do sentimento religioso",
+      "Uma forma simples de oração",
+      "Um dom do Espírito Santo",
+      "Um costume de todos os santos"
+    ],
+    "answer": 0,
+    "explanation": "Ela dá valor mágico a gestos ou objetos, sem olhar para a disposição interior.",
+    "reference": "Catecismo da Igreja Católica, 2111"
+  },
+  {
+    "id": 944,
+    "question": "O que afirma o panteísmo, que a Igreja rejeita?",
+    "options": [
+      "Que Deus criou o mundo do nada",
+      "Que há um Deus em três Pessoas",
+      "Que o mundo e Deus são a mesma coisa",
+      "Que Deus cuida das criaturas"
+    ],
+    "answer": 2,
+    "explanation": "Deus está presente na criação, mas é infinitamente maior do que ela.",
+    "reference": "Catecismo da Igreja Católica, 285; 300"
+  },
+  {
+    "id": 945,
+    "question": "O que é o deísmo?",
+    "options": [
+      "Crer em muitos deuses que disputam o governo do mundo",
+      "Crer que só o mundo material existe de verdade",
+      "Crer que Deus aparece em cada geração como homem",
+      "Crer num Deus que criou o mundo e depois o abandonou"
+    ],
+    "answer": 3,
+    "explanation": "A fé cristã fala de um Deus que cuida, chama e entra na nossa história.",
+    "reference": "Catecismo da Igreja Católica, 285"
+  },
+  {
+    "id": 1043,
+    "question": "O que as Igrejas do Oriente lembram na festa do \"Triunfo da Ortodoxia\"?",
+    "options": [
+      "A vitória de Constantino, em 312",
+      "A construção de Santa Sofia, em 537",
+      "A volta das imagens sagradas, em 843",
+      "A conversão dos eslavos, em 988"
+    ],
+    "answer": 2,
+    "explanation": "A festa é no primeiro domingo da Quaresma. A imperatriz Teodora pôs fim à perseguição.",
+    "reference": "Sínodo de Constantinopla (843)"
   }
 ]

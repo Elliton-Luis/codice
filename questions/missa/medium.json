@@ -180,5 +180,148 @@
     "answer": 0,
     "explanation": "Eucaristia vem do grego \"eukharistia\", que significa ação de graças.",
     "reference": "Lucas 22:19"
+  },
+  {
+    "id": 964,
+    "question": "Quem são os ministros do sacramento do Matrimônio, na Igreja latina?",
+    "options": [
+      "Os próprios noivos",
+      "Os padrinhos",
+      "O sacerdote e o bispo",
+      "Os pais dos noivos"
+    ],
+    "answer": 0,
+    "explanation": "Eles dão o sacramento um ao outro pelo consentimento. O sacerdote é a testemunha da Igreja.",
+    "reference": "Catecismo da Igreja Católica, 1623"
+  },
+  {
+    "id": 965,
+    "question": "Que três sacramentos imprimem um caráter que não se apaga?",
+    "options": [
+      "Batismo, Matrimônio e Unção",
+      "Batismo, Confirmação e Ordem",
+      "Eucaristia, Penitência e Ordem",
+      "Confirmação, Eucaristia e Unção"
+    ],
+    "answer": 1,
+    "explanation": "Por isso cada um deles só se recebe uma vez.",
+    "reference": "Catecismo da Igreja Católica, 1121"
+  },
+  {
+    "id": 966,
+    "question": "Quanto tempo antes da Comunhão devemos deixar de comer?",
+    "options": [
+      "Seis horas",
+      "Doze horas",
+      "Dez minutos",
+      "Uma hora"
+    ],
+    "answer": 3,
+    "explanation": "Água e remédios não quebram o jejum. Idosos e doentes têm dispensa.",
+    "reference": "Código de Direito Canônico, cân. 919"
+  },
+  {
+    "id": 967,
+    "question": "O que o sacerdote mistura ao vinho, no cálice?",
+    "options": [
+      "Um pouco de água",
+      "Um pouco de óleo",
+      "Um pouco de mel",
+      "Um pouco de sal"
+    ],
+    "answer": 0,
+    "explanation": "A oração pede que participemos da divindade de Cristo, que assumiu a nossa humanidade.",
+    "reference": "Instrução Geral do Missal Romano, 142"
+  },
+  {
+    "id": 968,
+    "question": "O que fazemos no Ofertório com as nossas próprias vidas?",
+    "options": [
+      "Nós as contamos em voz alta aos presentes",
+      "Nós as escrevemos num livro da paróquia",
+      "Nós as oferecemos a Deus com o pão e o vinho",
+      "Nós as deixamos fora da celebração"
+    ],
+    "answer": 2,
+    "explanation": "O trabalho, a alegria e o sofrimento dos fiéis se unem à oferta de Cristo.",
+    "reference": "Catecismo da Igreja Católica, 1368"
+  },
+  {
+    "id": 969,
+    "question": "O que é a Oração dos Fiéis?",
+    "options": [
+      "O canto que acompanha a procissão de entrada",
+      "A leitura das cartas de São Paulo aos domingos",
+      "O silêncio que vem depois da Comunhão",
+      "Os pedidos do povo pela Igreja e pelo mundo"
+    ],
+    "answer": 3,
+    "explanation": "Ela conclui a Liturgia da Palavra. O povo reza pelos governantes, pelos que sofrem e pela comunidade.",
+    "reference": "Instrução Geral do Missal Romano, 69-70"
+  },
+  {
+    "id": 970,
+    "question": "Quais são os atos da pessoa que se confessa?",
+    "options": [
+      "Leitura, canto e oferta",
+      "Contrição, confissão e satisfação",
+      "Jejum, viagem e promessa",
+      "Silêncio, vigília e bênção"
+    ],
+    "answer": 1,
+    "explanation": "A satisfação é a penitência que ajuda a reparar o mal. Falta só a absolvição, que vem do sacerdote.",
+    "reference": "Catecismo da Igreja Católica, 1450-1460"
+  },
+  {
+    "id": 971,
+    "question": "Quando cantamos o \"Glória\" na Missa de domingo?",
+    "options": [
+      "Só na Quaresma",
+      "Só na Missa dos defuntos",
+      "Fora do Advento e da Quaresma",
+      "Só no Advento"
+    ],
+    "answer": 2,
+    "explanation": "O hino repete o canto dos anjos em Belém. O silêncio dele prepara o Natal e a Páscoa.",
+    "reference": "Instrução Geral do Missal Romano, 53"
+  },
+  {
+    "id": 972,
+    "question": "Como se chama a Comunhão dada a quem está para morrer?",
+    "options": [
+      "Viático",
+      "Ofertório",
+      "Exéquias",
+      "Epiclese"
+    ],
+    "answer": 0,
+    "explanation": "A palavra quer dizer \"provisão para a viagem\". É Cristo quem acompanha a passagem.",
+    "reference": "Catecismo da Igreja Católica, 1524-1525"
+  },
+  {
+    "id": 973,
+    "question": "Que parte do corpo o sacerdote unge na Unção dos Enfermos, no rito romano?",
+    "options": [
+      "Os olhos e a boca",
+      "A testa e as mãos",
+      "O peito e os pés",
+      "Os ombros e os joelhos"
+    ],
+    "answer": 1,
+    "explanation": "O óleo é bento pelo bispo. O sacramento dá força, paz e perdão.",
+    "reference": "Catecismo da Igreja Católica, 1517-1519"
+  },
+  {
+    "id": 974,
+    "question": "O que o \"Cordeiro de Deus\" acompanha na Missa?",
+    "options": [
+      "A proclamação do Evangelho",
+      "A bênção final",
+      "A procissão de entrada",
+      "A fração do pão"
+    ],
+    "answer": 3,
+    "explanation": "O sacerdote parte a hóstia, e pedimos ao Cordeiro que tire o pecado do mundo.",
+    "reference": "Instrução Geral do Missal Romano, 83"
   }
 ]

@@ -67,7 +67,11 @@ const screens = {
         onNext: () => controller.next(),
         onGiveUp: () => controller.giveUp()
     }),
-    gameOver: createGameOverScreen({ onRestart: () => controller.restart(), onExit: goHome })
+    gameOver: createGameOverScreen({
+        onRestart: () => controller.restart(),
+        onReview: () => controller.review(),
+        onExit: goHome
+    })
 };
 
 const controller = new MatchController({

@@ -193,5 +193,135 @@
     "answer": 3,
     "explanation": "A Igreja não inventa uma fé nova: ela guarda o que recebeu e o explica melhor quando surge um erro.",
     "reference": "Catecismo da Igreja Católica, 66 e 88-90"
+  },
+  {
+    "id": 927,
+    "question": "O que é um cisma?",
+    "options": [
+      "A recusa da comunhão com o Papa e com a Igreja",
+      "A dúvida de quem ainda procura conhecer a fé",
+      "A troca de um pároco por outro na paróquia",
+      "A oração feita sem a presença do sacerdote"
+    ],
+    "answer": 0,
+    "explanation": "Na heresia, a pessoa nega uma verdade de fé. No cisma, ela quebra a unidade.",
+    "reference": "Catecismo da Igreja Católica, 2089"
+  },
+  {
+    "id": 928,
+    "question": "Que concílio condenou o erro de Ário, em 325?",
+    "options": [
+      "Trento",
+      "Éfeso",
+      "Niceia",
+      "Latrão"
+    ],
+    "answer": 2,
+    "explanation": "Os bispos professaram que o Filho é \"Deus verdadeiro de Deus verdadeiro\".",
+    "reference": "Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 929,
+    "question": "Que oração resume a fé da Igreja e ajuda a reconhecer os erros?",
+    "options": [
+      "A Salve-Rainha",
+      "O Glória ao Pai",
+      "O Angelus",
+      "O Credo"
+    ],
+    "answer": 3,
+    "explanation": "O Credo de Niceia e Constantinopla nasceu, em parte, da resposta às heresias.",
+    "reference": "Catecismo da Igreja Católica, 185-197"
+  },
+  {
+    "id": 930,
+    "question": "Quem é o único Deus em três Pessoas?",
+    "options": [
+      "Jesus, Maria e José",
+      "Pai, Filho e Espírito Santo",
+      "Miguel, Gabriel e Rafael",
+      "Abraão, Isaac e Jacó"
+    ],
+    "answer": 1,
+    "explanation": "As três Pessoas são um só Deus. Muitas heresias erraram em um destes dois pontos.",
+    "reference": "Catecismo da Igreja Católica, 253"
+  },
+  {
+    "id": 931,
+    "question": "Se uma pessoa erra sobre a fé sem saber, ela é herege?",
+    "options": [
+      "Sim, porque todo erro é uma heresia",
+      "Sim, porque ela devia saber tudo",
+      "Não, porque falta a negação obstinada",
+      "Não, porque a verdade não importa"
+    ],
+    "answer": 2,
+    "explanation": "A heresia exige que a pessoa insista em negar o que sabe ser verdade de fé.",
+    "reference": "Catecismo da Igreja Católica, 2089"
+  },
+  {
+    "id": 932,
+    "question": "Jesus sentiu fome, cansaço e tristeza. O que isso mostra?",
+    "options": [
+      "Que ele é homem de verdade",
+      "Que ele deixou de ser Deus",
+      "Que ele era só um profeta",
+      "Que ele fingia sofrer"
+    ],
+    "answer": 0,
+    "explanation": "O Filho de Deus assumiu tudo o que é nosso, menos o pecado.",
+    "reference": "Hebreus 4,15; Catecismo da Igreja Católica, 470"
+  },
+  {
+    "id": 933,
+    "question": "Quem prometeu que o Espírito Santo guiaria os discípulos à verdade?",
+    "options": [
+      "Moisés",
+      "Jesus",
+      "João Batista",
+      "São Paulo"
+    ],
+    "answer": 1,
+    "explanation": "A Igreja confia nessa promessa quando ensina e quando corrige um erro.",
+    "reference": "João 16,13"
+  },
+  {
+    "id": 934,
+    "question": "A quem Jesus disse: \"As portas do inferno não prevalecerão\" contra a Igreja?",
+    "options": [
+      "A Judas",
+      "A Nicodemos",
+      "A Pilatos",
+      "A Pedro"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja atravessou muitas crises de fé, e essa promessa a sustenta.",
+    "reference": "Mateus 16,18"
+  },
+  {
+    "id": 935,
+    "question": "A reencarnação é compatível com a fé católica?",
+    "options": [
+      "Não: morremos uma só vez e ressuscitaremos",
+      "Sim: a alma volta até aprender tudo",
+      "Sim: mas só para os grandes pecadores",
+      "Não: porque a alma morre com o corpo"
+    ],
+    "answer": 0,
+    "explanation": "\"Está determinado que os homens morram uma só vez.\" Esperamos a ressurreição da carne.",
+    "reference": "Hebreus 9,27; Catecismo da Igreja Católica, 1013"
+  },
+  {
+    "id": 936,
+    "question": "Como a Igreja deve tratar quem nasceu em outra comunidade cristã?",
+    "options": [
+      "Com medo e distância",
+      "Com silêncio e desprezo",
+      "Com respeito e amor de irmãos",
+      "Com castigo e multa"
+    ],
+    "answer": 2,
+    "explanation": "Quem nasce nela não tem culpa da separação. Os batizados são irmãos no Senhor.",
+    "reference": "Catecismo da Igreja Católica, 818"
   }
 ]

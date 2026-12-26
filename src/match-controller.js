@@ -15,6 +15,9 @@ export class MatchController {
     #now;
     #random;
     #config = null;
+    #mode = null;
+    #mistakes = [];
+    #reviewing = false;
     #match = null;
     #clock = null;
     #tickId = null;
@@ -49,17 +52,23 @@ export class MatchController {
         return this.start(this.#config);
     }
 
+    // Traz de volta só o que a pessoa errou: sem tempo, sem recorde e sem estatística.
+    review() {
+        if (this.#mistakes.length > 0) this.#begin(this.#mistakes, { reviewing: true });
+    }
+
     answer(index) {
         if (!this.#match) return;
         if (this.#timeIsUp()) {
             this.#conclude(false);
             return;
         }
-        const hardcore = this.#config.mode === 'hardcore';
+        const hardcore = this.#mode === 'hardcore';
         if (hardcore && this.#now() - this.#shownAt < HARDCORE_CLICK_GUARD_MS) return;
         const question = this.#match.current();
         const result = this.#match.answer(index);
         if (!result) return;
+        if (!result.correct && !this.#mistakes.includes(question)) this.#mistakes.push(question);
         this.#applyResult(result, question.category);
         if (!hardcore) {
             this.#clock?.pause();
@@ -85,13 +94,16 @@ export class MatchController {
     giveUp() {
         if (!this.#match) return;
         // Se o tempo já acabou no relógio, vale o fim por tempo.
-        this.#conclude(MODES[this.#config.mode].timed && !this.#timeIsUp());
+        this.#conclude(MODES[this.#mode].timed && !this.#timeIsUp());
     }
 
-    #begin(questions) {
-        const { mode, seconds } = this.#config;
-        const { timed } = MODES[mode];
-        this.#match = createMatch({ mode, questions, random: this.#random });
+    #begin(questions, { reviewing = false } = {}) {
+        const { seconds } = this.#config;
+        this.#reviewing = reviewing;
+        this.#mode = reviewing ? 'lite' : this.#config.mode;
+        this.#mistakes = [];
+        const { timed } = MODES[this.#mode];
+        this.#match = createMatch({ mode: this.#mode, questions, random: this.#random });
         this.#screens.quiz.open({ timed, seconds });
         this.#showQuestion();
         if (!timed) return;
@@ -115,10 +127,14 @@ export class MatchController {
 
     #showQuestion() {
         this.#shownAt = this.#now();
-        this.#screens.quiz.showQuestion(this.#match.current(), { showLevel: this.#config.mode === 'lite' });
+        this.#screens.quiz.showQuestion(this.#match.current(), { showLevel: this.#mode === 'lite' });
     }
 
     #applyResult({ correct, bonus }, sourceCategory) {
+        if (this.#reviewing) {
+            this.#screens.quiz.showScore(this.#match.state());
+            return;
+        }
         const { category, mode, seconds } = this.#config;
         // A estatística conta no tema de origem; o recorde, no tema escolhido.
         this.#progress.recordAnswer(sourceCategory, mode, correct);
@@ -139,9 +155,14 @@ export class MatchController {
         this.#match.finish({ forcedLoss });
         const state = this.#match.state();
         this.#match = null;
+        const mistakes = this.#mistakes.length;
+        if (this.#reviewing) {
+            this.#screens.gameOver.showReview({ state, mistakes });
+            return;
+        }
         const { category, mode, seconds } = this.#config;
         const isNewRecord = this.#progress.saveRecord(category, mode, seconds, state.correct);
         const record = this.#progress.record(category, mode, seconds);
-        this.#screens.gameOver.show({ config: this.#config, state, record, isNewRecord });
+        this.#screens.gameOver.show({ config: this.#config, state, record, isNewRecord, mistakes });
     }
 }

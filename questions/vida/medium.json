@@ -154,5 +154,174 @@
     "answer": 1,
     "explanation": "Eles pedem o mínimo: ir à Missa, confessar-se, comungar na Páscoa, jejuar e ajudar a Igreja.",
     "reference": "Catecismo da Igreja Católica, 2041-2043"
+  },
+  {
+    "id": 990,
+    "question": "Quais são as três virtudes teologais?",
+    "options": [
+      "Prudência, justiça e força",
+      "Pobreza, castidade e obediência",
+      "Alegria, paz e paciência",
+      "Fé, esperança e caridade"
+    ],
+    "answer": 3,
+    "explanation": "Elas têm Deus como origem, motivo e fim. Nós as recebemos com a graça.",
+    "reference": "Catecismo da Igreja Católica, 1812-1813"
+  },
+  {
+    "id": 991,
+    "question": "Quais são as quatro virtudes cardeais?",
+    "options": [
+      "Prudência, justiça, fortaleza e temperança",
+      "Humildade, pureza, silêncio e obediência",
+      "Fé, esperança, caridade e paciência",
+      "Alegria, bondade, mansidão e coragem"
+    ],
+    "answer": 0,
+    "explanation": "\"Cardeal\" vem de \"dobradiça\": em volta delas giram as outras virtudes.",
+    "reference": "Catecismo da Igreja Católica, 1805"
+  },
+  {
+    "id": 992,
+    "question": "Quantos são os dons do Espírito Santo?",
+    "options": [
+      "Três",
+      "Dez",
+      "Sete",
+      "Doze"
+    ],
+    "answer": 2,
+    "explanation": "Sabedoria, entendimento, conselho, fortaleza, ciência, piedade e temor de Deus.",
+    "reference": "Catecismo da Igreja Católica, 1831"
+  },
+  {
+    "id": 993,
+    "question": "O que é o purgatório?",
+    "options": [
+      "O lugar de quem nunca ouviu falar de Cristo",
+      "A segunda chance de quem recusou a Deus",
+      "A espera dos anjos antes da criação",
+      "A purificação de quem morre na amizade com Deus"
+    ],
+    "answer": 3,
+    "explanation": "Quem está ali tem a salvação garantida. As nossas orações ajudam essas pessoas.",
+    "reference": "Catecismo da Igreja Católica, 1030-1032"
+  },
+  {
+    "id": 994,
+    "question": "Que três condições fazem um pecado ser mortal?",
+    "options": [
+      "Matéria leve, muita pressa e esquecimento",
+      "Matéria grave, plena consciência e consentimento",
+      "Mau pensamento, cansaço e distração",
+      "Má companhia, ocasião e repetição"
+    ],
+    "answer": 1,
+    "explanation": "Se faltar uma delas, o pecado não é mortal.",
+    "reference": "Catecismo da Igreja Católica, 1857"
+  },
+  {
+    "id": 995,
+    "question": "O que é a comunhão dos santos?",
+    "options": [
+      "A reunião dos cardeais para eleger o novo Papa",
+      "A Missa celebrada no dia primeiro de novembro",
+      "A união entre os fiéis da terra, do purgatório e do céu",
+      "A lista dos santos lembrados durante o ano"
+    ],
+    "answer": 2,
+    "explanation": "Por isso podemos rezar uns pelos outros e pedir a intercessão dos santos.",
+    "reference": "Catecismo da Igreja Católica, 954-959"
+  },
+  {
+    "id": 996,
+    "question": "Quantos mistérios tem cada parte do Terço, como os gozosos ou os dolorosos?",
+    "options": [
+      "Cinco",
+      "Três",
+      "Sete",
+      "Dez"
+    ],
+    "answer": 0,
+    "explanation": "Em cada mistério, contemplamos um momento da vida de Jesus e de Maria.",
+    "reference": "São João Paulo II, Rosarium Virginis Mariae (2002)"
+  },
+  {
+    "id": 997,
+    "question": "Quais são as três práticas próprias da Quaresma?",
+    "options": [
+      "Canto, dança e festa",
+      "Oração, jejum e esmola",
+      "Viagem, estudo e silêncio",
+      "Leitura, trabalho e descanso"
+    ],
+    "answer": 1,
+    "explanation": "Jesus fala das três no Sermão da Montanha e pede que as façamos em segredo.",
+    "reference": "Mateus 6,1-18; Catecismo da Igreja Católica, 1434"
+  },
+  {
+    "id": 998,
+    "question": "Que cor litúrgica a Igreja usa no Advento e na Quaresma?",
+    "options": [
+      "Verde",
+      "Branco",
+      "Vermelho",
+      "Roxo"
+    ],
+    "answer": 3,
+    "explanation": "É a cor da espera e da conversão.",
+    "reference": "Instrução Geral do Missal Romano, 346"
+  },
+  {
+    "id": 999,
+    "question": "O que a Igreja celebra na Epifania?",
+    "options": [
+      "A manifestação de Jesus aos povos",
+      "A subida de Jesus ao céu",
+      "A entrada de Jesus em Jerusalém",
+      "A descida do Espírito Santo"
+    ],
+    "answer": 0,
+    "explanation": "Os magos vindos do Oriente representam todas as nações.",
+    "reference": "Catecismo da Igreja Católica, 528"
+  },
+  {
+    "id": 1000,
+    "question": "O que é um conclave?",
+    "options": [
+      "A assembleia de todos os bispos do mundo",
+      "A visita de cada bispo à cidade de Roma",
+      "A reunião dos cardeais para eleger o Papa",
+      "A festa de aniversário da basílica de São Pedro"
+    ],
+    "answer": 2,
+    "explanation": "O nome vem de \"com chave\": os cardeais ficam fechados até a eleição.",
+    "reference": "São João Paulo II, Universi Dominici gregis (1996)"
+  },
+  {
+    "id": 1001,
+    "question": "Que documento reúne de modo ordenado a doutrina da Igreja, publicado em 1992?",
+    "options": [
+      "O Código de Direito Canônico",
+      "O Missal Romano",
+      "O Martirológio Romano",
+      "O Catecismo da Igreja Católica"
+    ],
+    "answer": 3,
+    "explanation": "Ele tem quatro partes: o Credo, os sacramentos, os mandamentos e a oração.",
+    "reference": "São João Paulo II, Fidei depositum (1992)"
+  },
+  {
+    "id": 1002,
+    "question": "Que ensino resume os dez mandamentos, segundo Jesus?",
+    "options": [
+      "Trabalhar e descansar",
+      "Amar a Deus e ao próximo",
+      "Jejuar e viajar",
+      "Ouvir e calar"
+    ],
+    "answer": 1,
+    "explanation": "\"Desses dois mandamentos dependem toda a Lei e os Profetas.\"",
+    "reference": "Mateus 22,37-40"
   }
 ]

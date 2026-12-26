@@ -193,5 +193,135 @@
     "answer": 0,
     "explanation": "Os Padres da Igreja uniram santidade, doutrina segura e antiguidade. Eles explicaram a fé que receberam dos apóstolos.",
     "reference": "Catecismo da Igreja Católica, 688"
+  },
+  {
+    "id": 897,
+    "question": "Em que cidade os discípulos de Jesus foram chamados \"cristãos\" pela primeira vez?",
+    "options": [
+      "Roma",
+      "Atenas",
+      "Belém",
+      "Antioquia"
+    ],
+    "answer": 3,
+    "explanation": "O nome nasceu numa comunidade onde judeus convertidos e pagãos convertidos viviam juntos.",
+    "reference": "Atos 11,26"
+  },
+  {
+    "id": 898,
+    "question": "Que língua era a mais usada nos escritos das primeiras comunidades cristãs?",
+    "options": [
+      "Latim",
+      "Grego",
+      "Árabe",
+      "Francês"
+    ],
+    "answer": 1,
+    "explanation": "O Novo Testamento foi escrito em grego, a língua comum do Mediterrâneo oriental.",
+    "reference": "Novo Testamento, texto original"
+  },
+  {
+    "id": 899,
+    "question": "Em que cidade morreram São Pedro e São Paulo, segundo a tradição?",
+    "options": [
+      "Jerusalém",
+      "Éfeso",
+      "Roma",
+      "Alexandria"
+    ],
+    "answer": 2,
+    "explanation": "Por isso a Igreja de Roma guarda a memória dos dois. A festa é em 29 de junho.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, livro II"
+  },
+  {
+    "id": 900,
+    "question": "Que mãe do imperador Constantino foi em peregrinação à Terra Santa?",
+    "options": [
+      "Santa Helena",
+      "Santa Mônica",
+      "Santa Inês",
+      "Santa Paula"
+    ],
+    "answer": 0,
+    "explanation": "A tradição liga a ela o encontro da cruz de Cristo e a construção de igrejas nos lugares santos.",
+    "reference": "Eusébio de Cesareia, Vida de Constantino, livro III"
+  },
+  {
+    "id": 901,
+    "question": "Que imagem de Jesus era muito pintada nas catacumbas?",
+    "options": [
+      "O Rei no trono",
+      "O Bom Pastor",
+      "O Menino no presépio",
+      "O Sagrado Coração"
+    ],
+    "answer": 1,
+    "explanation": "O pastor leva a ovelha nos ombros. A imagem vem do Evangelho.",
+    "reference": "João 10,11"
+  },
+  {
+    "id": 902,
+    "question": "De que cor era a roupa que os novos batizados recebiam?",
+    "options": [
+      "Verde",
+      "Preta",
+      "Azul",
+      "Branca"
+    ],
+    "answer": 3,
+    "explanation": "A veste branca mostra a vida nova em Cristo. Nós a usamos no Batismo até hoje.",
+    "reference": "Catecismo da Igreja Católica, 1243"
+  },
+  {
+    "id": 903,
+    "question": "Em que grande noite os catecúmenos costumavam ser batizados?",
+    "options": [
+      "Na Vigília Pascal",
+      "Na noite de Natal",
+      "Na véspera de Reis",
+      "Na festa de São João"
+    ],
+    "answer": 0,
+    "explanation": "No Batismo, morremos e ressuscitamos com Cristo. Por isso a Páscoa é o seu dia próprio.",
+    "reference": "Catecismo da Igreja Católica, 1254"
+  },
+  {
+    "id": 904,
+    "question": "Quem continuou a missão dos apóstolos nas comunidades, depois da morte deles?",
+    "options": [
+      "Os imperadores",
+      "Os soldados",
+      "Os bispos",
+      "Os filósofos"
+    ],
+    "answer": 2,
+    "explanation": "Os apóstolos deixaram sucessores. É o que chamamos de sucessão apostólica.",
+    "reference": "Catecismo da Igreja Católica, 77"
+  },
+  {
+    "id": 905,
+    "question": "O que a âncora significava nos túmulos dos primeiros cristãos?",
+    "options": [
+      "A riqueza",
+      "A guerra",
+      "A viagem",
+      "A esperança"
+    ],
+    "answer": 3,
+    "explanation": "A imagem lembra a carta que chama a esperança de \"âncora da alma, segura e firme\".",
+    "reference": "Hebreus 6,19"
+  },
+  {
+    "id": 906,
+    "question": "Como os cristãos chamavam uns aos outros nas primeiras comunidades?",
+    "options": [
+      "Senhores",
+      "Irmãos",
+      "Cidadãos",
+      "Soldados"
+    ],
+    "answer": 1,
+    "explanation": "Pelo Batismo, todos são filhos do mesmo Pai. As cartas dos apóstolos usam sempre essa palavra.",
+    "reference": "1 Coríntios 1,10"
   }
 ]

@@ -193,5 +193,135 @@
     "answer": 0,
     "explanation": "As dezesseis tinham oferecido a vida pela paz na França. O Terror terminou poucos dias depois.",
     "reference": "Martirológio Romano, 17 de julho"
+  },
+  {
+    "id": 884,
+    "question": "Que diácono de Saragoça morreu mártir em Valência, na perseguição de Diocleciano?",
+    "options": [
+      "São Vicente",
+      "São Lourenço",
+      "Santo Estêvão",
+      "São Ciríaco"
+    ],
+    "answer": 0,
+    "explanation": "Ele é, com Estêvão e Lourenço, um dos diáconos mártires mais venerados. É padroeiro de Lisboa.",
+    "reference": "Martirológio Romano, 22 de janeiro"
+  },
+  {
+    "id": 885,
+    "question": "Que jovem escrava é a mais célebre entre os mártires de Lião, do ano 177?",
+    "options": [
+      "Santa Felicidade",
+      "Santa Blandina",
+      "Santa Genoveva",
+      "Santa Emerenciana"
+    ],
+    "answer": 1,
+    "explanation": "Ela animou os companheiros até o fim. Uma carta das Igrejas de Lião e Viena contou o fato.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, livro V"
+  },
+  {
+    "id": 886,
+    "question": "Que filósofo convertido morreu em Roma por volta de 165 e é padroeiro dos filósofos cristãos?",
+    "options": [
+      "São Clemente",
+      "São Hipólito",
+      "São Calisto",
+      "São Justino"
+    ],
+    "answer": 3,
+    "explanation": "Ele escreveu duas Apologias, em que descreve a Missa do século II.",
+    "reference": "São Justino, Primeira Apologia, 65-67"
+  },
+  {
+    "id": 887,
+    "question": "Que santo jesuíta inglês morreu em Londres em 1581, depois de pregar às escondidas?",
+    "options": [
+      "Santo Edmundo Campion",
+      "São João Ogilvie",
+      "São Tomás More",
+      "São Cláudio de la Colombière"
+    ],
+    "answer": 0,
+    "explanation": "Ele deixou uma carreira brilhante em Oxford para servir os católicos perseguidos.",
+    "reference": "Martirológio Romano, 1º de dezembro"
+  },
+  {
+    "id": 888,
+    "question": "Que santo jesuíta foi missionário entre os hurões e morreu na América do Norte em 1649?",
+    "options": [
+      "São Pedro Claver",
+      "São Francisco Régis",
+      "São João de Brébeuf",
+      "São João de Brito"
+    ],
+    "answer": 2,
+    "explanation": "Ele aprendeu a língua do povo e escreveu um dicionário. É um dos padroeiros do Canadá.",
+    "reference": "Martirológio Romano, 19 de outubro"
+  },
+  {
+    "id": 889,
+    "question": "Que sacerdote vietnamita dá nome ao grupo de 117 mártires do Vietnã?",
+    "options": [
+      "São Paulo Miki",
+      "Santo Agostinho Zhao Rong",
+      "São Lourenço Ruiz",
+      "Santo André Dung-Lac"
+    ],
+    "answer": 3,
+    "explanation": "São João Paulo II os canonizou em 1988. A memória é em 24 de novembro.",
+    "reference": "Martirológio Romano, 24 de novembro"
+  },
+  {
+    "id": 890,
+    "question": "Quem foi o primeiro santo das Filipinas, leigo morto em Nagasaki em 1637?",
+    "options": [
+      "São Pedro Calungsod",
+      "São Lourenço Ruiz",
+      "São Gonçalo Garcia",
+      "São Filipe de Jesus"
+    ],
+    "answer": 1,
+    "explanation": "Ele era pai de família e disse que daria mil vidas por Deus, se as tivesse.",
+    "reference": "Martirológio Romano, 28 de setembro"
+  },
+  {
+    "id": 891,
+    "question": "Que carmelita holandês, jornalista, morreu no campo de Dachau em 1942?",
+    "options": [
+      "São Maximiliano Kolbe",
+      "São Rafael Kalinowski",
+      "São Tito Brandsma",
+      "São João da Cruz"
+    ],
+    "answer": 2,
+    "explanation": "Ele era jornalista e professor, e defendeu a imprensa católica contra o nazismo.",
+    "reference": "Canonização de 15 de maio de 2022"
+  },
+  {
+    "id": 892,
+    "question": "Que santo jesuíta português morreu na Índia em 1693, por anunciar o Evangelho?",
+    "options": [
+      "São João de Brito",
+      "São Francisco Xavier",
+      "São Gonçalo de Amarante",
+      "São José de Anchieta"
+    ],
+    "answer": 0,
+    "explanation": "Ele se vestia e se alimentava como os mestres indianos, para se aproximar do povo.",
+    "reference": "Martirológio Romano, 4 de fevereiro"
+  },
+  {
+    "id": 893,
+    "question": "Que santos soldados morreram de frio num lago gelado, na Armênia, por volta de 320?",
+    "options": [
+      "Os Mártires da Legião Tebana",
+      "Os Quarenta Mártires de Sebaste",
+      "Os Mártires Escilitanos",
+      "Os Quatro Santos Coroados"
+    ],
+    "answer": 1,
+    "explanation": "Um guarda, tocado pelo exemplo deles, tomou o lugar do único que desistiu.",
+    "reference": "São Basílio Magno, homilia sobre os Quarenta Mártires"
   }
 ]

@@ -193,5 +193,135 @@
     "answer": 0,
     "explanation": "O texto antigo já traz o diálogo \"Corações ao alto\". A reforma da liturgia o usou como base depois do Vaticano II.",
     "reference": "Tradição Apostólica, 4; Missal Romano"
+  },
+  {
+    "id": 917,
+    "question": "Que historiador romano conta que Nero culpou os cristãos pelo incêndio de Roma?",
+    "options": [
+      "Tito Lívio",
+      "Tácito",
+      "Flávio Josefo",
+      "Salústio"
+    ],
+    "answer": 1,
+    "explanation": "Ele não gostava dos cristãos, e por isso o seu testemunho sobre a morte de Cristo sob Pilatos tem muito valor.",
+    "reference": "Tácito, Anais, XV, 44"
+  },
+  {
+    "id": 918,
+    "question": "Que historiador judeu fala da morte de Tiago, \"irmão de Jesus, chamado Cristo\"?",
+    "options": [
+      "Fílon de Alexandria",
+      "Plínio, o Velho",
+      "Suetônio",
+      "Flávio Josefo"
+    ],
+    "answer": 3,
+    "explanation": "O texto confirma, fora da Bíblia, que Tiago dirigia a comunidade de Jerusalém.",
+    "reference": "Flávio Josefo, Antiguidades Judaicas, XX, 9"
+  },
+  {
+    "id": 919,
+    "question": "O que o imperador Trajano respondeu a Plínio sobre os cristãos?",
+    "options": [
+      "Que não os procurasse, mas punisse os denunciados que não negassem a fé",
+      "Que os deixasse construir templos, mas longe das cidades maiores",
+      "Que os levasse todos a Roma, para um julgamento diante do Senado",
+      "Que lhes desse terras, mas cobrasse deles o dobro dos impostos"
+    ],
+    "answer": 0,
+    "explanation": "Tertuliano mostrou a contradição: se são culpados, por que não procurar? Se não são, por que punir?",
+    "reference": "Plínio, o Jovem, Cartas, X, 97"
+  },
+  {
+    "id": 920,
+    "question": "Que bispo escreveu que Marcos foi intérprete de Pedro, no começo do século II?",
+    "options": [
+      "Melitão de Sardes",
+      "Policarpo de Esmirna",
+      "Papias de Hierápolis",
+      "Dionísio de Corinto"
+    ],
+    "answer": 2,
+    "explanation": "O texto dele se perdeu. Nós o conhecemos porque Eusébio o citou.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, III, 39"
+  },
+  {
+    "id": 921,
+    "question": "Que nome tinha a disciplina de não revelar os ritos aos que não eram batizados?",
+    "options": [
+      "Lei do talião",
+      "Regra de fé",
+      "Cânon da Escritura",
+      "Disciplina do arcano"
+    ],
+    "answer": 3,
+    "explanation": "Por isso os mestres explicavam os sacramentos só depois do Batismo, nas catequeses \"mistagógicas\".",
+    "reference": "São Cirilo de Jerusalém, Catequeses Mistagógicas"
+  },
+  {
+    "id": 922,
+    "question": "Que mulher viajou à Terra Santa no século IV e descreveu a liturgia de Jerusalém?",
+    "options": [
+      "Macrina",
+      "Egéria",
+      "Melânia",
+      "Paula"
+    ],
+    "answer": 1,
+    "explanation": "O seu diário conta como os cristãos celebravam a Semana Santa nos próprios lugares da Paixão.",
+    "reference": "Itinerário de Egéria"
+  },
+  {
+    "id": 923,
+    "question": "Que papa do século II, segundo Santo Irineu, aceitou manter a paz com Policarpo, apesar da data da Páscoa?",
+    "options": [
+      "Vítor",
+      "Sisto",
+      "Aniceto",
+      "Calisto"
+    ],
+    "answer": 2,
+    "explanation": "Os dois não concordaram, mas celebraram em comunhão. Mais tarde, Irineu lembrou o fato para pedir paz.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, V, 24"
+  },
+  {
+    "id": 924,
+    "question": "Que santo bispo fundou perto de Cesareia uma cidade de caridade, com hospital e abrigo?",
+    "options": [
+      "São Basílio Magno",
+      "São João Crisóstomo",
+      "Santo Atanásio",
+      "Santo Ambrósio"
+    ],
+    "answer": 0,
+    "explanation": "O lugar ficou conhecido como Basilíada. Ele mesmo servia os doentes.",
+    "reference": "São Gregório de Nazianzo, Discurso 43"
+  },
+  {
+    "id": 925,
+    "question": "A que obra de Santo Irineu devemos a lista mais antiga dos bispos de Roma?",
+    "options": [
+      "Primeira Apologia",
+      "Contra as Heresias",
+      "A Cidade de Deus",
+      "Carta a Diogneto"
+    ],
+    "answer": 1,
+    "explanation": "A lista vai de Lino a Eleutério. Irineu mostra com ela que a fé vem dos apóstolos.",
+    "reference": "Santo Irineu, Contra as Heresias, III, 3"
+  },
+  {
+    "id": 926,
+    "question": "Que santo é tido como fundador da vida dos monges em comunidade, no Egito?",
+    "options": [
+      "Santo Antão",
+      "São Paulo Eremita",
+      "São Simeão Estilita",
+      "São Pacômio"
+    ],
+    "answer": 3,
+    "explanation": "Santo Antão viveu quase sempre só. Pacômio reuniu os monges sob uma regra comum.",
+    "reference": "Catecismo da Igreja Católica, 925; Regra de São Pacômio"
   }
 ]

@@ -193,5 +193,135 @@
     "answer": 0,
     "explanation": "As duas morreram na arena em 203. O nome delas está na Oração Eucarística I da Missa.",
     "reference": "Paixão de Perpétua e Felicidade"
+  },
+  {
+    "id": 907,
+    "question": "Que bispo de Esmirna, discípulo de São João, disse servir a Cristo havia 86 anos?",
+    "options": [
+      "São Clemente",
+      "São Justino",
+      "São Policarpo",
+      "São Cipriano"
+    ],
+    "answer": 2,
+    "explanation": "O governador queria que ele insultasse Cristo. Ele respondeu: \"Como poderia blasfemar contra o meu Rei?\".",
+    "reference": "Martírio de Policarpo, 9"
+  },
+  {
+    "id": 908,
+    "question": "Para onde Santo Inácio de Antioquia viajava, preso, quando escreveu as suas sete cartas?",
+    "options": [
+      "Para Roma",
+      "Para Jerusalém",
+      "Para Alexandria",
+      "Para Cartago"
+    ],
+    "answer": 0,
+    "explanation": "Ele ia ser lançado às feras e pediu aos romanos que não impedissem o seu martírio.",
+    "reference": "Santo Inácio de Antioquia, Carta aos Romanos"
+  },
+  {
+    "id": 909,
+    "question": "Como Santo Inácio de Antioquia chamou a Eucaristia?",
+    "options": [
+      "Pão dos viajantes",
+      "Remédio de imortalidade",
+      "Mesa dos reis",
+      "Fruto da terra"
+    ],
+    "answer": 1,
+    "explanation": "Ele a chama também de \"antídoto para não morrer\".",
+    "reference": "Santo Inácio de Antioquia, Carta aos Efésios, 20"
+  },
+  {
+    "id": 910,
+    "question": "Que grande escola cristã teve como mestres Clemente e Orígenes?",
+    "options": [
+      "A de Milão",
+      "A de Lião",
+      "A de Toledo",
+      "A de Alexandria"
+    ],
+    "answer": 3,
+    "explanation": "Alexandria, no Egito, era um centro de estudo. Lá se lia a Bíblia em busca do sentido espiritual.",
+    "reference": "Eusébio de Cesareia, História Eclesiástica, livro VI"
+  },
+  {
+    "id": 911,
+    "question": "O que eram os ágapes nas primeiras comunidades?",
+    "options": [
+      "Refeições fraternas",
+      "Cartas de amor",
+      "Jejuns longos",
+      "Cantos fúnebres"
+    ],
+    "answer": 0,
+    "explanation": "Os cristãos comiam juntos e ajudavam os pobres. \"Ágape\" quer dizer amor, caridade.",
+    "reference": "Tertuliano, Apologético, 39"
+  },
+  {
+    "id": 912,
+    "question": "O que faziam as diaconisas citadas nos textos antigos?",
+    "options": [
+      "Presidiam a Eucaristia aos domingos",
+      "Escolhiam os bispos da cidade",
+      "Ajudavam no Batismo das mulheres",
+      "Guardavam as portas do palácio"
+    ],
+    "answer": 2,
+    "explanation": "Elas também visitavam as doentes. Febe, amiga de Paulo, recebe o título de \"diakonos\".",
+    "reference": "Didascália dos Apóstolos; Romanos 16,1"
+  },
+  {
+    "id": 913,
+    "question": "O que os cristãos faziam junto aos túmulos dos mártires?",
+    "options": [
+      "Guardavam as moedas da comunidade para os pobres",
+      "Faziam jogos em honra dos imperadores",
+      "Plantavam árvores para marcar o ano novo",
+      "Celebravam a Eucaristia no dia da morte deles"
+    ],
+    "answer": 3,
+    "explanation": "Eles chamavam esse dia de nascimento para o céu. Daí vem o calendário dos santos.",
+    "reference": "Martírio de Policarpo, 18"
+  },
+  {
+    "id": 914,
+    "question": "Que cidade, chamada \"nova Roma\", Constantino inaugurou em 330?",
+    "options": [
+      "Ravena",
+      "Constantinopla",
+      "Milão",
+      "Antioquia"
+    ],
+    "answer": 1,
+    "explanation": "A antiga Bizâncio, hoje Istambul, tornou-se o grande centro cristão do Oriente.",
+    "reference": "Inauguração em 11 de maio de 330"
+  },
+  {
+    "id": 915,
+    "question": "O que quer dizer \"apologista\", nome dado a autores do século II?",
+    "options": [
+      "Quem pede perdão em público",
+      "Quem canta os salmos na liturgia",
+      "Quem defende a fé com argumentos",
+      "Quem copia os livros sagrados"
+    ],
+    "answer": 2,
+    "explanation": "Eles escreviam aos imperadores e aos filósofos para responder às acusações contra os cristãos.",
+    "reference": "São Justino, Primeira Apologia"
+  },
+  {
+    "id": 916,
+    "question": "Em que dias da semana a Didaqué manda jejuar?",
+    "options": [
+      "Quarta e sexta",
+      "Terça e quinta",
+      "Sábado e domingo",
+      "Segunda e terça"
+    ],
+    "answer": 0,
+    "explanation": "A sexta lembra a Paixão do Senhor. O jejum de sexta marca a vida da Igreja até hoje.",
+    "reference": "Didaqué, 8"
   }
 ]

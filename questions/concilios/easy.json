@@ -297,5 +297,31 @@
     "answer": 1,
     "explanation": "O Terceiro Concílio de Constantinopla (680-681), que tratou da questão do monotelismo, é o sexto concílio ecumênico.",
     "reference": "História da Igreja"
+  },
+  {
+    "id": 955,
+    "question": "Que Papa abriu o Concílio Vaticano II, em 1962?",
+    "options": [
+      "São Paulo VI",
+      "Pio XII",
+      "São João XXIII",
+      "São João Paulo II"
+    ],
+    "answer": 2,
+    "explanation": "São Paulo VI continuou o Concílio e o encerrou em dezembro de 1965.",
+    "reference": "Abertura em 11 de outubro de 1962"
+  },
+  {
+    "id": 956,
+    "question": "Em que cidade se reuniram os dois Concílios do Vaticano?",
+    "options": [
+      "Roma",
+      "Milão",
+      "Paris",
+      "Jerusalém"
+    ],
+    "answer": 0,
+    "explanation": "Os bispos se reuniram na Basílica de São Pedro.",
+    "reference": "Concílios Vaticano I (1869) e Vaticano II (1962)"
   }
 ]

@@ -141,5 +141,187 @@
     "answer": 3,
     "explanation": "O 'Leão de Judá' é o Cordeiro imolado e vitorioso (Apocalipse 5:5-6), único digno de revelar o plano da história.",
     "reference": "Apocalipse 5:5-6"
+  },
+  {
+    "id": 841,
+    "question": "Que rei disse a São Paulo: \"Por pouco não me convences a tornar-me cristão\"?",
+    "options": [
+      "Herodes Antipas",
+      "Aretas",
+      "Arquelau",
+      "Agripa"
+    ],
+    "answer": 3,
+    "explanation": "Paulo contava a sua conversão diante do rei e do governador Festo, em Cesareia.",
+    "reference": "Atos 26,28"
+  },
+  {
+    "id": 842,
+    "question": "O que diziam os cristãos de origem farisaica que causou a reunião de Jerusalém?",
+    "options": [
+      "Que os apóstolos deviam voltar a viver na Galileia",
+      "Que os pagãos convertidos deviam ser circuncidados",
+      "Que os pobres deviam receber mais pão que as viúvas",
+      "Que os discípulos deviam deixar de batizar com água"
+    ],
+    "answer": 1,
+    "explanation": "A Igreja decidiu com a frase: \"Pareceu bem ao Espírito Santo e a nós\".",
+    "reference": "Atos 15,5.28"
+  },
+  {
+    "id": 843,
+    "question": "Que profeta anunciou uma grande fome e, depois, a prisão de São Paulo?",
+    "options": [
+      "Silas",
+      "Judas Barsabás",
+      "Ágabo",
+      "Simeão Níger"
+    ],
+    "answer": 2,
+    "explanation": "Ele amarrou os próprios pés e mãos com o cinto de Paulo, para mostrar o que aconteceria.",
+    "reference": "Atos 11,28; 21,10-11"
+  },
+  {
+    "id": 844,
+    "question": "Que palavra de Jesus, ausente dos Evangelhos, São Paulo cita aos anciãos de Éfeso?",
+    "options": [
+      "\"Há mais alegria em dar do que em receber\"",
+      "\"Quem não está contra nós está a nosso favor\"",
+      "\"Muitos são os chamados, poucos os escolhidos\"",
+      "\"A cada dia basta o seu cuidado\""
+    ],
+    "answer": 0,
+    "explanation": "Ela está no discurso de despedida, em Mileto.",
+    "reference": "Atos 20,35"
+  },
+  {
+    "id": 845,
+    "question": "O que a Carta aos Hebreus diz sobre a frequência do sacrifício de Cristo?",
+    "options": [
+      "Que ele se oferece uma vez por ano",
+      "Que ele se ofereceu uma vez por todas",
+      "Que ele se ofereceu sete vezes",
+      "Que ele se oferece a cada sábado"
+    ],
+    "answer": 1,
+    "explanation": "A Missa não repete esse sacrifício: ela o torna presente.",
+    "reference": "Hebreus 9,25-28; Catecismo da Igreja Católica, 1366-1367"
+  },
+  {
+    "id": 846,
+    "question": "Que carta curta é dirigida à \"Senhora eleita e a seus filhos\"?",
+    "options": [
+      "3 João",
+      "Judas",
+      "2 Pedro",
+      "2 João"
+    ],
+    "answer": 3,
+    "explanation": "Muitos veem nessa \"Senhora\" uma comunidade cristã. O tema é a verdade e o amor.",
+    "reference": "2 João 1"
+  },
+  {
+    "id": 847,
+    "question": "Que número do Apocalipse indica o nome da besta?",
+    "options": [
+      "666",
+      "144",
+      "777",
+      "1260"
+    ],
+    "answer": 0,
+    "explanation": "Muitos estudiosos o ligam ao nome de Nero, porque as letras hebraicas também valem números.",
+    "reference": "Apocalipse 13,18"
+  },
+  {
+    "id": 848,
+    "question": "Que cidade o Apocalipse chama de \"Babilônia\", segundo a leitura mais comum?",
+    "options": [
+      "Nínive",
+      "Alexandria",
+      "Roma",
+      "Tiro"
+    ],
+    "answer": 2,
+    "explanation": "O texto fala da cidade das \"sete colinas\" que perseguia os santos.",
+    "reference": "Apocalipse 17,5-9"
+  },
+  {
+    "id": 849,
+    "question": "Que critica a carta à igreja de Éfeso traz, no Apocalipse?",
+    "options": [
+      "Que ela não é fria nem quente",
+      "Que ela tem fama de viva, mas está morta",
+      "Que ela tem pouca força",
+      "Que ela deixou o seu primeiro amor"
+    ],
+    "answer": 3,
+    "explanation": "Cristo elogia o esforço e a paciência, mas pede conversão e as obras do começo.",
+    "reference": "Apocalipse 2,2-5"
+  },
+  {
+    "id": 850,
+    "question": "Quem sai montado no cavalo branco, em Apocalipse 19, com o nome de \"Fiel e Verdadeiro\"?",
+    "options": [
+      "O arcanjo Gabriel",
+      "O Cristo vitorioso",
+      "O profeta Elias",
+      "O rei Davi"
+    ],
+    "answer": 1,
+    "explanation": "Ele também se chama \"Verbo de Deus\" e \"Rei dos reis e Senhor dos senhores\".",
+    "reference": "Apocalipse 19,11-16"
+  },
+  {
+    "id": 851,
+    "question": "Segundo 2 Pedro, como deve ser lida a profecia da Escritura?",
+    "options": [
+      "Só na língua em que nasceu",
+      "Apenas pelos descendentes de Levi",
+      "Não por interpretação particular",
+      "Somente depois do pôr do sol"
+    ],
+    "answer": 2,
+    "explanation": "\"Homens falaram da parte de Deus, movidos pelo Espírito Santo.\" Por isso a Igreja a lê com o mesmo Espírito.",
+    "reference": "2 Pedro 1,20-21"
+  },
+  {
+    "id": 852,
+    "question": "O que a Primeira Carta de João diz de quem afirma não ter pecado?",
+    "options": [
+      "Que se engana a si mesmo",
+      "Que já venceu o mundo",
+      "Que é igual aos anjos",
+      "Que não precisa rezar"
+    ],
+    "answer": 0,
+    "explanation": "Se confessamos os nossos pecados, Deus é fiel e justo para perdoar.",
+    "reference": "1 João 1,8-9"
+  },
+  {
+    "id": 853,
+    "question": "O que a Primeira Carta de Pedro diz que a água do dilúvio prefigura?",
+    "options": [
+      "A Eucaristia",
+      "O Batismo",
+      "O Juízo",
+      "A Penitência"
+    ],
+    "answer": 1,
+    "explanation": "Oito pessoas foram salvas através da água, na arca. O Batismo agora nos salva pela ressurreição de Cristo.",
+    "reference": "1 Pedro 3,20-21"
+  },
+  {
+    "id": 854,
+    "question": "Em que ordem os Atos colocam o anúncio do Evangelho, segundo a promessa de Jesus?",
+    "options": [
+      "Roma, Grécia, Egito e confins da terra",
+      "Galileia, Síria, Arábia e confins da terra",
+      "Belém, Nazaré, Jericó e confins da terra",
+      "Jerusalém, Judeia, Samaria e confins da terra"
+    ],
+    "answer": 3,
+    "explanation": "Essa frase é o plano do livro: a Palavra sai de Jerusalém e chega a Roma.",
+    "reference": "Atos 1,8"
   }
 ]

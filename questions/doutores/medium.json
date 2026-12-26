@@ -102,5 +102,226 @@
     "answer": 0,
     "explanation": "Bispo de Cesareia, Basílio Magno redigiu as Grandes e as Pequenas Regras monásticas, defendeu a divindade do Espírito Santo e organizou a Basiliada, complexo de hospitais e abrigos que marcou a caridade da Igreja.",
     "reference": "Grandes Regras de São Basílio Magno"
+  },
+  {
+    "id": 864,
+    "question": "Que Doutor da Igreja francês é padroeiro dos jornalistas, porque escrevia folhetos?",
+    "options": [
+      "São João Maria Vianney",
+      "São Bernardo de Claraval",
+      "São Francisco de Sales",
+      "Santo Hilário de Poitiers"
+    ],
+    "answer": 2,
+    "explanation": "Ele punha os folhetos por baixo das portas de quem não o queria ouvir.",
+    "reference": "Pio XI, Rerum omnium perturbationem (1923)"
+  },
+  {
+    "id": 865,
+    "question": "Que Papa santo pediu a São Jerônimo a revisão da Bíblia em latim?",
+    "options": [
+      "São Pedro",
+      "São Pio V",
+      "São Nicolau I",
+      "São Dâmaso I"
+    ],
+    "answer": 3,
+    "explanation": "Jerônimo foi seu secretário em Roma, antes de viver em Belém.",
+    "reference": "São Jerônimo, prefácio aos Evangelhos"
+  },
+  {
+    "id": 866,
+    "question": "Que Papa santo escreveu a encíclica \"Humanae vitae\"?",
+    "options": [
+      "São João Paulo II",
+      "São Paulo VI",
+      "São João XXIII",
+      "São Pio X"
+    ],
+    "answer": 1,
+    "explanation": "O texto, de 1968, trata do amor entre os esposos e da transmissão da vida.",
+    "reference": "São Paulo VI, Humanae vitae (1968)"
+  },
+  {
+    "id": 867,
+    "question": "Que santo Papa publicou o Missal depois do Concílio de Trento?",
+    "options": [
+      "São Pio X",
+      "São Gregório VII",
+      "São Pio V",
+      "São Leão IX"
+    ],
+    "answer": 2,
+    "explanation": "O Missal de 1570 deu unidade à Missa de rito romano por séculos.",
+    "reference": "São Pio V, Quo primum (1570)"
+  },
+  {
+    "id": 868,
+    "question": "Que Doutor da Igreja definiu a teologia como \"a fé que procura entender\"?",
+    "options": [
+      "Santo Anselmo",
+      "São Jerônimo",
+      "São Pedro Canísio",
+      "Santo Efrém"
+    ],
+    "answer": 0,
+    "explanation": "Ele foi arcebispo de Cantuária e escreveu o \"Proslógion\".",
+    "reference": "Santo Anselmo, Proslógion, proêmio"
+  },
+  {
+    "id": 869,
+    "question": "Que Papa santo se chamava a si mesmo \"servo dos servos de Deus\"?",
+    "options": [
+      "São Pio V",
+      "São Gregório Magno",
+      "São João XXIII",
+      "São Clemente I"
+    ],
+    "answer": 1,
+    "explanation": "Os Papas usam essa expressão até hoje nos documentos solenes.",
+    "reference": "São Gregório Magno, Cartas"
+  },
+  {
+    "id": 870,
+    "question": "Que Papa declarou Santa Teresinha Doutora da Igreja?",
+    "options": [
+      "São Paulo VI",
+      "Bento XVI",
+      "Pio XII",
+      "São João Paulo II"
+    ],
+    "answer": 3,
+    "explanation": "Ela tinha morrido com 24 anos, sem estudos de teologia. O título veio em 1997.",
+    "reference": "São João Paulo II, Divini amoris scientia (1997)"
+  },
+  {
+    "id": 871,
+    "question": "Quais foram as duas primeiras Doutoras da Igreja, em 1970?",
+    "options": [
+      "Teresa de Ávila e Catarina de Sena",
+      "Teresinha e Hildegarda de Bingen",
+      "Clara de Assis e Rita de Cássia",
+      "Mônica e Helena"
+    ],
+    "answer": 0,
+    "explanation": "São Paulo VI deu o título às duas com poucos dias de diferença.",
+    "reference": "São Paulo VI, homilias de 27 de setembro e 4 de outubro de 1970"
+  },
+  {
+    "id": 872,
+    "question": "Que Papa santo combateu a interferência dos reis na escolha dos bispos, no século XI?",
+    "options": [
+      "São Leão Magno",
+      "São Pio V",
+      "São Gregório VII",
+      "São Celestino V"
+    ],
+    "answer": 2,
+    "explanation": "É a \"questão das investiduras\". O imperador Henrique IV foi a Canossa pedir o seu perdão.",
+    "reference": "São Gregório VII, Dictatus papae (1075)"
+  },
+  {
+    "id": 873,
+    "question": "Que Papa santo renunciou em 1294, depois de poucos meses, e voltou à vida de oração?",
+    "options": [
+      "São Gregório VII",
+      "São Pio V",
+      "São Martinho I",
+      "São Celestino V"
+    ],
+    "answer": 3,
+    "explanation": "Pedro de Morrone era eremita. Bento XVI rezou diante das suas relíquias em 2009.",
+    "reference": "Martirológio Romano, 19 de maio"
+  },
+  {
+    "id": 874,
+    "question": "Que Papa santo morreu em 1978, depois de concluir o Concílio Vaticano II e reformar a Missa?",
+    "options": [
+      "São João XXIII",
+      "São Paulo VI",
+      "São Pio X",
+      "São João Paulo II"
+    ],
+    "answer": 1,
+    "explanation": "Giovanni Battista Montini foi o primeiro Papa a viajar aos cinco continentes. O Papa Francisco o canonizou em 2018.",
+    "reference": "São Paulo VI, Missale Romanum (1969)"
+  },
+  {
+    "id": 875,
+    "question": "Que Doutor da Igreja escreveu a \"Subida do Monte Carmelo\"?",
+    "options": [
+      "São Pedro Damião",
+      "Santo Alberto Magno",
+      "São João da Cruz",
+      "São Roberto Belarmino"
+    ],
+    "answer": 2,
+    "explanation": "Ele ajudou Santa Teresa na reforma do Carmelo e é um dos grandes poetas da língua espanhola.",
+    "reference": "São João da Cruz, Subida do Monte Carmelo"
+  },
+  {
+    "id": 1024,
+    "question": "Que Doutora da Igreja escreveu: \"Nada te perturbe, só Deus basta\"?",
+    "options": [
+      "Santa Teresinha",
+      "Santa Catarina de Sena",
+      "Santa Teresa de Ávila",
+      "Santa Hildegarda de Bingen"
+    ],
+    "answer": 2,
+    "explanation": "O poema estava num papel guardado no seu breviário.",
+    "reference": "Santa Teresa de Ávila, Poesias"
+  },
+  {
+    "id": 1025,
+    "question": "Que santo bispo de Lião recebeu do Papa Francisco o título de \"Doutor da unidade\", em 2022?",
+    "options": [
+      "Santo Hilário",
+      "São Francisco de Sales",
+      "São Remígio",
+      "Santo Irineu"
+    ],
+    "answer": 3,
+    "explanation": "Ele veio do Oriente e serviu no Ocidente. O seu nome quer dizer \"pacífico\".",
+    "reference": "Francisco, decreto de 21 de janeiro de 2022"
+  },
+  {
+    "id": 1026,
+    "question": "Que Papa santo do século VII morreu no exílio, na Crimeia, por defender a fé em Cristo?",
+    "options": [
+      "São Leão Magno",
+      "São Martinho I",
+      "São Gregório VII",
+      "São Dâmaso I"
+    ],
+    "answer": 1,
+    "explanation": "O imperador o mandou prender porque ele condenou o monotelismo. A Igreja o venera como mártir.",
+    "reference": "Martirológio Romano, 13 de abril"
+  },
+  {
+    "id": 1027,
+    "question": "Que monge e poeta da Armênia foi declarado Doutor da Igreja em 2015?",
+    "options": [
+      "São Gregório de Nissa",
+      "Santo Efrém",
+      "São Gregório de Narek",
+      "São João Damasceno"
+    ],
+    "answer": 2,
+    "explanation": "O seu \"Livro das Lamentações\" é uma longa conversa da alma com Deus.",
+    "reference": "Francisco, carta apostólica de 12 de abril de 2015"
+  },
+  {
+    "id": 1028,
+    "question": "Que Doutor da Igreja é padroeiro do clero da Espanha e pregou na Andaluzia?",
+    "options": [
+      "São João de Ávila",
+      "São João da Cruz",
+      "Santo Isidoro de Sevilha",
+      "São João de Deus"
+    ],
+    "answer": 0,
+    "explanation": "A pregação dele tocou São João de Deus. Bento XVI o declarou Doutor em 2012.",
+    "reference": "Bento XVI, 7 de outubro de 2012"
   }
 ]

@@ -193,5 +193,135 @@
     "answer": 3,
     "explanation": "Basílio mostrou que a Igreja glorifica o Espírito com o Pai e o Filho. O Credo de 381 repetiu essa ideia: \"com o Pai e o Filho é adorado e glorificado\".",
     "reference": "São Basílio, Tratado sobre o Espírito Santo"
+  },
+  {
+    "id": 946,
+    "question": "Que bispo de Constantinopla dá nome ao grupo que negava a divindade do Espírito Santo?",
+    "options": [
+      "Nestório",
+      "Macedônio",
+      "Eutiques",
+      "Fócio"
+    ],
+    "answer": 1,
+    "explanation": "Por isso os seus seguidores também são chamados de macedonianos.",
+    "reference": "Concílio de Constantinopla I, cânon 1"
+  },
+  {
+    "id": 947,
+    "question": "Que papa condenou Pelágio e o seu discípulo Celéstio, em 418?",
+    "options": [
+      "Silvestre I",
+      "Dâmaso I",
+      "Zósimo",
+      "Gelásio I"
+    ],
+    "answer": 2,
+    "explanation": "O seu documento é conhecido como \"Tractoria\".",
+    "reference": "Zósimo, Epístola Tractoria (418)"
+  },
+  {
+    "id": 948,
+    "question": "Que discípulo de Pelágio, bispo de Eclano, discutiu longamente com Santo Agostinho?",
+    "options": [
+      "Juliano",
+      "Celéstio",
+      "Fausto",
+      "Petiliano"
+    ],
+    "answer": 0,
+    "explanation": "Agostinho morreu com uma obra contra ele ainda por terminar.",
+    "reference": "Santo Agostinho, Contra Juliano"
+  },
+  {
+    "id": 949,
+    "question": "Que palavra grega designa a união das duas naturezas na única Pessoa do Verbo?",
+    "options": [
+      "Parusia",
+      "Hipóstase",
+      "Metanoia",
+      "Diaconia"
+    ],
+    "answer": 1,
+    "explanation": "Falamos de \"união hipostática\", porque hipóstase, aqui, quer dizer pessoa.",
+    "reference": "Catecismo da Igreja Católica, 468"
+  },
+  {
+    "id": 950,
+    "question": "O que diziam os arianos moderados com a palavra \"homoiousios\"?",
+    "options": [
+      "Que o Filho é menor que os anjos do céu",
+      "Que o Filho é o mesmo que o Pai em pessoa",
+      "Que o Filho é anterior ao Pai no tempo",
+      "Que o Filho é semelhante ao Pai na substância"
+    ],
+    "answer": 3,
+    "explanation": "Uma só letra a separa de \"homoousios\", \"da mesma substância\", a palavra de Niceia.",
+    "reference": "Catecismo da Igreja Católica, 465"
+  },
+  {
+    "id": 951,
+    "question": "Que papa condenou erros atribuídos a Mestre Eckhart, em 1329?",
+    "options": [
+      "João XXII",
+      "Bonifácio VIII",
+      "Inocêncio III",
+      "Martinho V"
+    ],
+    "answer": 0,
+    "explanation": "Eckhart já tinha declarado que se submetia ao juízo da Igreja.",
+    "reference": "João XXII, In agro dominico (1329)"
+  },
+  {
+    "id": 952,
+    "question": "Que papa condenou o jansenismo de Quesnel com a bula \"Unigenitus\"?",
+    "options": [
+      "Urbano VIII",
+      "Bento XIV",
+      "Clemente XI",
+      "Pio VI"
+    ],
+    "answer": 2,
+    "explanation": "A bula, de 1713, rejeitou 101 proposições e dividiu o clero da França.",
+    "reference": "Clemente XI, Unigenitus (1713)"
+  },
+  {
+    "id": 953,
+    "question": "Que erros antigos o papa Francisco aponta de novo na \"Gaudete et exsultate\"?",
+    "options": [
+      "O arianismo e o donatismo",
+      "O montanismo e o docetismo",
+      "O iconoclasmo e o monotelismo",
+      "O gnosticismo e o pelagianismo"
+    ],
+    "answer": 3,
+    "explanation": "Um confia só no saber; o outro, só no esforço próprio. Os dois esquecem a graça.",
+    "reference": "Francisco, Gaudete et exsultate, 35-62"
+  },
+  {
+    "id": 954,
+    "question": "O que eram os \"Três Capítulos\", condenados em 553?",
+    "options": [
+      "Poemas em honra dos deuses de Roma",
+      "Textos próximos das ideias de Nestório",
+      "Regras de jejum dos montanistas",
+      "Cartas falsas atribuídas a São Pedro"
+    ],
+    "answer": 1,
+    "explanation": "O nome indica a obra e a pessoa de Teodoro de Mopsuéstia, com escritos de Teodoreto e de Ibas.",
+    "reference": "Concílio de Constantinopla II (553)"
+  },
+  {
+    "id": 1044,
+    "question": "Que bispo de Salamina escreveu o \"Panarion\", uma \"caixa de remédios\" contra 80 erros?",
+    "options": [
+      "Santo Epifânio",
+      "Santo Hipólito",
+      "São Cirilo de Jerusalém",
+      "Santo Hilário"
+    ],
+    "answer": 0,
+    "explanation": "Ele compara cada erro ao veneno de um animal e oferece a doutrina como remédio.",
+    "reference": "Santo Epifânio de Salamina, Panarion"
   }
 ]

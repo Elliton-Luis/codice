@@ -115,5 +115,213 @@
     "answer": 0,
     "explanation": "O Missal reúne as orações próprias da celebração eucarística.",
     "reference": "Introdução ao Missal Romano"
+  },
+  {
+    "id": 975,
+    "question": "O que é a epiclese, na Oração Eucarística?",
+    "options": [
+      "O pedido ao Pai para que envie o Espírito Santo",
+      "A resposta do povo depois da consagração",
+      "A lista dos santos lembrados na celebração",
+      "O gesto de paz trocado entre os fiéis"
+    ],
+    "answer": 0,
+    "explanation": "O sacerdote estende as mãos sobre as ofertas. O Espírito as torna Corpo e Sangue de Cristo.",
+    "reference": "Catecismo da Igreja Católica, 1353"
+  },
+  {
+    "id": 976,
+    "question": "O que é a anamnese, na Missa?",
+    "options": [
+      "O exame de consciência que abre a celebração do domingo",
+      "A oração do sacerdote em silêncio, antes do Evangelho",
+      "O memorial da Paixão, da Ressurreição e da vinda de Cristo",
+      "A apresentação das ofertas trazidas pelos fiéis ao altar"
+    ],
+    "answer": 2,
+    "explanation": "O memorial bíblico não é só lembrança: ele torna presente o que celebra.",
+    "reference": "Catecismo da Igreja Católica, 1354; 1363"
+  },
+  {
+    "id": 977,
+    "question": "O que o sacerdote faz com um pedacinho da hóstia, depois de a partir?",
+    "options": [
+      "Guarda-o no ambão",
+      "Leva-o aos doentes",
+      "Dá-o ao acólito",
+      "Põe-no no cálice"
+    ],
+    "answer": 3,
+    "explanation": "É a \"comistão\", sinal da unidade do Corpo e do Sangue do Senhor, vivo e glorioso.",
+    "reference": "Instrução Geral do Missal Romano, 83"
+  },
+  {
+    "id": 978,
+    "question": "Até quando Cristo permanece presente na Eucaristia?",
+    "options": [
+      "Até o fim da celebração da Missa",
+      "Enquanto duram as espécies de pão e de vinho",
+      "Até o primeiro domingo do mês seguinte",
+      "Enquanto a igreja está de portas abertas"
+    ],
+    "answer": 1,
+    "explanation": "Por isso a Igreja guarda o Santíssimo no sacrário e o adora fora da Missa.",
+    "reference": "Catecismo da Igreja Católica, 1377"
+  },
+  {
+    "id": 979,
+    "question": "O que diferencia a contrição perfeita da imperfeita?",
+    "options": [
+      "A perfeita é dita em latim, e a outra, na língua do povo",
+      "A perfeita é pública, e a outra, feita em segredo",
+      "A perfeita nasce do amor a Deus, e a outra, do temor",
+      "A perfeita é dos santos, e a outra, dos pecadores"
+    ],
+    "answer": 2,
+    "explanation": "As duas são dom de Deus. A imperfeita também dispõe a pessoa a receber o perdão na Confissão.",
+    "reference": "Catecismo da Igreja Católica, 1452-1453"
+  },
+  {
+    "id": 980,
+    "question": "Em que condição alguém pode batizar, se não for ministro ordenado, em caso de necessidade?",
+    "options": [
+      "Ter a intenção de fazer o que a Igreja faz",
+      "Ter mais de trinta anos de idade completos",
+      "Ter recebido por escrito a licença do Papa",
+      "Ter sido padrinho pelo menos uma vez"
+    ],
+    "answer": 0,
+    "explanation": "É preciso também derramar a água e dizer a fórmula trinitária.",
+    "reference": "Catecismo da Igreja Católica, 1256"
+  },
+  {
+    "id": 981,
+    "question": "Que nome tem o Batismo recebido pelo desejo de quem morre antes da água?",
+    "options": [
+      "Batismo de sangue",
+      "Batismo de desejo",
+      "Batismo de fogo",
+      "Batismo de promessa"
+    ],
+    "answer": 1,
+    "explanation": "O catecúmeno que morre assim, com fé e arrependimento, recebe a salvação que desejava.",
+    "reference": "Catecismo da Igreja Católica, 1258-1259"
+  },
+  {
+    "id": 982,
+    "question": "O que é a Missa Crismal?",
+    "options": [
+      "A Missa em que os jovens recebem a Confirmação na paróquia",
+      "A Missa em que o Papa cria os novos cardeais da Igreja",
+      "A Missa em que os noivos renovam as promessas do Matrimônio",
+      "A Missa em que o bispo consagra o crisma e abençoa os óleos"
+    ],
+    "answer": 3,
+    "explanation": "Ela reúne os padres com o bispo na Semana Santa. Ali eles renovam as promessas da ordenação.",
+    "reference": "Catecismo da Igreja Católica, 1297"
+  },
+  {
+    "id": 983,
+    "question": "Que pano quadrado fica sobre o altar, debaixo da hóstia e do cálice?",
+    "options": [
+      "Corporal",
+      "Sanguíneo",
+      "Manustérgio",
+      "Pala"
+    ],
+    "answer": 0,
+    "explanation": "O nome vem de \"corpo\": ele recolhe os fragmentos da Eucaristia.",
+    "reference": "Instrução Geral do Missal Romano, 73; 117"
+  },
+  {
+    "id": 984,
+    "question": "Como se chama a oração que o povo e o sacerdote rezam pelas horas do dia?",
+    "options": [
+      "Via-Sacra",
+      "Ladainha",
+      "Liturgia das Horas",
+      "Novena"
+    ],
+    "answer": 2,
+    "explanation": "Laudes e Vésperas são as horas principais. É oração de toda a Igreja, não só dos religiosos.",
+    "reference": "Catecismo da Igreja Católica, 1174-1175"
+  },
+  {
+    "id": 985,
+    "question": "O que dá valor aos sacramentos, segundo a expressão \"ex opere operato\"?",
+    "options": [
+      "A beleza do rito, e não a fé da comunidade",
+      "A idade da pessoa, e não a sua preparação",
+      "O lugar da celebração, e não as palavras ditas",
+      "A ação de Cristo, e não a santidade do ministro"
+    ],
+    "answer": 3,
+    "explanation": "O fruto, porém, depende também da disposição de quem recebe.",
+    "reference": "Catecismo da Igreja Católica, 1128"
+  },
+  {
+    "id": 986,
+    "question": "Que ciclo de anos organiza as leituras dos domingos?",
+    "options": [
+      "Dois anos: par e ímpar",
+      "Três anos: A, B e C",
+      "Quatro anos: um por evangelista",
+      "Sete anos: um por sacramento"
+    ],
+    "answer": 1,
+    "explanation": "Lemos Mateus no ano A, Marcos no B e Lucas no C. João aparece sobretudo no Tempo Pascal.",
+    "reference": "Ordenamento das Leituras da Missa, 66"
+  },
+  {
+    "id": 987,
+    "question": "O que são os sacramentais?",
+    "options": [
+      "Sacramentos dados só aos bispos e aos cardeais",
+      "Livros antigos com as orações da Semana Santa",
+      "Sinais sagrados criados pela Igreja, como as bênçãos",
+      "Partes da Missa cantadas somente pelo coro"
+    ],
+    "answer": 2,
+    "explanation": "Eles não dão a graça como os sacramentos, mas preparam para recebê-la.",
+    "reference": "Catecismo da Igreja Católica, 1667-1670"
+  },
+  {
+    "id": 988,
+    "question": "O que diz a doutrina da concomitância sobre a Comunhão?",
+    "options": [
+      "Que Cristo está inteiro em cada uma das espécies",
+      "Que a Comunhão deve ser feita sempre de joelhos",
+      "Que o pão deve ser partido antes da consagração",
+      "Que a Missa deve ter pelo menos dois sacerdotes"
+    ],
+    "answer": 0,
+    "explanation": "Quem comunga só da hóstia recebe Cristo por inteiro: corpo, sangue, alma e divindade.",
+    "reference": "Catecismo da Igreja Católica, 1377; 1390"
+  },
+  {
+    "id": 989,
+    "question": "Que nome tem o rito dos funerais cristãos?",
+    "options": [
+      "Escrutínios",
+      "Exéquias",
+      "Rogações",
+      "Ordenações"
+    ],
+    "answer": 1,
+    "explanation": "A Igreja entrega a pessoa a Deus com a esperança da ressurreição.",
+    "reference": "Catecismo da Igreja Católica, 1684-1690"
+  },
+  {
+    "id": 1045,
+    "question": "Que oração reúne os pedidos do povo e encerra os ritos iniciais da Missa?",
+    "options": [
+      "O Prefácio",
+      "A Coleta",
+      "O Embolismo",
+      "A Doxologia"
+    ],
+    "answer": 1,
+    "explanation": "O sacerdote diz \"Oremos\" e faz silêncio, para que cada pessoa apresente o seu pedido.",
+    "reference": "Instrução Geral do Missal Romano, 54"
   }
 ]

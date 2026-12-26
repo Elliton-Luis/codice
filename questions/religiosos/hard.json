@@ -102,5 +102,226 @@
     "answer": 0,
     "explanation": "Na Confissão, São Patrício narra ter sido levado cativo ainda adolescente para a Irlanda, onde pastoreou rebanhos e descobriu a oração; fugiu, tornou-se sacerdote e voltou à ilha como missionário ainda no século V.",
     "reference": "São Patrício, Confissão (Confessio, séc. V)"
+  },
+  {
+    "id": 894,
+    "question": "Que santa sudanesa foi escrava na infância e se tornou religiosa na Itália?",
+    "options": [
+      "Santa Catarina Drexel",
+      "Santa Mônica",
+      "Santa Teresa dos Andes",
+      "Santa Josefina Bakhita"
+    ],
+    "answer": 3,
+    "explanation": "Bento XVI contou a vida dela numa encíclica, como exemplo de esperança.",
+    "reference": "Bento XVI, Spe salvi, 3"
+  },
+  {
+    "id": 895,
+    "question": "Que santa italiana fundou missões para os imigrantes nos Estados Unidos?",
+    "options": [
+      "Santa Francisca Xavier Cabrini",
+      "Santa Isabel Ana Seton",
+      "Santa Ângela Mérici",
+      "Santa Paula Frassinetti"
+    ],
+    "answer": 0,
+    "explanation": "Leão XIII lhe disse: \"Não ao Oriente, mas ao Ocidente\". Ela é padroeira dos imigrantes.",
+    "reference": "Martirológio Romano, 22 de dezembro"
+  },
+  {
+    "id": 896,
+    "question": "Que santa viúva fundou a Ordem da Visitação com São Francisco de Sales?",
+    "options": [
+      "Santa Luísa de Marillac",
+      "Santa Brígida da Suécia",
+      "Santa Joana Francisca de Chantal",
+      "Santa Francisca Romana"
+    ],
+    "answer": 2,
+    "explanation": "A Ordem nasceu em Annecy, em 1610. Nela viveu Santa Margarida Maria Alacoque.",
+    "reference": "Martirológio Romano, 12 de agosto"
+  },
+  {
+    "id": 1029,
+    "question": "Que santo capuchinho italiano trouxe no corpo as chagas de Cristo por 50 anos?",
+    "options": [
+      "São José de Cupertino",
+      "São Pio de Pietrelcina",
+      "São Leopoldo Mandic",
+      "São Conrado de Parzham"
+    ],
+    "answer": 1,
+    "explanation": "O Padre Pio passava longas horas no confessionário. Ele fundou um grande hospital.",
+    "reference": "São João Paulo II, homilia de canonização (2002)"
+  },
+  {
+    "id": 1030,
+    "question": "A que indígena do México Nossa Senhora de Guadalupe apareceu, em 1531?",
+    "options": [
+      "São Filipe de Jesus",
+      "São Toríbio Romo",
+      "São Rafael Guízar",
+      "São João Diego"
+    ],
+    "answer": 3,
+    "explanation": "A imagem ficou no manto dele, diante do bispo Juan de Zumárraga.",
+    "reference": "Canonização de 31 de julho de 2002"
+  },
+  {
+    "id": 1031,
+    "question": "Que santo francês viveu entre os tuaregues, no Saara, como \"irmão universal\"?",
+    "options": [
+      "São Charles de Foucauld",
+      "São Pedro Julião Eymard",
+      "São Bento José Labre",
+      "São João Eudes"
+    ],
+    "answer": 0,
+    "explanation": "Ele foi militar e explorador antes de se converter. O Papa Francisco o canonizou em 2022.",
+    "reference": "Francisco, Fratelli tutti, 286-287"
+  },
+  {
+    "id": 1032,
+    "question": "Que santo fundou os trinitários, para resgatar cristãos presos como escravos?",
+    "options": [
+      "São João Eudes",
+      "São Francisco de Paula",
+      "São João de Mata",
+      "São Romualdo"
+    ],
+    "answer": 2,
+    "explanation": "A Ordem da Santíssima Trindade recebeu a aprovação de Inocêncio III em 1198.",
+    "reference": "Martirológio Romano, 17 de dezembro"
+  },
+  {
+    "id": 1033,
+    "question": "Que santo fundou os mercedários em Barcelona, no século XIII?",
+    "options": [
+      "São Raimundo Nonato",
+      "São Pascoal Bailão",
+      "São Francisco de Borja",
+      "São Pedro Nolasco"
+    ],
+    "answer": 3,
+    "explanation": "Os mercedários prometiam ficar no lugar do prisioneiro, se fosse preciso para o libertar.",
+    "reference": "Tradição da Ordem das Mercês, fundada em 1218"
+  },
+  {
+    "id": 1034,
+    "question": "Que santo abriu em Roma, em 1597, uma escola gratuita para crianças pobres?",
+    "options": [
+      "São João Leonardi",
+      "São José de Calasanz",
+      "São Jerônimo Emiliani",
+      "São Marcelino Champagnat"
+    ],
+    "answer": 1,
+    "explanation": "Dela nasceram as Escolas Pias, dos padres escolápios.",
+    "reference": "Martirológio Romano, 25 de agosto"
+  },
+  {
+    "id": 1035,
+    "question": "Que santo fundou os Irmãos Maristas, dedicados à educação dos jovens?",
+    "options": [
+      "São José de Calasanz",
+      "São João Eudes",
+      "São Marcelino Champagnat",
+      "Santo Antônio Maria Claret"
+    ],
+    "answer": 2,
+    "explanation": "Ele decidiu começar depois de assistir um jovem que morria sem conhecer a Deus.",
+    "reference": "Martirológio Romano, 6 de junho"
+  },
+  {
+    "id": 1036,
+    "question": "Que santo arcebispo de Lima é padroeiro dos bispos da América Latina?",
+    "options": [
+      "São Turíbio de Mogrovejo",
+      "São Francisco Solano",
+      "São João Macías",
+      "São Luís Beltrão"
+    ],
+    "answer": 0,
+    "explanation": "Ele percorreu a pé milhares de quilômetros e crismou Santa Rosa de Lima.",
+    "reference": "Martirológio Romano, 23 de março"
+  },
+  {
+    "id": 1037,
+    "question": "Que santo franciscano fundou missões na Califórnia, no século XVIII?",
+    "options": [
+      "São Francisco Solano",
+      "São Junípero Serra",
+      "São Pedro de Alcântara",
+      "São Pascoal Bailão"
+    ],
+    "answer": 1,
+    "explanation": "O Papa Francisco o canonizou em Washington, em 2015.",
+    "reference": "Canonização de 23 de setembro de 2015"
+  },
+  {
+    "id": 1038,
+    "question": "Quem foi a primeira indígena da América do Norte canonizada?",
+    "options": [
+      "Santa Rosa Filipina Duchesne",
+      "Santa Mariana de Jesus",
+      "Santa Laura Montoya",
+      "Santa Kateri Tekakwitha"
+    ],
+    "answer": 3,
+    "explanation": "É chamada \"lírio dos moicanos\". Bento XVI a canonizou em 2012.",
+    "reference": "Canonização de 21 de outubro de 2012"
+  },
+  {
+    "id": 1039,
+    "question": "Quem foi a primeira pessoa nascida nos Estados Unidos a ser canonizada?",
+    "options": [
+      "Santa Isabel Ana Seton",
+      "Santa Catarina Drexel",
+      "Santa Francisca Xavier Cabrini",
+      "São João Neumann"
+    ],
+    "answer": 0,
+    "explanation": "Viúva e mãe de cinco filhos, ela se converteu e fundou escolas católicas.",
+    "reference": "São Paulo VI, homilia de 14 de setembro de 1975"
+  },
+  {
+    "id": 1040,
+    "question": "Que santo fundou os teatinos e é invocado por quem busca pão e trabalho?",
+    "options": [
+      "São Romualdo",
+      "São Bernardino de Sena",
+      "São Caetano",
+      "São Jerônimo Emiliani"
+    ],
+    "answer": 2,
+    "explanation": "Ele queria renovar a vida do clero no tempo da Reforma e confiava tudo à Providência.",
+    "reference": "Martirológio Romano, 7 de agosto"
+  },
+  {
+    "id": 1041,
+    "question": "Que santo fundou os monges camaldulenses, unindo a vida de eremita à vida comum?",
+    "options": [
+      "São Bernardo de Claraval",
+      "São Bento José Labre",
+      "São Francisco de Paula",
+      "São Romualdo"
+    ],
+    "answer": 3,
+    "explanation": "O mosteiro de Camáldoli, na Toscana, existe até hoje.",
+    "reference": "São Pedro Damião, Vida de São Romualdo"
+  },
+  {
+    "id": 1042,
+    "question": "Que santo fundou os claretianos e foi arcebispo em Cuba?",
+    "options": [
+      "São Turíbio de Mogrovejo",
+      "Santo Antônio Maria Claret",
+      "São Vicente Pallotti",
+      "São João Eudes"
+    ],
+    "answer": 1,
+    "explanation": "Ele era tecelão na juventude. Escreveu muitos livros simples para o povo.",
+    "reference": "Martirológio Romano, 24 de outubro"
   }
 ]

@@ -193,5 +193,135 @@
     "answer": 3,
     "explanation": "Paulo usa as armas do soldado romano como imagem. A espada, por exemplo, é a Palavra de Deus.",
     "reference": "Efésios 6,16-17"
+  },
+  {
+    "id": 781,
+    "question": "Como São Paulo chama as pessoas a quem ele anunciou o Evangelho fora de Israel?",
+    "options": [
+      "Levitas",
+      "Gentios",
+      "Escribas",
+      "Publicanos"
+    ],
+    "answer": 1,
+    "explanation": "\"Gentios\" são os povos que não eram judeus. Paulo se apresenta como apóstolo deles.",
+    "reference": "Romanos 11,13"
+  },
+  {
+    "id": 782,
+    "question": "Quantas cartas de São Paulo aos coríntios estão na Bíblia?",
+    "options": [
+      "Uma",
+      "Três",
+      "Quatro",
+      "Duas"
+    ],
+    "answer": 3,
+    "explanation": "Corinto era uma cidade portuária da Grécia, com uma comunidade viva e cheia de problemas.",
+    "reference": "Primeira e Segunda Carta aos Coríntios"
+  },
+  {
+    "id": 783,
+    "question": "\"Se Deus é por nós, quem será contra nós?\" Em que carta está essa frase?",
+    "options": [
+      "Romanos",
+      "Tito",
+      "Filêmon",
+      "Gálatas"
+    ],
+    "answer": 0,
+    "explanation": "Paulo conclui que nada pode nos separar do amor de Deus, manifestado em Cristo Jesus.",
+    "reference": "Romanos 8,31-39"
+  },
+  {
+    "id": 784,
+    "question": "O que São Paulo manda os filhos fazerem com os pais?",
+    "options": [
+      "Ensinar e corrigir",
+      "Pagar e servir",
+      "Obedecer e honrar",
+      "Seguir de longe"
+    ],
+    "answer": 2,
+    "explanation": "Ele lembra o mandamento \"honra teu pai e tua mãe\" e pede também que os pais não irritem os filhos.",
+    "reference": "Efésios 6,1-4"
+  },
+  {
+    "id": 785,
+    "question": "Segundo São Paulo, Deus ama quem dá de que modo?",
+    "options": [
+      "Com medo",
+      "Com vergonha",
+      "Com pressa",
+      "Com alegria"
+    ],
+    "answer": 3,
+    "explanation": "Ele organizava uma coleta para os pobres de Jerusalém e não queria que ninguém desse por obrigação.",
+    "reference": "2 Coríntios 9,7"
+  },
+  {
+    "id": 786,
+    "question": "Segundo São Paulo, de que o amor ao dinheiro é raiz?",
+    "options": [
+      "De toda sabedoria",
+      "De todos os males",
+      "De toda amizade",
+      "De todas as festas"
+    ],
+    "answer": 1,
+    "explanation": "O problema não é a moeda, mas o apego a ela, que afasta da fé.",
+    "reference": "1 Timóteo 6,10"
+  },
+  {
+    "id": 787,
+    "question": "Que médico acompanhou São Paulo e é citado por ele nas cartas?",
+    "options": [
+      "Marcos",
+      "Tito",
+      "Lucas",
+      "Silas"
+    ],
+    "answer": 2,
+    "explanation": "Paulo o chama de \"o médico amado\". A tradição lhe atribui o terceiro Evangelho e os Atos.",
+    "reference": "Colossenses 4,14"
+  },
+  {
+    "id": 788,
+    "question": "Segundo São Paulo, o que devemos fazer com os que choram?",
+    "options": [
+      "Chorar com eles",
+      "Mandá-los calar",
+      "Deixá-los sozinhos",
+      "Pedir que esqueçam"
+    ],
+    "answer": 0,
+    "explanation": "\"Alegrai-vos com os que se alegram, chorai com os que choram\": é o amor vivido no dia a dia.",
+    "reference": "Romanos 12,15"
+  },
+  {
+    "id": 789,
+    "question": "Segundo São Paulo, com que se deve vencer o mal?",
+    "options": [
+      "Com a força",
+      "Com o bem",
+      "Com o silêncio",
+      "Com a fuga"
+    ],
+    "answer": 1,
+    "explanation": "Ele ensina a não pagar o mal com o mal e a dar de comer até ao inimigo.",
+    "reference": "Romanos 12,21"
+  },
+  {
+    "id": 790,
+    "question": "O que São Paulo pede a Timóteo, que era um líder ainda moço?",
+    "options": [
+      "Que espere ficar velho para ensinar",
+      "Que deixe a comunidade para outro",
+      "Que esconda de todos a sua idade",
+      "Que ninguém o despreze por ser jovem"
+    ],
+    "answer": 3,
+    "explanation": "Paulo lhe pede que seja exemplo na palavra, na conduta, na caridade, na fé e na pureza.",
+    "reference": "1 Timóteo 4,12"
   }
 ]

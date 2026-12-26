@@ -128,5 +128,200 @@
     "answer": 3,
     "explanation": "São João Paulo II declarou Santa Catarina de Sena copadroeira da Europa em 1999, ao lado de Santa Brígida da Suécia e de Santa Teresa Benedita da Cruz.",
     "reference": "Carta apostólica de João Paulo II (1999)"
+  },
+  {
+    "id": 855,
+    "question": "Que livro conta a vida de Santa Teresinha, escrito por ela mesma?",
+    "options": [
+      "História de uma Alma",
+      "Cidade de Deus",
+      "Suma Teológica",
+      "Imitação de Cristo"
+    ],
+    "answer": 0,
+    "explanation": "Nele ela explica a \"pequena via\": fazer as coisas pequenas com muito amor.",
+    "reference": "Santa Teresinha, História de uma Alma"
+  },
+  {
+    "id": 856,
+    "question": "De que país era São João Paulo II?",
+    "options": [
+      "Alemanha",
+      "Argentina",
+      "Polônia",
+      "Espanha"
+    ],
+    "answer": 2,
+    "explanation": "Karol Wojtyla foi arcebispo de Cracóvia e o primeiro Papa não italiano em mais de 450 anos.",
+    "reference": "Eleição de 16 de outubro de 1978"
+  },
+  {
+    "id": 857,
+    "question": "O que quer dizer o título \"Doutor da Igreja\"?",
+    "options": [
+      "Que a pessoa curou muitos doentes num hospital",
+      "Que a pessoa estudou medicina antes de ser santa",
+      "Que a pessoa foi Papa por mais de dez anos",
+      "Que os ensinamentos da pessoa iluminam toda a Igreja"
+    ],
+    "answer": 3,
+    "explanation": "A Igreja dá esse título a santos de doutrina notável, homens e mulheres.",
+    "reference": "São João Paulo II, Divini amoris scientia (1997)"
+  },
+  {
+    "id": 858,
+    "question": "Em que ordem religiosa entrou São Tomás de Aquino?",
+    "options": [
+      "Jesuítas",
+      "Dominicanos",
+      "Franciscanos",
+      "Beneditinos"
+    ],
+    "answer": 1,
+    "explanation": "A família não queria e chegou a prendê-lo em casa, mas ele não desistiu.",
+    "reference": "Biografia de São Tomás de Aquino"
+  },
+  {
+    "id": 859,
+    "question": "Que obra São Tomás de Aquino deixou sem terminar?",
+    "options": [
+      "Confissões",
+      "Regra dos Monges",
+      "Suma Teológica",
+      "Castelo Interior"
+    ],
+    "answer": 2,
+    "explanation": "Depois de uma experiência na Missa, ele disse que tudo o que tinha escrito lhe parecia palha.",
+    "reference": "São Tomás de Aquino, Suma Teológica"
+  },
+  {
+    "id": 860,
+    "question": "Que Papa santo permitiu que as crianças pequenas recebessem a Primeira Comunhão?",
+    "options": [
+      "São Pio X",
+      "São João XXIII",
+      "São Paulo VI",
+      "São Pio V"
+    ],
+    "answer": 0,
+    "explanation": "Ele fixou a idade da razão, por volta dos sete anos.",
+    "reference": "São Pio X, decreto Quam singulari (1910)"
+  },
+  {
+    "id": 861,
+    "question": "Que santo Papa dá nome ao canto tradicional da liturgia romana?",
+    "options": [
+      "São Leão Magno",
+      "São Gregório Magno",
+      "São Dâmaso",
+      "São Celestino"
+    ],
+    "answer": 1,
+    "explanation": "O canto se chama gregoriano. A tradição liga a ele a organização dos cantos da Igreja.",
+    "reference": "Concílio Vaticano II, Sacrosanctum Concilium, 116"
+  },
+  {
+    "id": 862,
+    "question": "Qual destes santos, nascido em Lisboa, é Doutor da Igreja?",
+    "options": [
+      "Santo Antão",
+      "Santo Antônio Galvão",
+      "Santo Antônio Maria Claret",
+      "Santo Antônio de Pádua"
+    ],
+    "answer": 3,
+    "explanation": "Pio XII lhe deu o título de Doutor Evangélico, pela sua pregação cheia da Escritura.",
+    "reference": "Pio XII, Exulta, Lusitania felix (1946)"
+  },
+  {
+    "id": 863,
+    "question": "Que Papa santo visitou o Brasil pela primeira vez em 1980?",
+    "options": [
+      "São João Paulo II",
+      "São Paulo VI",
+      "São João XXIII",
+      "São Pio X"
+    ],
+    "answer": 0,
+    "explanation": "Ele percorreu treze cidades e consagrou a Basílica de Aparecida.",
+    "reference": "Viagem apostólica ao Brasil, 1980"
+  },
+  {
+    "id": 1018,
+    "question": "O que Santa Teresinha prometeu fazer cair do céu depois da morte?",
+    "options": [
+      "Uma chuva de estrelas",
+      "Uma chuva de rosas",
+      "Um manto de neve",
+      "Um raio de luz"
+    ],
+    "answer": 1,
+    "explanation": "Ela queria passar o seu céu a fazer o bem na terra. Por isso é mostrada com rosas.",
+    "reference": "Santa Teresinha, Últimos Colóquios"
+  },
+  {
+    "id": 1019,
+    "question": "Sobre o túmulo de que apóstolo está a maior basílica do Vaticano?",
+    "options": [
+      "São Paulo",
+      "Santo André",
+      "São Pedro",
+      "São João"
+    ],
+    "answer": 2,
+    "explanation": "As escavações do século XX, debaixo do altar, acharam um antigo lugar de veneração do apóstolo.",
+    "reference": "Pio XII, radiomensagem de 23 de dezembro de 1950"
+  },
+  {
+    "id": 1020,
+    "question": "Complete a frase de Santo Agostinho: \"Inquieto está o nosso coração, enquanto não repousa em ___.\"",
+    "options": [
+      "Deus",
+      "casa",
+      "silêncio",
+      "Roma"
+    ],
+    "answer": 0,
+    "explanation": "É o começo das \"Confissões\": fomos feitos para Deus, e só ele nos basta.",
+    "reference": "Santo Agostinho, Confissões, I, 1"
+  },
+  {
+    "id": 1021,
+    "question": "Que Papa santo criou a Jornada Mundial da Juventude?",
+    "options": [
+      "São Paulo VI",
+      "São João Paulo II",
+      "São Pio X",
+      "São João XXIII"
+    ],
+    "answer": 1,
+    "explanation": "O Rio de Janeiro recebeu a Jornada em 2013, com o Papa Francisco.",
+    "reference": "São João Paulo II, instituição em 20 de dezembro de 1985"
+  },
+  {
+    "id": 1022,
+    "question": "Que Papa santo foi canonizado no mesmo dia que São João Paulo II, em 2014?",
+    "options": [
+      "São Paulo VI",
+      "São Pio X",
+      "São Pio V",
+      "São João XXIII"
+    ],
+    "answer": 3,
+    "explanation": "O Papa Francisco presidiu a celebração, com a presença do Papa emérito Bento XVI.",
+    "reference": "Canonização de 27 de abril de 2014"
+  },
+  {
+    "id": 1023,
+    "question": "Quem nomeia ou confirma os bispos da Igreja Católica?",
+    "options": [
+      "O Papa",
+      "O presidente do país",
+      "O bispo mais velho",
+      "O conselho da paróquia"
+    ],
+    "answer": 0,
+    "explanation": "O bispo guia uma diocese em comunhão com o sucessor de Pedro.",
+    "reference": "Código de Direito Canônico, cân. 377"
   }
 ]

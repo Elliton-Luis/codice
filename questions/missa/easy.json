@@ -232,5 +232,96 @@
     "answer": 0,
     "explanation": "A Unção dos Enfermos conforta e fortalece os doentes graves.",
     "reference": "Catecismo 1520"
+  },
+  {
+    "id": 957,
+    "question": "O que o pão e o vinho se tornam na Missa?",
+    "options": [
+      "Um símbolo da amizade",
+      "O Corpo e o Sangue de Cristo",
+      "Uma lembrança da colheita",
+      "Uma comida para os pobres"
+    ],
+    "answer": 1,
+    "explanation": "O aspecto de pão e de vinho continua, mas é Cristo quem está ali, inteiro.",
+    "reference": "Catecismo da Igreja Católica, 1374"
+  },
+  {
+    "id": 958,
+    "question": "Em que mesa o sacerdote celebra a Eucaristia?",
+    "options": [
+      "No ambão",
+      "Na pia batismal",
+      "Na sacristia",
+      "No altar"
+    ],
+    "answer": 3,
+    "explanation": "O altar é sinal de Cristo. Por isso o sacerdote o beija no começo e no fim da Missa.",
+    "reference": "Instrução Geral do Missal Romano, 296-298"
+  },
+  {
+    "id": 959,
+    "question": "Que resposta damos quando ouvimos \"O Corpo de Cristo\", na Comunhão?",
+    "options": [
+      "Amém",
+      "Aleluia",
+      "Obrigado",
+      "Graças a Deus"
+    ],
+    "answer": 0,
+    "explanation": "Com essa palavra dizemos: \"Eu creio que é ele\".",
+    "reference": "Instrução Geral do Missal Romano, 161"
+  },
+  {
+    "id": 960,
+    "question": "Que elemento da natureza usamos no Batismo?",
+    "options": [
+      "Fogo",
+      "Terra",
+      "Água",
+      "Sal"
+    ],
+    "answer": 2,
+    "explanation": "A água lava e dá vida. No Batismo, ela nos dá a vida nova de Deus.",
+    "reference": "Catecismo da Igreja Católica, 1238-1239"
+  },
+  {
+    "id": 961,
+    "question": "Como se chama o lugar de onde se proclamam as leituras?",
+    "options": [
+      "Sacrário",
+      "Credência",
+      "Presbitério",
+      "Ambão"
+    ],
+    "answer": 3,
+    "explanation": "A palavra vem do grego e quer dizer \"lugar elevado\". Dali nos fala o próprio Deus.",
+    "reference": "Instrução Geral do Missal Romano, 309"
+  },
+  {
+    "id": 962,
+    "question": "Quantas vezes uma pessoa pode ser batizada?",
+    "options": [
+      "A cada dez anos",
+      "Uma só vez",
+      "Sempre que pecar",
+      "Até três vezes"
+    ],
+    "answer": 1,
+    "explanation": "O Batismo deixa na alma uma marca que nada apaga. Quem peca procura a Confissão.",
+    "reference": "Catecismo da Igreja Católica, 1272"
+  },
+  {
+    "id": 963,
+    "question": "O que o sacerdote não pode contar a ninguém?",
+    "options": [
+      "O que leu no Evangelho",
+      "O valor da coleta",
+      "O que ouviu na Confissão",
+      "A hora da Missa"
+    ],
+    "answer": 2,
+    "explanation": "É o sigilo sacramental, que não admite exceção.",
+    "reference": "Catecismo da Igreja Católica, 1467"
   }
 ]

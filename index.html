@@ -132,6 +132,10 @@
                         <p class="help-text">Para vencer, o número de respostas certas deve ser no mínimo o dobro do número de erros.</p>
                     </div>
                     <div class="help-item" data-page-item>
+                        <h3 class="help-name">Rever erros</h3>
+                        <p class="help-text">No fim da partida, o botão <b>Rever erros</b> traz de volta só as perguntas que você errou, sem tempo e com a explicação. A revisão não muda recordes nem estatísticas.</p>
+                    </div>
+                    <div class="help-item" data-page-item>
                         <h3 class="help-name">Sem Pressão</h3>
                         <p class="help-text">Modo sem cronômetro: as perguntas aparecem em ordem (Fáceis, Médias e Difíceis), cada uma com uma <b>etiqueta</b> indicando a dificuldade. O jogo termina no botão <b>Finalizar</b> ou ao responder todas as perguntas.</p>
                     </div>
@@ -201,6 +205,7 @@
                 <p id="game-over-new-record" class="game-over-new-record hidden"></p>
                 <p id="game-over-record" class="game-over-record hidden"></p>
                 <div class="actions actions-stacked">
+                    <button type="button" id="review-btn" class="button button-wine hidden"></button>
                     <button type="button" id="restart-btn" class="button button-gold">Jogar de novo</button>
                     <button type="button" id="exit-btn" class="button">Sair para o início</button>
                 </div>

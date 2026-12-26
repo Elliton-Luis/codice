@@ -219,5 +219,109 @@
     "answer": 0,
     "explanation": "Lucas 4:16-19 narra Jesus lendo Isaías 61:1-2 e então declarando que a profecia se cumpria naquele momento (Lc 4:21), apresentando o programa de sua missão aos pobres, cativos e cegos.",
     "reference": "Lucas 4:16-21"
+  },
+  {
+    "id": 773,
+    "question": "Que evangelho narra o lava-pés durante a Última Ceia?",
+    "options": [
+      "Mateus",
+      "João",
+      "Marcos",
+      "Lucas"
+    ],
+    "answer": 1,
+    "explanation": "João não conta a instituição da Eucaristia nesse ponto. Ele mostra o gesto de serviço de Jesus, que lavou os pés dos discípulos.",
+    "reference": "João 13,1-15"
+  },
+  {
+    "id": 774,
+    "question": "O que significa a palavra \"Efatá\", que Jesus disse ao surdo?",
+    "options": [
+      "Levanta-te",
+      "Vem para fora",
+      "Paz a vós",
+      "Abre-te"
+    ],
+    "answer": 3,
+    "explanation": "Marcos conserva a palavra aramaica. A Igreja a repete em um dos ritos do Batismo.",
+    "reference": "Marcos 7,34"
+  },
+  {
+    "id": 775,
+    "question": "Quem foi com José de Arimateia sepultar Jesus e levou mirra e aloés?",
+    "options": [
+      "Nicodemos",
+      "Simão de Cirene",
+      "Bartimeu",
+      "Zaqueu"
+    ],
+    "answer": 0,
+    "explanation": "É o mesmo fariseu que tinha procurado Jesus de noite, para conversar sobre o novo nascimento.",
+    "reference": "João 19,38-39"
+  },
+  {
+    "id": 776,
+    "question": "Que evangelho traz o cântico do Magnificat, de Maria?",
+    "options": [
+      "Mateus",
+      "Marcos",
+      "Lucas",
+      "João"
+    ],
+    "answer": 2,
+    "explanation": "Maria o canta na casa de Isabel. A Igreja reza esse cântico todos os dias, nas Vésperas.",
+    "reference": "Lucas 1,46-55"
+  },
+  {
+    "id": 777,
+    "question": "Para que caminhavam os dois discípulos que encontraram o Ressuscitado sem o reconhecer?",
+    "options": [
+      "Para Betânia",
+      "Para Cafarnaum",
+      "Para Jericó",
+      "Para Emaús"
+    ],
+    "answer": 3,
+    "explanation": "Eles o reconheceram ao partir do pão. Só o nome de um deles aparece no texto: Cléofas.",
+    "reference": "Lucas 24,13-35"
+  },
+  {
+    "id": 778,
+    "question": "Quantos talentos recebeu o servo que enterrou o dinheiro do seu senhor?",
+    "options": [
+      "Dois",
+      "Um",
+      "Cinco",
+      "Dez"
+    ],
+    "answer": 1,
+    "explanation": "Os outros dois servos fizeram render o que receberam. Jesus nos pede que não escondamos os dons de Deus.",
+    "reference": "Mateus 25,14-30"
+  },
+  {
+    "id": 779,
+    "question": "Com que palavras começa o Evangelho de João?",
+    "options": [
+      "Livro da origem de Jesus Cristo",
+      "Princípio do Evangelho de Jesus Cristo",
+      "No princípio era o Verbo",
+      "Muitos já tentaram narrar os fatos"
+    ],
+    "answer": 2,
+    "explanation": "João começa antes da criação, para dizer que o Filho existe desde sempre com o Pai.",
+    "reference": "João 1,1"
+  },
+  {
+    "id": 780,
+    "question": "Que pergunta Jesus fez três vezes a Pedro, às margens do lago, depois da Ressurreição?",
+    "options": [
+      "\"Tu me amas?\"",
+      "\"Por que choras?\"",
+      "\"A quem procurais?\"",
+      "\"Quereis ir embora?\""
+    ],
+    "answer": 0,
+    "explanation": "Pedro tinha negado Jesus três vezes. Três vezes ele declara o seu amor e recebe a missão de cuidar das ovelhas.",
+    "reference": "João 21,15-17"
   }
 ]
