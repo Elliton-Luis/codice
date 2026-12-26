@@ -105,7 +105,7 @@
   },
   {
     "id": 864,
-    "question": "Que Doutor da Igreja francês é padroeiro dos jornalistas, porque escrevia folhetos?",
+    "question": "Que Doutor da Igreja, bispo de Genebra, é padroeiro dos jornalistas, porque escrevia folhetos?",
     "options": [
       "São João Maria Vianney",
       "São Bernardo de Claraval",
@@ -113,7 +113,7 @@
       "Santo Hilário de Poitiers"
     ],
     "answer": 2,
-    "explanation": "Ele punha os folhetos por baixo das portas de quem não o queria ouvir.",
+    "explanation": "Ele imprimia os folhetos para chegar a quem não queria ouvir a sua pregação.",
     "reference": "Pio XI, Rerum omnium perturbationem (1923)"
   },
   {
@@ -269,7 +269,7 @@
       "Santa Hildegarda de Bingen"
     ],
     "answer": 2,
-    "explanation": "O poema estava num papel guardado no seu breviário.",
+    "explanation": "A tradição conta que o poema estava num papel guardado no seu breviário.",
     "reference": "Santa Teresa de Ávila, Poesias"
   },
   {

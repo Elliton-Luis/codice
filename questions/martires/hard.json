@@ -100,12 +100,12 @@
       "São Tomás Becket"
     ],
     "answer": 3,
-    "explanation": "Ele tinha sido amigo e chanceler do rei Henrique II. Quatro cavaleiros do rei o mataram diante do altar.",
+    "explanation": "Ele tinha sido amigo e chanceler do rei Henrique II. Quatro cavaleiros do rei o mataram perto de um altar.",
     "reference": "Martirológio Romano, 29 de dezembro"
   },
   {
     "id": 761,
-    "question": "Que bispo e cardeal inglês morreu em 1535, poucos dias antes de São Tomás More, pela mesma razão?",
+    "question": "Que bispo e cardeal inglês morreu em 1535, duas semanas antes de São Tomás More, pela mesma razão?",
     "options": [
       "São Edmundo Campion",
       "São Roberto Southwell",
@@ -230,7 +230,7 @@
       "São Justino"
     ],
     "answer": 3,
-    "explanation": "Ele escreveu duas Apologias, em que descreve a Missa do século II.",
+    "explanation": "Ele escreveu duas Apologias. A primeira descreve a Missa do século II.",
     "reference": "São Justino, Primeira Apologia, 65-67"
   },
   {
